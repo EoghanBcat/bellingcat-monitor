@@ -1,21 +1,31 @@
 # Bellingcat media monitor
 
-_Last updated 2026-11-27 16:51:20 UTC. Runs automatically every two days._
+_Last updated 2026-11-29 15:46:22 UTC. Runs automatically every two days._
 
 **[Open the dashboard](https://eoghanbcat.github.io/bellingcat-monitor/)** · [Download all mentions (CSV)](docs/mentions.csv) · [RSS feed](https://eoghanbcat.github.io/bellingcat-monitor/feed.xml) · [How to change what is monitored](HOW-TO-EDIT.md)
 
-**Last 2 days:** 19 mentions · **Last 7 days:** 87 · **All time:** 161 · **New this run:** 8
+**Last 2 days:** 10 mentions · **Last 7 days:** 87 · **All time:** 173 · **New this run:** 12
 
-**Last 7 days by type:** News & periodicals 85, Social media 2
+**Last 7 days by type:** News & periodicals 86, Podcasts 1
 
-**Last 7 days by language:** de 35, ? 19, en 11, uk 4, fr 4, es 3, ru 3, ja 2, pt 2, pl 2, ar 1, nl 1
+**Last 7 days by language:** de 34, ? 22, en 11, uk 4, ru 4, es 3, nl 2, ja 2, pt 2, fr 2, ar 1
 
 ## Latest mentions
 
 | Date | Type | Source | Mention | Lang |
 |---|---|---|---|---|
+| 2026-11-29 | News & periodicals | EADaily | [Transport, November 29th, 2026](https://eadaily.com/en/news/transport/2026/11/29/) | de |
+| 2026-11-28 | News & periodicals | news.ycombinator.com | [Bellingcat Challenge / Hacker News](https://news.ycombinator.com/item?id=50680232) | en |
+| 2026-11-28 | News & periodicals | TVvisie | [Ontdek wat National Geographic te bieden heeft in december](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUUZaWk5FNUcySHNfVzZ4d29KVDduT3h6a2J3aUprZmx1RXE4dnZvXzM1QjdQeTlMOFpVRm9TOUZwTS1hR2dsRGFYbXZxelBxcW1HaGhKZFdiempEcHh1VFdHQ1lqVDlGRGhsaTFZcnNrYWczc3R3c0R4NGFGT0lQazZMRmc0T2pjWTJrSHJyaDg3Zm1UeFJzemphLU96Mmpy?oc=5) | nl |
+| 2026-11-28 | News & periodicals | bsky.app | [Post by @ bellingcat .com — Bluesky](https://bsky.app/profile/bellingcat.com/post/3n3eyze37f22v) |  |
+| 2026-11-28 | News & periodicals | Vox | [Why online gamblers are obsessed with table tennis](https://www.vox.com/technology/510152/online-gambling-table-tennis-sports-parlays) | en |
+| 2026-11-28 | News & periodicals | bsky.app | [Eliot Higgins - Post by @eliothiggins.bsky.social — Bluesky](https://bsky.app/profile/eliothiggins.bsky.social/post/3n3ejy5ft2k2o) |  |
+| 2026-11-28 | News & periodicals | Новий формат | [Прокуратура Канади просить 25 років ув’язнення для продавця токсичних речовин](https://news.google.com/rss/articles/CBMiswFBVV95cUxNWTRHY3NiRU5WdnF5YXl2YWlrYW5zYnd0NVpLeVQyd09BRlZIby1mNmVVSXNuSXVVU0huVnlmRE1NZkFQZEZhNk9aU1VsY1FHTHhPT2hlVlkzQlh6dzU2enpYWHYxRXhqNjMzNFJwMGtqYWtPcjRqOG5SZXJUVGdabEZjZE1WellfUHB5UVU0M1hKaFdaSUZLYmlFaE9ZY1VITWQ3YTdHMGN4U0lVMFZpbEE5RQ?oc=5) | uk |
+| 2026-11-28 | News & periodicals | Meduza | [Россия добивается обмена заключенными с Бразилией. Кремлю нужен разведчик Сергей Черкасов, попавшийся на подде](https://meduza.io/feature/2026/11/28/rossiya-dobivaetsya-obmena-zaklyuchennymi-s-braziliey) | ru |
+| 2026-11-28 | News & periodicals | Vox on MSN | [Why online gamblers are obsessed with table tennis](https://www.msn.com/en-us/news/other/why-online-gamblers-are-obsessed-with-table-tennis/ar-AA2hm5xY) | de |
+| 2026-11-27 | Podcasts | Stage Talks with Bellingcat | ["Beyond the Visual: 3D Modelling as a Tool for Open Research" with Gabòr Friesen](https://podcasts.apple.com/us/podcast/beyond-the-visual-3d-modelling-as-a-tool-for/id1842893341?i=1000804434035&uo=4) |  |
 | 2026-11-27 | News & periodicals | Frontline Magazine | [Edward Anderson on the Global Networks of Hindu Nationalism](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQjVXM3NhYTlQVDdpMmlhdnhLdlhob19EZVA2RHpvVWhoeV9BcEphLWRBOF9CUVNFVC0wWm5qdXVuSmxZZ3dmdUl3cVljb1Atd1RqMnNiVnpERXpyZUg1dnhnYnR2aUdpRkV5YWdjQUFjNXBGSzlUS0d6enAwSHhWT2Qyd3JYMWNMWW0yd1d5NFZibVJsMDdJamc3SG1FUG10Szl2T1ZNMnFpNWQwdkw4WTVYazdMa1QyUWNvQ3o2SzZuZ9IBwgFBVV95cUxOQjVXM3NhYTlQVDdpMmlhdnhLdlhob19EZVA2RHpvVWhoeV9BcEphLWRBOF9CUVNFVC0wWm5qdXVuSmxZZ3dmdUl3cVljb1Atd1RqMnNiVnpERXpyZUg1dnhnYnR2aUdpRkV5YWdjQUFjNXBGSzlUS0d6enAwSHhWT2Qyd3JYMWNMWW0yd1d5NFZibVJsMDdJamc3SG1FUG10Szl2T1ZNMnFpNWQwdkw4WTVYazdMa1QyUWNvQ3o2SzZuZw?oc=5) | en |
-| 2026-11-27 | News & periodicals | BBC | [Government to limit 'abusive lawsuits' aimed at silencing whistleblowers](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwYzE4ZnMtYjVhaDRSelBmTHNyS3hqM0xjZUVuY2dyYllJUVV3NGZGT1FXdzYtcG1jZUhBdzlCcjlXVGVSWlo3SUdOLUJpV2pmSExDMWdBQVRSTjdRTGc?oc=5) | en |
+| 2026-11-27 | News & periodicals | BBC | [Government to limit 'abusive lawsuits' aimed at silencing whistleblowers](https://www.bbc.co.uk/news/articles/cw24ez2zvge0o?amp;at_campaign=rss) | en |
 | 2026-11-27 | News & periodicals | Yahoo!ニュース | [そもそもドンバスの親ロシア派の武装蜂起は地元主導ではなく、ロシア極右人脈とロシア軍・情報機関の工作](https://news.yahoo.co.jp/expert/articles/462fe0726b7a0de7fe28b403a3965b27c33c2cc3) | ja |
 | 2026-11-27 | News & periodicals | Yahoo News Canada | [Government to limit costly legal claims aimed at silencing whistleblowers](https://ca.news.yahoo.com/government-limit-abusive-lawsuits-aimed-125633845.html) | de |
 | 2026-11-27 | News & periodicals | Frontline | [The diaspora may export its anxieties as much as it imports them: Edward Anderson](https://frontline.thehindu.com/interviews/edward-anderson-interview-hindutva-transnational-politics/article71734160.ece) | de |
@@ -43,6 +53,7 @@ _Last updated 2026-11-27 16:51:20 UTC. Runs automatically every two days._
 | 2026-11-25 | News & periodicals | Centre for Information Resilience | [Eyes on Russia Map](https://news.google.com/rss/articles/CBMickFVX3lxTE54YXRxVURoZU1Ja19pbnRZTkpNTjdvZlVLVG1oOE44cUdGMDNwLWNtd0V0Vjdya1hDUW1naFAwdHRkSDk2Ykd1RzJxM0RzTjc0WU9UV3hYV2E0a2ZVMDMwWG5zTzA2THQ1TGhqbnIwaTVOQQ?oc=5) | en |
 | 2026-11-25 | News & periodicals | Global Centre for the Responsibility to Protect | [Atrocity Alert No. 504: Myanmar (Burma), South Sudan and Mali](https://www.globalr2p.org/publications/atrocity-alert-no-504/) | de |
 | 2026-11-25 | News & periodicals | Arkansas Democrat-Gazette | [Global land mine casualties hit 5-year high](https://www.arkansasonline.com/news/2026/nov/25/global-land-mine-casualties-hit-5-year-high/) | de |
+| 2026-11-25 | News & periodicals | The Northwest Arkansas Democrat-Gazette | [Global land mine casualties hit 5-year high](https://www.nwaonline.com/news/2026/nov/25/global-land-mine-casualties-hit-5-year-high/) | de |
 | 2026-11-24 | News & periodicals | newssky.com.ua | [Bellingcat is preparing an investigation into the death of two RUSADA officials in 2016](https://www.newssky.com.ua/en/bellingcat-gotovit-rassledovanie-o-smerti-dvuh-chinovnikov-rusada-v-2016-godu/) |  |
 | 2026-11-24 | News & periodicals | bellingcat-shop.fourthwall.com | [Bellingcat](https://bellingcat-shop.fourthwall.com/) |  |
 | 2026-11-24 | News & periodicals | Military Africa | [Africa Corps runs Mali’s long-range drone war with Russian systems](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdkVDR1ptTlFkSFdhSXJZTkRycnRwRXM3ZzNRa3hneV9GbG9pdXhBaFJ2dTMyNTdyaFQ4dm9BVlJaV0Y4d3FGeXNkdzVDU2V3a1ZOX3ZYc2NXdWZ3Z1NLS3lPVWJab090NW93YnRBYUh6VzluY21qVC1POUR1N1JsdnVqbXlKWHNHa25UU2ZnbG9lWGk0NnQzOWZyMmg2WkJNbmdfMw?oc=5) | en |
@@ -54,6 +65,7 @@ _Last updated 2026-11-27 16:51:20 UTC. Runs automatically every two days._
 | 2026-11-24 | News & periodicals | The Slovak Spectator | [Women in Slovakia are joining the national defence forces, to prepare for crises](https://spectator.sme.sk/politics-and-society/c/women-in-slovakia-are-joining-the-national-defence-forces-to-prepare-for-crises) | de |
 | 2026-11-24 | News & periodicals | contestedground.info | [Credited Collaborations & Outreach - Contested Ground Portfolio](https://contestedground.info/portfolio) |  |
 | 2026-11-24 | News & periodicals | scmp.com | [Myanmar, Syria top list as global landmine casualties hit 5-year high of 7,000](https://www.scmp.com/news/world/middle-east/article/3375629/myanmar-syria-top-list-global-landmine-casualties-hit-5-year-high-7000) | de |
+| 2026-11-24 | News & periodicals | Los Angeles Times | [Global land mine casualties hit a 5-year high, driven by Myanmar’s brutal civil war and Syria](https://www.latimes.com/world-nation/story/2026-11-24/global-land-mine-casualties-hit-5-year-high-driven-by-myanmars-brutal-civil-war-syria) | pt |
 | 2026-11-24 | News & periodicals | BOL | [Minas terrestres deixam 6.929 vítimas e atingem recorde em 5 anos](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOM1BJMURJQ1RRRXhWSW15TVZtV2lnVGUtNHQ3bEpDT1lYYm1JcHA5OUZNdVhlSXNWSEE3MkpBaFMtN1R2N1N6eW1nQnBiWUlqTm5ZclpzMmVCT0lsZ05sTVEyM1dGWGk3bmF6cGc1VklfbFZ3NEd4aVBFZGVpUGptX013TVNkejVFSWRHNG5zRGRpN1k3X0o5eVdHVWVRV29wX21pbDBMSU1TUDdtczhPbDRQcEc5QklhMTFB0gG7AUFVX3lxTE4zUEkxRElDVFFFeFZJbXlNVm1XaWdUZS00dDdsSkNPWVhibUlwcDk5Rk11WGVJc1ZIQTcySkFoUy03VHY3U3p5bWdCcGJZSWpObllyWnMyZUJPSWxnTmxNUTIzV0ZYaTduYXpwZzVWSV9sVnc0R3hpUEVkZWlQam1fTXdNU2R6NUVJZEc0bnNEZGk3WTdfSjl5V0dVZVFXb3BfbWlsMExJTVNQN21zOE9sNFBwRzlCSWExMUE?oc=5) | pt |
 | 2026-11-24 | News & periodicals | The Baltimore Sun | [Global land mine casualties hit a 5-year high, driven by Myanmar’s brutal civil war and Syria](https://www.baltimoresun.com/2026/11/24/global-land-mine-casualties-myanmar/) | de |
 | 2026-11-24 | News & periodicals | Toronto Star | [Global land mine casualties hit a 5-year high, driven by Myanmar’s brutal civil war and Syria](https://www.thestar.com/news/world/asia/global-land-mine-casualties-hit-a-5-year-high-driven-by-myanmar-s-brutal-civil-war-and-syria/article_4552182b-05bf-5309-9863-2889f2a6ccee.html) | en |
@@ -62,32 +74,20 @@ _Last updated 2026-11-27 16:51:20 UTC. Runs automatically every two days._
 | 2026-11-24 | News & periodicals | South China Morning Post on MSN | [Myanmar, Syria top list as global landmine casualties hit 5-year high of 7,000](https://www.msn.com/en-xl/news/other/myanmar-syria-top-list-as-global-landmine-casualties-hit-5-year-high-of-7000/ar-AA2i7w7R) | de |
 | 2026-11-24 | News & periodicals | bsky.app | [19 reposts - Post by @bellingcat.com — Bluesky](https://bsky.app/profile/bellingcat.com/post/3n2iqshftg22n/reposted-by) |  |
 | 2026-11-24 | News & periodicals | Asharq Al-Awsat | [Trump to Meet NATO Chief Mark Rutte on Wednesday, White House Says](https://english.aawsat.com/world/5345009-trump-meet-nato-chief-mark-rutte-wednesday-white-house-says) | de |
-| 2026-11-24 | News & periodicals | spravy.stvr | [Míny alebo nevybuchnutá munícia v roku 2025 zabili alebo zranili 6 929 ľudí, čo je najviac za uplynulých päť r](https://spravy.stvr.sk/spravy-po-minute/miny-alebo-nevybuchnuta-municia-v-roku-2025-zabili-alebo-zranili-6-929-ludi-co-je-najviac-za-uplynulych-pat-rokov/) | de |
-| 2026-11-24 | News & periodicals | Asharq Al-Awsat | [South Korea Says Several Russian Aircraft Flew into Its Air Defense Zone](https://english.aawsat.com/world/5345004-south-korea-says-several-russian-aircraft-flew-its-air-defense-zone) | de |
-| 2026-11-24 | News & periodicals | nasekosice | [Streľba na škole v Kragujevaci: Zranení dvaja zamestnanci](https://nasekosice.sk/clanky/68165-strelba-na-skole-v-kragujevaci-zraneni-dvaja-zamestnanci) | fr |
-| 2026-11-24 | News & periodicals | Midland Reporter-Telegram on MSN | [Global land mine casualties hit a 5-year high, driven by Myanmar’s brutal civil war and Syria](https://www.msn.com/en-us/news/other/global-land-mine-casualties-hit-a-5-year-high-driven-by-myanmar-s-brutal-civil-war-and-syria/ar-AA2i6Lx7) | de |
-| 2026-11-24 | News & periodicals | Teraz.sk | [ICBL: V roku 2025 míny zabili a zranili najviac ľudí za päť rokov](https://www.teraz.sk/zahranicie/icbl-v-roku-2025-miny-zabili-a-zranili/1010020-clanok.html) | de |
-| 2026-11-24 | News & periodicals | UOL Notícias | [Minas terrestres deixam 6.929 vítimas e atingem recorde em 5 anos](https://noticias.uol.com.br/internacional/ultimas-noticias/2026/11/24/minas-terrestres-deixam-6929-vitimas-e-atingem-recorde-em-5-anos.ghtm) | es |
-| 2026-11-23 | News & periodicals | The Rio Times | [Mali Gets Nearly 58 Million Litres of Fuel](https://www.riotimesonline.com/mali-fuel-supply-58-million-litres-week/) | de |
-| 2026-11-23 | News & periodicals | Bastille Post | [The Coca-Cola Company Names David Elkins as Incoming Chief Financial Officer](https://www.bastillepost.com/global/article/6391231-the-coca-cola-company-names-david-elkins-as-incoming-chief-financial-officer) | fr |
-| 2026-11-23 | News & periodicals | medium.com | [Bellingcat Challenge #116 “Rendered Rendering” : how a video game screenshot became ...](https://medium.com/@zetrocleirbag/bellingcat-challenge-116-rendered-rendering-how-a-video-game-screenshot-became-a-trip-through-b780a2b590e2) |  |
-| 2026-11-23 | News & periodicals | Newsday | [Global land mine casualties hit a 5-year high, driven by Myanmar's brutal civil war and Syria](https://www.newsday.com/news/nation/landmine-ordnance-myanmar-russia-ukraine-report-t18499) | de |
-| 2026-11-23 | News & periodicals | github.com | [Repo insights · bellingcat /osm-search - GitHub](https://github.com/bellingcat/osm-search/insights) |  |
-| 2026-11-23 | News & periodicals | linkedin.com | [Bellingcat's Post - LinkedIn](https://www.linkedin.com/posts/bellingcat_opensourceresearch-bellingcat-stagetalkswithbellingcat-activity-7530694532120731648-7P3v) |  |
 
 ## Source health
 
 | Source | Status | Checked | Found | Notes |
 |---|---|---|---|---|
-| Google News | ✅ working | 30 | 11 |  |
-| GDELT | ✅ working | 0 | 0 |  |
-| Bing News | ✅ working | 97 | 22 |  |
-| Google Alerts | ✅ working | 3 | 3 |  |
+| Google News | ✅ working | 15 | 5 |  |
+| GDELT | ✅ working | 1 | 1 |  |
+| Bing News | ✅ working | 101 | 23 |  |
+| Google Alerts | ✅ working | 4 | 4 |  |
 | Guardian API | ⏸ off | 0 | 0 | No GUARDIAN_API_KEY secret added (optional) |
-| Outlet list | ✅ working | 7484 | 2 | 660 read by RSS feed, 186 by news sitemap, 394 by Google News site search only, of 1240 outlets; 7482 full articles read; 5983 left for next run |
+| Outlet list | ✅ working | 7374 | 2 | 661 read by RSS feed, 189 by news sitemap, 390 by Google News site search only, of 1240 outlets; 7372 full articles read; 7248 left for next run |
 | Bluesky | ⚠️ problem | 0 | 0 | Bluesky now requires a login for search. Add the BSKY_HANDLE and BSKY_APP_PASSWORD secrets (see setup guide). |
 | Mastodon | ✅ working | 85 | 3 |  |
-| Telegram | ✅ working | 981 | 0 |  |
-| Hacker News | ✅ working | 0 | 0 |  |
-| Podcasts (Apple) | ✅ working | 100 | 0 | Searches episode titles and descriptions (not the audio itself) |
+| Telegram | ✅ working | 715 | 0 |  |
+| Hacker News | ✅ working | 1 | 1 |  |
+| Podcasts (Apple) | ✅ working | 100 | 1 | Searches episode titles and descriptions (not the audio itself) |
 | YouTube | ⏸ off | 0 | 0 | No YOUTUBE_API_KEY secret added (optional) |

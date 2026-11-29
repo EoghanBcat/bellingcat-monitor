@@ -1,36 +1,36 @@
 {
- "last_run": "2026-11-27T16:51:20Z",
- "duration_seconds": 311,
- "added_last_run": 8,
- "total": 161,
+ "last_run": "2026-11-29T15:46:22Z",
+ "duration_seconds": 439,
+ "added_last_run": 12,
+ "total": 173,
  "sources": {
   "Google News": {
    "status": "ok",
-   "checked": 30,
-   "found": 11,
+   "checked": 15,
+   "found": 5,
    "message": "",
-   "time": "2026-11-27T16:46:11Z"
+   "time": "2026-11-29T15:39:05Z"
   },
   "GDELT": {
    "status": "ok",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "message": "",
-   "time": "2026-11-27T16:46:57Z"
+   "time": "2026-11-29T15:40:41Z"
   },
   "Bing News": {
    "status": "ok",
-   "checked": 97,
-   "found": 22,
+   "checked": 101,
+   "found": 23,
    "message": "",
-   "time": "2026-11-27T16:46:59Z"
+   "time": "2026-11-29T15:40:44Z"
   },
   "Google Alerts": {
    "status": "ok",
-   "checked": 3,
-   "found": 3,
+   "checked": 4,
+   "found": 4,
    "message": "",
-   "time": "2026-11-27T16:46:59Z"
+   "time": "2026-11-29T15:40:44Z"
   },
   "Guardian API": {
    "status": "off",
@@ -41,45 +41,45 @@
   },
   "Outlet list": {
    "status": "ok",
-   "checked": 7484,
+   "checked": 7374,
    "found": 2,
-   "message": "660 read by RSS feed, 186 by news sitemap, 394 by Google News site search only, of 1240 outlets; 7482 full articles read; 5983 left for next run",
-   "time": "2026-11-27T16:51:07Z"
+   "message": "661 read by RSS feed, 189 by news sitemap, 390 by Google News site search only, of 1240 outlets; 7372 full articles read; 7248 left for next run",
+   "time": "2026-11-29T15:46:09Z"
   },
   "Bluesky": {
    "status": "error",
    "checked": 0,
    "found": 0,
    "message": "Bluesky now requires a login for search. Add the BSKY_HANDLE and BSKY_APP_PASSWORD secrets (see setup guide).",
-   "time": "2026-11-27T16:51:07Z"
+   "time": "2026-11-29T15:46:09Z"
   },
   "Mastodon": {
    "status": "ok",
    "checked": 85,
    "found": 3,
    "message": "",
-   "time": "2026-11-27T16:51:09Z"
+   "time": "2026-11-29T15:46:12Z"
   },
   "Telegram": {
    "status": "ok",
-   "checked": 981,
+   "checked": 715,
    "found": 0,
    "message": "",
-   "time": "2026-11-27T16:51:17Z"
+   "time": "2026-11-29T15:46:18Z"
   },
   "Hacker News": {
    "status": "ok",
-   "checked": 0,
-   "found": 0,
+   "checked": 1,
+   "found": 1,
    "message": "",
-   "time": "2026-11-27T16:51:17Z"
+   "time": "2026-11-29T15:46:19Z"
   },
   "Podcasts (Apple)": {
    "status": "ok",
    "checked": 100,
-   "found": 0,
+   "found": 1,
    "message": "Searches episode titles and descriptions (not the audio itself)",
-   "time": "2026-11-27T16:51:18Z"
+   "time": "2026-11-29T15:46:20Z"
   },
   "YouTube": {
    "status": "off",
@@ -90,16 +90,6 @@
   }
  },
  "outlets": [
-  {
-   "name": "100Reporters",
-   "website": "http://100r.org/",
-   "feed": "",
-   "source": "",
-   "status": "partial",
-   "items": 0,
-   "mentions": 0,
-   "message": "Can't read this site directly (https://100r.org/feed/: returned a web page, not a feed; no RSS feed or news sitemap found (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
-  },
   {
    "name": "Aberdeen News",
    "website": "https://www.aberdeennews.com/",
@@ -148,17 +138,7 @@
    "status": "partial",
    "items": 0,
    "mentions": 0,
-   "message": "Can't read this site directly (https://www.dallasnews.com/video-sitemap-index.xml: sitemap could not be read; no RSS feed or news sitemap found (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
-  },
-  {
-   "name": "Alamogordo Daily News",
-   "website": "https://www.alamogordonews.com/",
-   "feed": "",
-   "source": "",
-   "status": "partial",
-   "items": 0,
-   "mentions": 0,
-   "message": "Can't read this site directly (https://alamogordonews.com/feed/: returned a web page, not a feed; no RSS feed or news sitemap found (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
+   "message": "Can't read this site directly (https://www.dallasnews.com/video-sitemap-index.xml: sitemap could not be read; no RSS feed or news sitemap found). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
   },
   {
    "name": "Albany Herald",
@@ -189,6 +169,16 @@
    "items": 0,
    "mentions": 0,
    "message": "Can't read this site directly (homepage answered HTTP 402; no RSS feed or news sitemap found (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
+  },
+  {
+   "name": "All in Her Head",
+   "website": "https://jessica.substack.com/",
+   "feed": "",
+   "source": "",
+   "status": "partial",
+   "items": 0,
+   "mentions": 0,
+   "message": "Can't read this site directly (https://jessica.substack.com/feed: HTTP 403; site blocks automated readers (HTTP 403) (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
   },
   {
    "name": "Alma Preta",
@@ -501,16 +491,6 @@
    "message": "Can't read this site directly (homepage answered HTTP 402; no RSS feed or news sitemap found (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
   },
   {
-   "name": "BirminghamWatch",
-   "website": "http://birminghamwatch.org/",
-   "feed": "",
-   "source": "",
-   "status": "partial",
-   "items": 0,
-   "mentions": 0,
-   "message": "Can't read this site directly (https://birminghamwatch.org/feed/: HTTP 403; site blocks automated readers (HTTP 403)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
-  },
-  {
    "name": "BleepingComputer",
    "website": "https://www.bleepingcomputer.com/",
    "feed": "",
@@ -699,16 +679,6 @@
    "items": 0,
    "mentions": 0,
    "message": "Can't read this site directly (site blocks automated readers (HTTP 403) (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
-  },
-  {
-   "name": "Carlsbad Current-Argus",
-   "website": "https://www.currentargus.com/",
-   "feed": "",
-   "source": "",
-   "status": "partial",
-   "items": 0,
-   "mentions": 0,
-   "message": "Can't read this site directly (https://currentargus.com/feed/: returned a web page, not a feed; no RSS feed or news sitemap found (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
   },
   {
    "name": "Centre Daily Times",
@@ -918,7 +888,7 @@
    "status": "partial",
    "items": 0,
    "mentions": 0,
-   "message": "Can't read this site directly (https://www.dallasnews.com/sitemap_news.xml: sitemap could not be read; no RSS feed or news sitemap found). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
+   "message": "Can't read this site directly (https://www.dallasnews.com/sitemap_news.xml: sitemap could not be read; no RSS feed or news sitemap found (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
   },
   {
    "name": "Danik Online",
@@ -931,14 +901,14 @@
    "message": "Can't read this site directly (homepage unreachable (ConnectionError) (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
   },
   {
-   "name": "Daraj",
-   "website": "https://daraj.media",
+   "name": "DePaulia",
+   "website": "https://depauliaonline.com/",
    "feed": "",
    "source": "",
    "status": "partial",
    "items": 0,
    "mentions": 0,
-   "message": "Can't read this site directly (https://daraj.media/sitemap_index.xml: sitemap could not be read; no RSS feed or news sitemap found (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
+   "message": "Can't read this site directly (https://depauliaonline.com/feed/: HTTP 403; site blocks automated readers (HTTP 403) (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
   },
   {
    "name": "Delaware Online",
@@ -1039,16 +1009,6 @@
    "items": 0,
    "mentions": 0,
    "message": "Can't read this site directly (homepage answered HTTP 202; no RSS feed or news sitemap found (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
-  },
-  {
-   "name": "East Lansing Info",
-   "website": "http://www.eastlansinginfo.news/",
-   "feed": "",
-   "source": "",
-   "status": "partial",
-   "items": 0,
-   "mentions": 0,
-   "message": "Can't read this site directly (https://eastlansinginfo.news/feed/: returned a web page, not a feed; no RSS feed or news sitemap found (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
   },
   {
    "name": "Echo-Pilot",
@@ -1207,7 +1167,7 @@
    "source": "",
    "status": "partial",
    "items": 0,
-   "mentions": 1,
+   "mentions": 0,
    "message": "Can't read this site directly (site blocks automated readers (HTTP 403) (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
   },
   {
@@ -1239,16 +1199,6 @@
    "items": 0,
    "mentions": 0,
    "message": "Can't read this site directly (site blocks automated readers (HTTP 403) (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
-  },
-  {
-   "name": "Florida Politics",
-   "website": "https://floridapolitics.com/",
-   "feed": "",
-   "source": "",
-   "status": "partial",
-   "items": 0,
-   "mentions": 0,
-   "message": "Can't read this site directly (https://floridapolitics.com/feed/: HTTP 403; site blocks automated readers (HTTP 403) (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
   },
   {
    "name": "Florida Times-Union",
@@ -1379,6 +1329,16 @@
    "items": 0,
    "mentions": 0,
    "message": "Can't read this site directly (homepage answered HTTP 402; no RSS feed or news sitemap found (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
+  },
+  {
+   "name": "Gizmodo",
+   "website": "https://gizmodo.com/",
+   "feed": "",
+   "source": "",
+   "status": "partial",
+   "items": 0,
+   "mentions": 0,
+   "message": "Can't read this site directly (https://gizmodo.com/feed: HTTP 403; site blocks automated readers (HTTP 403) (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
   },
   {
    "name": "GoErie.com",
@@ -1821,16 +1781,6 @@
    "message": "Can't read this site directly (homepage answered HTTP 402; no RSS feed or news sitemap found (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
   },
   {
-   "name": "Lenta.ru",
-   "website": "https://lenta.ru",
-   "feed": "",
-   "source": "",
-   "status": "partial",
-   "items": 0,
-   "mentions": 0,
-   "message": "Can't read this site directly (https://lenta.ru/rss: HTTPSConnectionPool(host='lenta.ru', port=443): Read timed out.; homepage unreachable (ConnectionError)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
-  },
-  {
    "name": "Lewiston Tribune",
    "website": "https://lmtribune.com/",
    "feed": "",
@@ -2161,6 +2111,16 @@
    "message": "Can't read this site directly (no RSS feed or news sitemap found (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
   },
   {
+   "name": "Nepal Samacharpatra",
+   "website": "https://www.newsofnepal.com/",
+   "feed": "",
+   "source": "",
+   "status": "partial",
+   "items": 0,
+   "mentions": 0,
+   "message": "Can't read this site directly (https://www.newsofnepal.com/feed: HTTP 523; homepage answered HTTP 523; no RSS feed or news sitemap found). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
+  },
+  {
    "name": "Nettavisen",
    "website": "https://www.nettavisen.no/",
    "feed": "",
@@ -2401,6 +2361,16 @@
    "message": "Can't read this site directly (homepage answered HTTP 402; no RSS feed or news sitemap found (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
   },
   {
+   "name": "Pearl Post",
+   "website": "https://www.thepearlpost.com/",
+   "feed": "",
+   "source": "",
+   "status": "partial",
+   "items": 0,
+   "mentions": 0,
+   "message": "Can't read this site directly (https://www.thepearlpost.com/feed/: HTTP 403; site blocks automated readers (HTTP 403) (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
+  },
+  {
    "name": "Pekin Daily Times",
    "website": "https://www.pekintimes.com/",
    "feed": "",
@@ -2521,16 +2491,6 @@
    "message": "Can't read this site directly (site blocks automated readers (HTTP 403) (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
   },
   {
-   "name": "Rajdhani Daily",
-   "website": "https://rajdhanidaily.com/",
-   "feed": "",
-   "source": "",
-   "status": "partial",
-   "items": 0,
-   "mentions": 0,
-   "message": "Can't read this site directly (https://rajdhanidaily.com/feed/: returned a web page, not a feed; no RSS feed or news sitemap found (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
-  },
-  {
    "name": "Redding Record Searchlight",
    "website": "https://www.redding.com/",
    "feed": "",
@@ -2599,16 +2559,6 @@
    "items": 0,
    "mentions": 0,
    "message": "Can't read this site directly (homepage answered HTTP 402; no RSS feed or news sitemap found (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
-  },
-  {
-   "name": "Ruidoso News",
-   "website": "https://www.ruidosonews.com/",
-   "feed": "",
-   "source": "",
-   "status": "partial",
-   "items": 0,
-   "mentions": 0,
-   "message": "Can't read this site directly (https://ruidosonews.com/feed/: returned a web page, not a feed; no RSS feed or news sitemap found (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
   },
   {
    "name": "Rádio CBN",
@@ -2701,6 +2651,16 @@
    "message": "Can't read this site directly (homepage answered HTTP 402; no RSS feed or news sitemap found (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
   },
   {
+   "name": "Seattle Times",
+   "website": "https://www.seattletimes.com/",
+   "feed": "",
+   "source": "",
+   "status": "partial",
+   "items": 0,
+   "mentions": 0,
+   "message": "Can't read this site directly (https://www.seattletimes.com/feed/: HTTP 202; homepage answered HTTP 202; no RSS feed or news sitemap found (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
+  },
+  {
    "name": "Segodnya",
    "website": "https://www.segodnya.ua/ua/allnews.html",
    "feed": "",
@@ -2789,6 +2749,16 @@
    "items": 0,
    "mentions": 0,
    "message": "Can't read this site directly (homepage answered HTTP 402; no RSS feed or news sitemap found (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
+  },
+  {
+   "name": "Spokesman-Review",
+   "website": "https://www.spokesman.com/",
+   "feed": "",
+   "source": "",
+   "status": "partial",
+   "items": 0,
+   "mentions": 0,
+   "message": "Can't read this site directly (https://www.spokesman.com/feeds/stories/: HTTP 403; site blocks automated readers (HTTP 403) (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
   },
   {
    "name": "Springfield News-Leader",
@@ -2901,6 +2871,16 @@
    "message": "Can't read this site directly (homepage unreachable (ConnectionError) (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
   },
   {
+   "name": "TVN24",
+   "website": "https://tvn24.pl",
+   "feed": "",
+   "source": "",
+   "status": "partial",
+   "items": 0,
+   "mentions": 0,
+   "message": "Can't read this site directly (https://tvn24.pl/najnowsze.xml: HTTP 403; site blocks automated readers (HTTP 403)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
+  },
+  {
    "name": "Tallahassee Democrat",
    "website": "https://www.tallahassee.com/",
    "feed": "",
@@ -2928,7 +2908,7 @@
    "status": "partial",
    "items": 0,
    "mentions": 0,
-   "message": "Can't read this site directly (https://www.texasmonthly.com/feed/: HTTP 403; site blocks automated readers (HTTP 403) (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
+   "message": "Can't read this site directly (https://www.texasmonthly.com/feed/: HTTP 403; site blocks automated readers (HTTP 403)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
   },
   {
    "name": "Texas Observer",
@@ -3482,16 +3462,6 @@
   },
   {
    "name": "The Telegraph",
-   "website": "https://www.telegraph.co.uk/",
-   "feed": "",
-   "source": "",
-   "status": "partial",
-   "items": 0,
-   "mentions": 1,
-   "message": "Can't read this site directly (https://www.telegraph.co.uk/rss/: HTTP 402; homepage answered HTTP 402; no RSS feed or news sitemap found). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
-  },
-  {
-   "name": "The Telegraph",
    "website": "https://www.macon.com",
    "feed": "",
    "source": "",
@@ -3631,16 +3601,6 @@
    "message": "Can't read this site directly (homepage answered HTTP 402; no RSS feed or news sitemap found (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
   },
   {
-   "name": "Tucson Sentinel",
-   "website": "http://www.tucsonsentinel.com/",
-   "feed": "",
-   "source": "",
-   "status": "partial",
-   "items": 0,
-   "mentions": 0,
-   "message": "Can't read this site directly (https://www.tucsonsentinel.com/index.php/site/rss: HTTP 403; site blocks automated readers (HTTP 403) (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
-  },
-  {
    "name": "Tuscaloosa News",
    "website": "https://www.tuscaloosanews.com/",
    "feed": "",
@@ -3749,16 +3709,6 @@
    "items": 0,
    "mentions": 0,
    "message": "Can't read this site directly (homepage answered HTTP 402; no RSS feed or news sitemap found (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
-  },
-  {
-   "name": "Voices of Monterey Bay",
-   "website": "https://voicesofmontereybay.org/",
-   "feed": "",
-   "source": "",
-   "status": "partial",
-   "items": 0,
-   "mentions": 0,
-   "message": "Can't read this site directly (https://voicesofmontereybay.org/feed/: returned a web page, not a feed; no RSS feed or news sitemap found (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
   },
   {
    "name": "Vrye Weekblad",
@@ -3931,6 +3881,16 @@
    "message": "Can't read this site directly (homepage answered HTTP 402; no RSS feed or news sitemap found (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
   },
   {
+   "name": "Y-City News",
+   "website": "https://ycitynews.com/",
+   "feed": "",
+   "source": "",
+   "status": "partial",
+   "items": 0,
+   "mentions": 0,
+   "message": "Can't read this site directly (https://ycitynews.com/feed/: HTTP 403; site blocks automated readers (HTTP 403) (checked again weekly)). Covered by Google News headline search of the site, plus GDELT and the general Google News search."
+  },
+  {
    "name": "Yale Daily News",
    "website": "https://yaledailynews.com/",
    "feed": "",
@@ -4041,12 +4001,22 @@
    "message": ""
   },
   {
+   "name": "100Reporters",
+   "website": "http://100r.org/",
+   "feed": "https://100r.org/feed/",
+   "source": "feed",
+   "status": "ok",
+   "items": 0,
+   "mentions": 0,
+   "message": ""
+  },
+  {
    "name": "11Alive News",
    "website": "https://www.11alive.com",
    "feed": "https://www.11alive.com/feeds/syndication/rss/news",
    "source": "feed",
    "status": "ok",
-   "items": 9,
+   "items": 32,
    "mentions": 0,
    "message": ""
   },
@@ -4056,7 +4026,7 @@
    "feed": "https://www.12newsnow.com/feeds/syndication/rss/news",
    "source": "feed",
    "status": "ok",
-   "items": 6,
+   "items": 27,
    "mentions": 0,
    "message": ""
   },
@@ -4066,7 +4036,7 @@
    "feed": "https://www.13wmaz.com/feeds/syndication/rss/news",
    "source": "feed",
    "status": "ok",
-   "items": 12,
+   "items": 28,
    "mentions": 0,
    "message": ""
   },
@@ -4096,7 +4066,7 @@
    "feed": "https://www.1news.co.nz/arc/outboundfeeds/rss/?outputType=xml",
    "source": "feed",
    "status": "ok",
-   "items": 37,
+   "items": 67,
    "mentions": 0,
    "message": ""
   },
@@ -4106,7 +4076,7 @@
    "feed": "https://www.20minutes.fr/feeds/rss-une.xml",
    "source": "feed",
    "status": "ok",
-   "items": 24,
+   "items": 26,
    "mentions": 0,
    "message": ""
   },
@@ -4116,7 +4086,7 @@
    "feed": "https://www.404media.co/rss/",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -4126,7 +4096,7 @@
    "feed": "https://www.41nbc.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 13,
    "mentions": 0,
    "message": ""
   },
@@ -4136,7 +4106,7 @@
    "feed": "https://www.wowt.com/arc/outboundfeeds/rss/",
    "source": "feed",
    "status": "ok",
-   "items": 7,
+   "items": 20,
    "mentions": 0,
    "message": ""
   },
@@ -4146,7 +4116,7 @@
    "feed": "https://6abc.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 8,
+   "items": 17,
    "mentions": 0,
    "message": ""
   },
@@ -4156,7 +4126,7 @@
    "feed": "https://www.the74million.org/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 2,
+   "items": 4,
    "mentions": 0,
    "message": ""
   },
@@ -4166,7 +4136,7 @@
    "feed": "https://www.9news.com/feeds/syndication/rss/news/local",
    "source": "feed",
    "status": "ok",
-   "items": 2,
+   "items": 7,
    "mentions": 0,
    "message": ""
   },
@@ -4176,7 +4146,7 @@
    "feed": "https://9to5mac.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 23,
+   "items": 27,
    "mentions": 0,
    "message": ""
   },
@@ -4196,7 +4166,7 @@
    "feed": "https://abc3340.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 15,
+   "items": 78,
    "mentions": 0,
    "message": ""
   },
@@ -4236,7 +4206,7 @@
    "feed": "https://abc7.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 3,
+   "items": 15,
    "mentions": 0,
    "message": ""
   },
@@ -4246,7 +4216,7 @@
    "feed": "https://abc7news.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 11,
    "mentions": 0,
    "message": ""
   },
@@ -4256,7 +4226,7 @@
    "feed": "https://www.ansa.it/sito/ansait_rss.xml",
    "source": "feed",
    "status": "ok",
-   "items": 16,
+   "items": 28,
    "mentions": 0,
    "message": ""
   },
@@ -4286,7 +4256,7 @@
    "feed": "https://www.adnkronos.com/rss.xml",
    "source": "feed",
    "status": "ok",
-   "items": 18,
+   "items": 20,
    "mentions": 0,
    "message": ""
   },
@@ -4296,7 +4266,7 @@
    "feed": "https://www.aerotime.aero/feed",
    "source": "feed",
    "status": "ok",
-   "items": 10,
+   "items": 6,
    "mentions": 0,
    "message": ""
   },
@@ -4316,7 +4286,7 @@
    "feed": "https://aftermath.site/rss/",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 2,
    "mentions": 0,
    "message": ""
   },
@@ -4336,7 +4306,7 @@
    "feed": "https://apublica.org/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 4,
+   "items": 3,
    "mentions": 0,
    "message": ""
   },
@@ -4396,7 +4366,7 @@
    "feed": "https://www.apr.org/news-sitemap-content.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 13,
+   "items": 80,
    "mentions": 0,
    "message": ""
   },
@@ -4406,7 +4376,17 @@
    "feed": "https://www.alreporter.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 3,
+   "items": 0,
+   "mentions": 0,
+   "message": ""
+  },
+  {
+   "name": "Alamogordo Daily News",
+   "website": "https://www.alamogordonews.com/",
+   "feed": "https://alamogordonews.com/feed/",
+   "source": "feed",
+   "status": "ok",
+   "items": 9,
    "mentions": 0,
    "message": ""
   },
@@ -4416,7 +4396,7 @@
    "feed": "https://alaskapublic.org/news-sitemap-content.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 0,
+   "items": 2,
    "mentions": 0,
    "message": ""
   },
@@ -4426,7 +4406,7 @@
    "feed": "https://www.alaskasnewssource.com/arc/outboundfeeds/rss/?outputType=xml",
    "source": "feed",
    "status": "ok",
-   "items": 5,
+   "items": 20,
    "mentions": 0,
    "message": ""
   },
@@ -4436,17 +4416,7 @@
    "feed": "https://www.abqjournal.com/news?lab_viewport=newssitemap",
    "source": "sitemap",
    "status": "ok",
-   "items": 3,
-   "mentions": 0,
-   "message": ""
-  },
-  {
-   "name": "All in Her Head",
-   "website": "https://jessica.substack.com/",
-   "feed": "https://jessica.substack.com/feed",
-   "source": "feed",
-   "status": "ok",
-   "items": 3,
+   "items": 15,
    "mentions": 0,
    "message": ""
   },
@@ -4496,7 +4466,7 @@
    "feed": "https://www.adn.com/arc/outboundfeeds/rss/?outputType=xml",
    "source": "feed",
    "status": "ok",
-   "items": 7,
+   "items": 21,
    "mentions": 0,
    "message": ""
   },
@@ -4506,7 +4476,7 @@
    "feed": "https://anchoragepress.com/rss.xml",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -4516,7 +4486,7 @@
    "feed": "https://andscape.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -4536,7 +4506,7 @@
    "feed": "https://theappeal.org/theappeal",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -4546,7 +4516,7 @@
    "feed": "https://editorial.aristeguinoticias.com/news-sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 37,
+   "items": 39,
    "mentions": 0,
    "message": ""
   },
@@ -4566,7 +4536,7 @@
    "feed": "https://tucson.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 17,
+   "items": 40,
    "mentions": 0,
    "message": ""
   },
@@ -4576,7 +4546,7 @@
    "feed": "https://azdailysun.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 4,
+   "items": 16,
    "mentions": 0,
    "message": ""
   },
@@ -4586,7 +4556,7 @@
    "feed": "https://www.arkansasonline.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 4,
+   "items": 223,
    "mentions": 0,
    "message": ""
   },
@@ -4606,7 +4576,7 @@
    "feed": "https://arktimes.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 4,
    "mentions": 0,
    "message": ""
   },
@@ -4616,7 +4586,7 @@
    "feed": "https://arstechnica.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 4,
+   "items": 2,
    "mentions": 0,
    "message": ""
   },
@@ -4626,7 +4596,7 @@
    "feed": "https://arthasarokar.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 18,
+   "items": 17,
    "mentions": 0,
    "message": ""
   },
@@ -4636,7 +4606,7 @@
    "feed": "https://www.asahi.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 112,
+   "items": 51,
    "mentions": 0,
    "message": ""
   },
@@ -4646,7 +4616,7 @@
    "feed": "https://aawsat.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 202,
+   "items": 300,
    "mentions": 0,
    "message": ""
   },
@@ -4666,7 +4636,7 @@
    "feed": "https://ashland.news/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 4,
    "mentions": 0,
    "message": ""
   },
@@ -4676,7 +4646,7 @@
    "feed": "https://aspenjournalism.org/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -4686,7 +4656,7 @@
    "feed": "https://www.aspenpublicradio.org/news-sitemap-content.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 42,
+   "items": 57,
    "mentions": 0,
    "message": ""
   },
@@ -4696,7 +4666,7 @@
    "feed": "https://www.aspentimes.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 7,
+   "items": 15,
    "mentions": 0,
    "message": ""
   },
@@ -4706,7 +4676,7 @@
    "feed": "https://feeds.ajc.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 10,
+   "items": 36,
    "mentions": 0,
    "message": ""
   },
@@ -4756,7 +4726,7 @@
    "feed": "https://www.bbc.com/news/rss.xml",
    "source": "feed",
    "status": "ok",
-   "items": 33,
+   "items": 21,
    "mentions": 0,
    "message": ""
   },
@@ -4766,7 +4736,7 @@
    "feed": "https://feeds.bbci.co.uk/arabic/rss.xml",
    "source": "feed",
    "status": "ok",
-   "items": 10,
+   "items": 11,
    "mentions": 0,
    "message": ""
   },
@@ -4776,7 +4746,7 @@
    "feed": "https://feeds.bbci.co.uk/zhongwen/simp/rss.xml",
    "source": "feed",
    "status": "ok",
-   "items": 5,
+   "items": 10,
    "mentions": 0,
    "message": ""
   },
@@ -4786,7 +4756,7 @@
    "feed": "https://feeds.bbci.co.uk/mundo/rss.xml",
    "source": "feed",
    "status": "ok",
-   "items": 13,
+   "items": 15,
    "mentions": 0,
    "message": ""
   },
@@ -4796,7 +4766,7 @@
    "feed": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "source": "feed",
    "status": "ok",
-   "items": 27,
+   "items": 24,
    "mentions": 0,
    "message": ""
   },
@@ -4806,7 +4776,7 @@
    "feed": "https://feeds.bbci.co.uk/portuguese/rss.xml",
    "source": "feed",
    "status": "ok",
-   "items": 11,
+   "items": 16,
    "mentions": 0,
    "message": ""
   },
@@ -4816,7 +4786,7 @@
    "feed": "https://feeds.bbci.co.uk/persian/rss.xml",
    "source": "feed",
    "status": "ok",
-   "items": 12,
+   "items": 14,
    "mentions": 0,
    "message": ""
   },
@@ -4826,7 +4796,7 @@
    "feed": "https://feeds.bbci.co.uk/russian/rss.xml",
    "source": "feed",
    "status": "ok",
-   "items": 12,
+   "items": 16,
    "mentions": 0,
    "message": ""
   },
@@ -4836,7 +4806,7 @@
    "feed": "https://feeds.bbci.co.uk/turkce/rss.xml",
    "source": "feed",
    "status": "ok",
-   "items": 9,
+   "items": 13,
    "mentions": 0,
    "message": ""
   },
@@ -4846,7 +4816,7 @@
    "feed": "https://feeds.bbci.co.uk/ukrainian/rss.xml",
    "source": "feed",
    "status": "ok",
-   "items": 9,
+   "items": 10,
    "mentions": 0,
    "message": ""
   },
@@ -4876,7 +4846,7 @@
    "feed": "https://babylonbee.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -4906,7 +4876,7 @@
    "feed": "https://www.bakersfield.com/rss",
    "source": "feed",
    "status": "ok",
-   "items": 4,
+   "items": 10,
    "mentions": 0,
    "message": ""
   },
@@ -4916,7 +4886,7 @@
    "feed": "https://balkaninsight.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 8,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -4926,7 +4896,7 @@
    "feed": "https://www.thebaltimorebanner.com/arc/outboundfeeds/rss/?outputType=xml",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 16,
    "mentions": 0,
    "message": ""
   },
@@ -4976,7 +4946,7 @@
    "feed": "https://www.bangordailynews.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 10,
+   "items": 20,
    "mentions": 0,
    "message": ""
   },
@@ -4996,7 +4966,7 @@
    "feed": "https://www.newsletter.co.uk/rss",
    "source": "feed",
    "status": "ok",
-   "items": 47,
+   "items": 16,
    "mentions": 0,
    "message": ""
   },
@@ -5016,7 +4986,7 @@
    "feed": "https://www.bt.no/rss?characteristicsHotness=50..100",
    "source": "feed",
    "status": "ok",
-   "items": 32,
+   "items": 36,
    "mentions": 0,
    "message": ""
   },
@@ -5026,7 +4996,7 @@
    "feed": "http://berkshireeagle.com/sitemapindex.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 2,
+   "items": 27,
    "mentions": 0,
    "message": ""
   },
@@ -5046,7 +5016,7 @@
    "feed": "http://www.bild.de/rss-feeds/rss-16725492,feed=home.bild.html",
    "source": "feed",
    "status": "ok",
-   "items": 98,
+   "items": 100,
    "mentions": 0,
    "message": ""
   },
@@ -5056,7 +5026,7 @@
    "feed": "https://billingsgazette.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 3,
+   "items": 28,
    "mentions": 0,
    "message": ""
   },
@@ -5067,6 +5037,16 @@
    "source": "feed",
    "status": "ok",
    "items": 0,
+   "mentions": 0,
+   "message": ""
+  },
+  {
+   "name": "BirminghamWatch",
+   "website": "http://birminghamwatch.org/",
+   "feed": "https://birminghamwatch.org/feed/",
+   "source": "feed",
+   "status": "ok",
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -5086,7 +5066,7 @@
    "feed": "https://blackbygod.org/feed",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 2,
    "mentions": 0,
    "message": ""
   },
@@ -5106,7 +5086,7 @@
    "feed": "https://feeds.bleacherreport.com/articles",
    "source": "feed",
    "status": "ok",
-   "items": 16,
+   "items": 174,
    "mentions": 0,
    "message": ""
   },
@@ -5126,7 +5106,7 @@
    "feed": "https://boingboing.net/feed",
    "source": "feed",
    "status": "ok",
-   "items": 8,
+   "items": 16,
    "mentions": 0,
    "message": ""
   },
@@ -5136,7 +5116,7 @@
    "feed": "https://www.bonappetit.com/feed/rss",
    "source": "feed",
    "status": "ok",
-   "items": 10,
+   "items": 13,
    "mentions": 0,
    "message": ""
   },
@@ -5166,7 +5146,7 @@
    "feed": "https://www.bostonglobe.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 28,
+   "items": 92,
    "mentions": 0,
    "message": ""
   },
@@ -5186,7 +5166,7 @@
    "feed": "https://binj.news/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -5196,7 +5176,7 @@
    "feed": "https://www.bgdailynews.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 10,
+   "items": 8,
    "mentions": 0,
    "message": ""
   },
@@ -5206,7 +5186,7 @@
    "feed": "https://breckenridgetexan.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -5226,7 +5206,7 @@
    "feed": "https://www.brooklynpaper.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 3,
    "mentions": 0,
    "message": ""
   },
@@ -5236,7 +5216,7 @@
    "feed": "https://www.buckscountyherald.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 5,
+   "items": 6,
    "mentions": 0,
    "message": ""
   },
@@ -5246,7 +5226,7 @@
    "feed": "https://buffalonews.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 20,
+   "items": 24,
    "mentions": 0,
    "message": ""
   },
@@ -5256,7 +5236,7 @@
    "feed": "https://www.thebulwark.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 4,
+   "items": 10,
    "mentions": 0,
    "message": ""
   },
@@ -5266,7 +5246,7 @@
    "feed": "https://www.thetimesnews.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 0,
+   "items": 5,
    "mentions": 0,
    "message": ""
   },
@@ -5276,7 +5256,7 @@
    "feed": "https://www.buzzfeed.com/index.xml",
    "source": "feed",
    "status": "ok",
-   "items": 42,
+   "items": 44,
    "mentions": 0,
    "message": ""
   },
@@ -5286,7 +5266,7 @@
    "feed": "https://www.cbc.ca/webfeed/rss/rss-topstories",
    "source": "feed",
    "status": "ok",
-   "items": 19,
+   "items": 20,
    "mentions": 0,
    "message": ""
   },
@@ -5296,7 +5276,7 @@
    "feed": "https://www.cbsnews.com/latest/rss/main",
    "source": "feed",
    "status": "ok",
-   "items": 25,
+   "items": 28,
    "mentions": 0,
    "message": ""
   },
@@ -5316,7 +5296,7 @@
    "feed": "https://www.cbs46.com/arc/outboundfeeds/rss/?outputType=xml",
    "source": "feed",
    "status": "ok",
-   "items": 9,
+   "items": 20,
    "mentions": 0,
    "message": ""
   },
@@ -5326,7 +5306,7 @@
    "feed": "https://www.cbs7.com/arc/outboundfeeds/rss/?outputType=xml",
    "source": "feed",
    "status": "ok",
-   "items": 6,
+   "items": 20,
    "mentions": 0,
    "message": ""
   },
@@ -5346,7 +5326,7 @@
    "feed": "https://www.cnet.com/rss/all/",
    "source": "feed",
    "status": "ok",
-   "items": 7,
+   "items": 9,
    "mentions": 0,
    "message": ""
   },
@@ -5356,7 +5336,7 @@
    "feed": "https://www.cnn.com/sitemap/news.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 87,
+   "items": 123,
    "mentions": 0,
    "message": ""
   },
@@ -5376,7 +5356,7 @@
    "feed": "https://correctiv.org/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 6,
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -5396,7 +5376,7 @@
    "feed": "https://www.ctvnews.ca/arc/outboundfeeds/rss/?outputType=xml",
    "source": "feed",
    "status": "ok",
-   "items": 98,
+   "items": 100,
    "mentions": 0,
    "message": ""
   },
@@ -5406,19 +5386,19 @@
    "feed": "https://cadenaser.com/arc/outboundfeeds/rss/?outputType=xml",
    "source": "feed",
    "status": "ok",
-   "items": 97,
+   "items": 100,
    "mentions": 0,
    "message": ""
   },
   {
    "name": "Calgary Herald",
    "website": "https://calgaryherald.com/",
-   "feed": "https://calgaryherald.com/feed/atom",
-   "source": "feed",
+   "feed": "https://calgaryherald.com/news-sitemap.xml",
+   "source": "sitemap",
    "status": "ok",
-   "items": 10,
+   "items": 25,
    "mentions": 0,
-   "message": ""
+   "message": "Found news sitemap automatically"
   },
   {
    "name": "Calmatters",
@@ -5426,7 +5406,7 @@
    "feed": "https://calmatters.org/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -5446,7 +5426,7 @@
    "feed": "http://www.capradio.org/sitemap",
    "source": "sitemap",
    "status": "ok",
-   "items": 0,
+   "items": 10,
    "mentions": 0,
    "message": ""
   },
@@ -5486,7 +5466,17 @@
    "feed": "https://capitolnewsillinois.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 0,
+   "mentions": 0,
+   "message": ""
+  },
+  {
+   "name": "Carlsbad Current-Argus",
+   "website": "https://www.currentargus.com/",
+   "feed": "https://currentargus.com/feed/",
+   "source": "feed",
+   "status": "ok",
+   "items": 10,
    "mentions": 0,
    "message": ""
   },
@@ -5506,7 +5496,7 @@
    "feed": "https://trib.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 5,
+   "items": 16,
    "mentions": 0,
    "message": ""
   },
@@ -5516,7 +5506,7 @@
    "feed": "https://www.thegazette.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 22,
+   "items": 46,
    "mentions": 0,
    "message": ""
   },
@@ -5536,7 +5526,7 @@
    "feed": "https://www.centraloregondaily.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 35,
+   "items": 202,
    "mentions": 0,
    "message": ""
   },
@@ -5566,7 +5556,7 @@
    "feed": "https://www.wvgazettemail.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 2,
+   "items": 40,
    "mentions": 0,
    "message": ""
   },
@@ -5576,7 +5566,7 @@
    "feed": "https://charliehebdo.fr/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -5586,7 +5576,7 @@
    "feed": "https://chequeado.com/feed/?post_type=nota",
    "source": "feed",
    "status": "ok",
-   "items": 2,
+   "items": 3,
    "mentions": 0,
    "message": ""
   },
@@ -5596,7 +5586,7 @@
    "feed": "https://www.bayjournal.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 2,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -5606,7 +5596,7 @@
    "feed": "https://www.chess.com/rss/news",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 4,
    "mentions": 0,
    "message": ""
   },
@@ -5616,7 +5606,7 @@
    "feed": "https://en.chessbase.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 6,
    "mentions": 0,
    "message": ""
   },
@@ -5626,7 +5616,7 @@
    "feed": "https://chicagoreader.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -5636,7 +5626,7 @@
    "feed": "https://www.chicagoreporter.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -5646,7 +5636,7 @@
    "feed": "https://chicago.suntimes.com/rss/index.xml",
    "source": "feed",
    "status": "ok",
-   "items": 11,
+   "items": 48,
    "mentions": 0,
    "message": ""
   },
@@ -5686,7 +5676,7 @@
    "feed": "https://www.chunichi.co.jp/sitemap_news.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 189,
+   "items": 209,
    "mentions": 0,
    "message": ""
   },
@@ -5706,7 +5696,7 @@
    "feed": "https://www.cityandstateny.com/rss/all/",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -5716,7 +5706,7 @@
    "feed": "https://www.city-journal.org/rss.xml",
    "source": "feed",
    "status": "ok",
-   "items": 2,
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -5746,7 +5736,7 @@
    "feed": "https://civil.ge/feed",
    "source": "feed",
    "status": "ok",
-   "items": 5,
+   "items": 4,
    "mentions": 0,
    "message": ""
   },
@@ -5756,7 +5746,7 @@
    "feed": "https://civio.es/feed.xml",
    "source": "feed",
    "status": "ok",
-   "items": 2,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -5796,7 +5786,7 @@
    "feed": "https://gazette.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 7,
+   "items": 10,
    "mentions": 0,
    "message": ""
   },
@@ -5806,7 +5796,7 @@
    "feed": "https://coloradosun.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 6,
    "mentions": 0,
    "message": ""
   },
@@ -5826,7 +5816,7 @@
    "feed": "https://www.columbiamissourian.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 4,
+   "items": 16,
    "mentions": 0,
    "message": ""
   },
@@ -5836,7 +5826,7 @@
    "feed": "https://www.commondreams.org/feeds/feed.rss",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -5846,7 +5836,7 @@
    "feed": "https://ctmirror.org/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 4,
    "mentions": 0,
    "message": ""
   },
@@ -5866,7 +5856,7 @@
    "feed": "https://www.omnycontent.com/d/playlist/ac0be969-d7df-460c-a66c-a6f900e1ebd1/1870de1b-7864-473e-b82a-abcd00deaf90/587706cc-e4f8-4273-a82b-abcd00df3581/podcast.rss",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -5896,7 +5886,7 @@
    "feed": "https://xml2.corriereobjects.it/feed-hp/homepage-restyle-2025.xml",
    "source": "feed",
    "status": "ok",
-   "items": 101,
+   "items": 108,
    "mentions": 0,
    "message": ""
   },
@@ -5906,7 +5896,7 @@
    "feed": "https://www.crikey.com.au/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 7,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -5916,7 +5906,7 @@
    "feed": "https://www.cronista.com/arc/outboundfeeds/rss/?outputType=xml",
    "source": "feed",
    "status": "ok",
-   "items": 97,
+   "items": 100,
    "mentions": 0,
    "message": ""
   },
@@ -5926,7 +5916,7 @@
    "feed": "https://www.cronica.com.ar/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 95,
+   "items": 100,
    "mentions": 0,
    "message": ""
   },
@@ -5966,7 +5956,7 @@
    "feed": "https://rss.dw.com/rdf/rss-ar-all",
    "source": "feed",
    "status": "ok",
-   "items": 13,
+   "items": 17,
    "mentions": 0,
    "message": ""
   },
@@ -5976,7 +5966,7 @@
    "feed": "https://rss.dw.com/rdf/rss-br-all",
    "source": "feed",
    "status": "ok",
-   "items": 13,
+   "items": 19,
    "mentions": 0,
    "message": ""
   },
@@ -5986,7 +5976,7 @@
    "feed": "https://rss.dw.com/rdf/rss-chi-all",
    "source": "feed",
    "status": "ok",
-   "items": 8,
+   "items": 12,
    "mentions": 0,
    "message": ""
   },
@@ -5996,7 +5986,7 @@
    "feed": "https://rss.dw.com/rdf/rss-en-all",
    "source": "feed",
    "status": "ok",
-   "items": 23,
+   "items": 30,
    "mentions": 0,
    "message": ""
   },
@@ -6006,7 +5996,7 @@
    "feed": "https://rss.dw.com/rdf/rss-sp-all",
    "source": "feed",
    "status": "ok",
-   "items": 17,
+   "items": 13,
    "mentions": 0,
    "message": ""
   },
@@ -6016,7 +6006,7 @@
    "feed": "https://rss.dw.com/rdf/rss-de-all",
    "source": "feed",
    "status": "ok",
-   "items": 15,
+   "items": 13,
    "mentions": 0,
    "message": ""
   },
@@ -6026,7 +6016,7 @@
    "feed": "https://rss.dw.com/rdf/rss-per-all",
    "source": "feed",
    "status": "ok",
-   "items": 9,
+   "items": 12,
    "mentions": 0,
    "message": ""
   },
@@ -6036,7 +6026,7 @@
    "feed": "https://rss.dw.com/rdf/rss-ru-all",
    "source": "feed",
    "status": "ok",
-   "items": 24,
+   "items": 25,
    "mentions": 0,
    "message": ""
   },
@@ -6046,7 +6036,7 @@
    "feed": "https://rss.dw.com/rdf/rss-tur-all",
    "source": "feed",
    "status": "ok",
-   "items": 14,
+   "items": 15,
    "mentions": 0,
    "message": ""
   },
@@ -6056,7 +6046,7 @@
    "feed": "https://www.dagbladet.no/rss/",
    "source": "feed",
    "status": "ok",
-   "items": 36,
+   "items": 37,
    "mentions": 0,
    "message": ""
   },
@@ -6066,7 +6056,7 @@
    "feed": "https://services.dn.no/api/feed/rss/",
    "source": "feed",
    "status": "ok",
-   "items": 33,
+   "items": 6,
    "mentions": 0,
    "message": ""
   },
@@ -6076,7 +6066,7 @@
    "feed": "https://www.dagsavisen.no/rss",
    "source": "feed",
    "status": "ok",
-   "items": 111,
+   "items": 70,
    "mentions": 0,
    "message": ""
   },
@@ -6086,7 +6076,7 @@
    "feed": "https://www.thedailybeast.com/arc/outboundfeeds/rss/articles",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 98,
    "mentions": 0,
    "message": ""
   },
@@ -6096,7 +6086,7 @@
    "feed": "https://api.dailycaller.com/?feed=full&key=abad8678eeda58de4efcc7e9a704d008",
    "source": "feed",
    "status": "ok",
-   "items": 14,
+   "items": 17,
    "mentions": 0,
    "message": ""
   },
@@ -6126,7 +6116,7 @@
    "feed": "https://www.dailyecho.co.uk/news/rss/",
    "source": "feed",
    "status": "ok",
-   "items": 43,
+   "items": 50,
    "mentions": 0,
    "message": ""
   },
@@ -6146,7 +6136,7 @@
    "feed": "https://www.heraldscotland.com/news/rss/",
    "source": "feed",
    "status": "ok",
-   "items": 50,
+   "items": 47,
    "mentions": 0,
    "message": ""
   },
@@ -6166,7 +6156,7 @@
    "feed": "https://www.dailymail.com/home/index.rss",
    "source": "feed",
    "status": "ok",
-   "items": 130,
+   "items": 107,
    "mentions": 0,
    "message": ""
   },
@@ -6176,7 +6166,7 @@
    "feed": "https://www.dailymaverick.co.za/rss",
    "source": "feed",
    "status": "ok",
-   "items": 33,
+   "items": 14,
    "mentions": 0,
    "message": ""
   },
@@ -6196,7 +6186,7 @@
    "feed": "https://www.dailynebraskan.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 0,
+   "items": 7,
    "mentions": 0,
    "message": ""
   },
@@ -6206,7 +6196,7 @@
    "feed": "https://www.nydailynews.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 15,
+   "items": 48,
    "mentions": 0,
    "message": ""
   },
@@ -6236,7 +6226,7 @@
    "feed": "https://www.snl24.com/arc/outboundfeeds/sitemap-news-index/?outputType=xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 23,
+   "items": 21,
    "mentions": 0,
    "message": ""
   },
@@ -6246,7 +6236,7 @@
    "feed": "https://www.dailywire.com/feeds/rss.xml",
    "source": "feed",
    "status": "ok",
-   "items": 19,
+   "items": 23,
    "mentions": 0,
    "message": ""
   },
@@ -6256,7 +6246,7 @@
    "feed": "https://dailyyonder.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -6266,7 +6256,7 @@
    "feed": "https://www.bhaskar.com/rss-v1--category-1944.xml",
    "source": "feed",
    "status": "ok",
-   "items": 4,
+   "items": 5,
    "mentions": 0,
    "message": ""
   },
@@ -6276,7 +6266,7 @@
    "feed": "https://www.jagran.com/all-news-sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 399,
+   "items": 400,
    "mentions": 0,
    "message": ""
   },
@@ -6291,10 +6281,10 @@
    "message": ""
   },
   {
-   "name": "DePaulia",
-   "website": "https://depauliaonline.com/",
-   "feed": "https://depauliaonline.com/feed/",
-   "source": "feed",
+   "name": "Daraj",
+   "website": "https://daraj.media",
+   "feed": "https://daraj.media/sitemap_index.xml",
+   "source": "sitemap",
    "status": "ok",
    "items": 0,
    "mentions": 0,
@@ -6306,7 +6296,7 @@
    "feed": "https://deadline.com/feed/rss/",
    "source": "feed",
    "status": "ok",
-   "items": 7,
+   "items": 11,
    "mentions": 0,
    "message": ""
   },
@@ -6316,7 +6306,7 @@
    "feed": "https://deadspin.com/rss",
    "source": "feed",
    "status": "ok",
-   "items": 5,
+   "items": 13,
    "mentions": 0,
    "message": ""
   },
@@ -6336,7 +6326,7 @@
    "feed": "https://defector.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 2,
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -6346,7 +6336,7 @@
    "feed": "https://www.delawarepublic.org/news-sitemap-content.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 14,
+   "items": 83,
    "mentions": 0,
    "message": ""
   },
@@ -6366,7 +6356,7 @@
    "feed": "https://www.demingheadlight.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 4,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -6396,7 +6386,7 @@
    "feed": "https://www.denver7.com/index.rss",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 3,
    "mentions": 0,
    "message": ""
   },
@@ -6406,7 +6396,7 @@
    "feed": "https://www.spiegel.de/schlagzeilen/index.rss",
    "source": "feed",
    "status": "ok",
-   "items": 30,
+   "items": 29,
    "mentions": 0,
    "message": ""
   },
@@ -6416,7 +6406,7 @@
    "feed": "https://www.derstandard.at/rss",
    "source": "feed",
    "status": "ok",
-   "items": 117,
+   "items": 131,
    "mentions": 0,
    "message": ""
   },
@@ -6426,7 +6416,7 @@
    "feed": "https://www.deseret.com/rss/latest.rss",
    "source": "feed",
    "status": "ok",
-   "items": 8,
+   "items": 20,
    "mentions": 0,
    "message": ""
   },
@@ -6436,7 +6426,7 @@
    "feed": "https://www.desertoracle.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -6456,7 +6446,7 @@
    "feed": "https://detector.media/rss/",
    "source": "feed",
    "status": "ok",
-   "items": 26,
+   "items": 30,
    "mentions": 0,
    "message": ""
   },
@@ -6496,7 +6486,7 @@
    "feed": "https://newsfeed.zeit.de/index",
    "source": "feed",
    "status": "ok",
-   "items": 14,
+   "items": 15,
    "mentions": 0,
    "message": ""
   },
@@ -6536,7 +6526,7 @@
    "feed": "https://documentedny.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -6556,7 +6546,7 @@
    "feed": "https://dronedj.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 2,
    "mentions": 0,
    "message": ""
   },
@@ -6566,7 +6556,7 @@
    "feed": "https://www.telegraphherald.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 3,
+   "items": 111,
    "mentions": 0,
    "message": ""
   },
@@ -6576,7 +6566,7 @@
    "feed": "https://www.eonline.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 5,
+   "items": 30,
    "mentions": 0,
    "message": ""
   },
@@ -6601,6 +6591,16 @@
    "message": ""
   },
   {
+   "name": "East Lansing Info",
+   "website": "http://www.eastlansinginfo.news/",
+   "feed": "https://eastlansinginfo.news/feed/",
+   "source": "feed",
+   "status": "ok",
+   "items": 2,
+   "mentions": 0,
+   "message": ""
+  },
+  {
    "name": "Eater",
    "website": "https://www.eater.com/",
    "feed": "https://www.eater.com/rss/index.xml",
@@ -6616,7 +6616,7 @@
    "feed": "https://www.leadertelegram.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 4,
+   "items": 8,
    "mentions": 0,
    "message": ""
   },
@@ -6626,7 +6626,7 @@
    "feed": "https://www.elcorreo.com/rss/2.0/?section=",
    "source": "feed",
    "status": "ok",
-   "items": 100,
+   "items": 97,
    "mentions": 0,
    "message": ""
   },
@@ -6636,7 +6636,7 @@
    "feed": "https://www.elmundo.es/rss/googlenews/portada.xml",
    "source": "feed",
    "status": "ok",
-   "items": 31,
+   "items": 32,
    "mentions": 0,
    "message": ""
   },
@@ -6656,7 +6656,7 @@
    "feed": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
    "source": "feed",
    "status": "ok",
-   "items": 118,
+   "items": 123,
    "mentions": 0,
    "message": ""
   },
@@ -6666,7 +6666,7 @@
    "feed": "https://www.elperiodico.com/es/cds/rss/?id=board.xml",
    "source": "feed",
    "status": "ok",
-   "items": 110,
+   "items": 123,
    "mentions": 0,
    "message": ""
   },
@@ -6686,7 +6686,7 @@
    "feed": "https://www.eluniversal.com.mx/arc/outboundfeeds/rss/?outputType=xml",
    "source": "feed",
    "status": "ok",
-   "items": 61,
+   "items": 50,
    "mentions": 0,
    "message": ""
   },
@@ -6696,7 +6696,7 @@
    "feed": "https://www.engadget.com/category/news/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 3,
+   "items": 20,
    "mentions": 0,
    "message": ""
   },
@@ -6706,7 +6706,7 @@
    "feed": "https://www.theepochtimes.com/sitemap/sitemap-news.xml.gz",
    "source": "sitemap",
    "status": "ok",
-   "items": 106,
+   "items": 136,
    "mentions": 0,
    "message": ""
   },
@@ -6756,7 +6756,7 @@
    "feed": "https://evanstonroundtable.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 2,
+   "items": 6,
    "mentions": 0,
    "message": ""
   },
@@ -6766,7 +6766,7 @@
    "feed": "https://www.standard.co.uk/rss",
    "source": "feed",
    "status": "ok",
-   "items": 91,
+   "items": 93,
    "mentions": 0,
    "message": ""
   },
@@ -6786,7 +6786,7 @@
    "feed": "https://www.excelsior.com.mx/rss",
    "source": "feed",
    "status": "ok",
-   "items": 38,
+   "items": 44,
    "mentions": 0,
    "message": ""
   },
@@ -6796,7 +6796,7 @@
    "feed": "https://eyethunews.co.za/feed",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -6826,7 +6826,7 @@
    "feed": "https://www.fox29.com/rss.xml",
    "source": "feed",
    "status": "ok",
-   "items": 3,
+   "items": 11,
    "mentions": 0,
    "message": ""
   },
@@ -6836,7 +6836,7 @@
    "feed": "https://www.newsminer.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 20,
+   "items": 37,
    "mentions": 0,
    "message": ""
   },
@@ -6846,7 +6846,7 @@
    "feed": "https://fair.org/feed/podcast/",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -6856,7 +6856,7 @@
    "feed": "https://thefederalist.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 3,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -6876,7 +6876,7 @@
    "feed": "https://financialpost.com/news-sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 11,
+   "items": 8,
    "mentions": 0,
    "message": ""
   },
@@ -6886,7 +6886,7 @@
    "feed": "https://www.elfinanciero.com.mx/rss/",
    "source": "feed",
    "status": "ok",
-   "items": 97,
+   "items": 94,
    "mentions": 0,
    "message": ""
   },
@@ -6906,7 +6906,7 @@
    "feed": "https://www.firstthings.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 15,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -6926,7 +6926,7 @@
    "feed": "https://www.floridabulldog.org/feed",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -6937,6 +6937,16 @@
    "source": "feed",
    "status": "ok",
    "items": 1,
+   "mentions": 0,
+   "message": ""
+  },
+  {
+   "name": "Florida Politics",
+   "website": "https://floridapolitics.com/",
+   "feed": "https://floridapolitics.com/feed/",
+   "source": "feed",
+   "status": "ok",
+   "items": 5,
    "mentions": 0,
    "message": ""
   },
@@ -6956,7 +6966,7 @@
    "feed": "https://foreignpolicy.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 3,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -6966,7 +6976,7 @@
    "feed": "https://fortworthreport.org/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 10,
    "mentions": 0,
    "message": ""
   },
@@ -6976,7 +6986,7 @@
    "feed": "https://diariodonordeste.verdesmares.com.br/cmlink/feed-1.3009099",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 2,
    "mentions": 0,
    "message": ""
   },
@@ -6996,7 +7006,7 @@
    "feed": "https://www.kptv.com/arc/outboundfeeds/rss/?outputType=xml",
    "source": "feed",
    "status": "ok",
-   "items": 9,
+   "items": 19,
    "mentions": 0,
    "message": ""
   },
@@ -7016,7 +7026,7 @@
    "feed": "https://www.fox5atlanta.com/rss.xml",
    "source": "feed",
    "status": "ok",
-   "items": 4,
+   "items": 23,
    "mentions": 0,
    "message": ""
   },
@@ -7026,7 +7036,7 @@
    "feed": "https://www.fox5ny.com/rss.xml",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 10,
    "mentions": 0,
    "message": ""
   },
@@ -7056,7 +7066,7 @@
    "feed": "https://api.foxsports.com/v2/content/optimized-rss?partnerKey=MB0Wehpmuj2lUhuRhQaafhBjAJqaPU244mlTDK1i&size=30",
    "source": "feed",
    "status": "ok",
-   "items": 10,
+   "items": 20,
    "mentions": 0,
    "message": ""
   },
@@ -7106,7 +7116,7 @@
    "feed": "https://www.state-journal.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 10,
    "mentions": 0,
    "message": ""
   },
@@ -7116,7 +7126,7 @@
    "feed": "https://www.fredericknewspost.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 0,
+   "items": 15,
    "mentions": 0,
    "message": ""
   },
@@ -7146,7 +7156,7 @@
    "feed": "https://futurism.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 4,
+   "items": 15,
    "mentions": 0,
    "message": ""
   },
@@ -7156,7 +7166,7 @@
    "feed": "https://www.gainesvilletimes.com/rss/",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 5,
    "mentions": 0,
    "message": ""
   },
@@ -7166,7 +7176,7 @@
    "feed": "https://www.galvnews.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 0,
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -7186,7 +7196,7 @@
    "feed": "https://www.gazetadopovo.com.br/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 139,
+   "items": 176,
    "mentions": 0,
    "message": ""
   },
@@ -7196,7 +7206,7 @@
    "feed": "https://www.gazeta.ru/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 55,
+   "items": 52,
    "mentions": 0,
    "message": ""
   },
@@ -7206,7 +7216,7 @@
    "feed": "https://www.gpb.org/news/rss.xml",
    "source": "feed",
    "status": "ok",
-   "items": 6,
+   "items": 19,
    "mentions": 0,
    "message": ""
   },
@@ -7216,17 +7226,7 @@
    "feed": "https://www.gigharbornow.org/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 3,
-   "mentions": 0,
-   "message": ""
-  },
-  {
-   "name": "Gizmodo",
-   "website": "https://gizmodo.com/",
-   "feed": "https://gizmodo.com/feed",
-   "source": "feed",
-   "status": "ok",
-   "items": 20,
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -7246,7 +7246,7 @@
    "feed": "https://globalvoices.org/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 3,
    "mentions": 0,
    "message": ""
   },
@@ -7266,7 +7266,7 @@
    "feed": "https://gothamist.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 5,
+   "items": 8,
    "mentions": 0,
    "message": ""
   },
@@ -7286,7 +7286,7 @@
    "feed": "https://www.grandforksherald.com/index.rss",
    "source": "feed",
    "status": "ok",
-   "items": 16,
+   "items": 45,
    "mentions": 0,
    "message": ""
   },
@@ -7296,7 +7296,7 @@
    "feed": "https://thegrio.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 19,
+   "items": 14,
    "mentions": 0,
    "message": ""
   },
@@ -7306,7 +7306,7 @@
    "feed": "https://grist.org/feed",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 2,
    "mentions": 0,
    "message": ""
   },
@@ -7316,7 +7316,7 @@
    "feed": "https://www.gwinnettdailypost.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 2,
+   "items": 18,
    "mentions": 0,
    "message": ""
   },
@@ -7326,7 +7326,7 @@
    "feed": "https://www.haaretz.co.il/news-sitemap-content.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 74,
+   "items": 100,
    "mentions": 0,
    "message": ""
   },
@@ -7376,7 +7376,7 @@
    "feed": "https://www.hawaiipublicradio.org/news-sitemap-content.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 10,
+   "items": 48,
    "mentions": 0,
    "message": ""
   },
@@ -7386,7 +7386,7 @@
    "feed": "https://www.hawaiitribune-herald.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 39,
    "mentions": 0,
    "message": ""
   },
@@ -7426,7 +7426,7 @@
    "feed": "https://api.livehindustan.com/feeds/rss/weather/rssfeed.xml",
    "source": "feed",
    "status": "ok",
-   "items": 2,
+   "items": 4,
    "mentions": 0,
    "message": ""
   },
@@ -7436,7 +7436,7 @@
    "feed": "https://www.hollywoodreporter.com/feed/rss/",
    "source": "feed",
    "status": "ok",
-   "items": 2,
+   "items": 10,
    "mentions": 0,
    "message": ""
   },
@@ -7446,7 +7446,7 @@
    "feed": "https://www.civilbeat.org/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 3,
+   "items": 5,
    "mentions": 0,
    "message": ""
   },
@@ -7456,7 +7456,7 @@
    "feed": "https://www.staradvertiser.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 40,
    "mentions": 0,
    "message": ""
   },
@@ -7466,7 +7466,7 @@
    "feed": "https://hotair.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 10,
+   "items": 20,
    "mentions": 0,
    "message": ""
   },
@@ -7496,7 +7496,7 @@
    "feed": "https://hromadske.ua/sitemap/news.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 68,
+   "items": 90,
    "mentions": 0,
    "message": ""
   },
@@ -7506,7 +7506,7 @@
    "feed": "https://www.huffpost.com/static-assets/isolated/huffpostsitemapgeneratorjob-prod-public/us/sitemaps/sitemap-google-news.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 61,
+   "items": 83,
    "mentions": 0,
    "message": ""
   },
@@ -7516,7 +7516,7 @@
    "feed": "https://humanevents.com/feeds/all.xml",
    "source": "feed",
    "status": "ok",
-   "items": 4,
+   "items": 3,
    "mentions": 0,
    "message": ""
   },
@@ -7536,7 +7536,7 @@
    "feed": "https://isolezwelesixhosa.co.za/atom/",
    "source": "feed",
    "status": "ok",
-   "items": 6,
+   "items": 4,
    "mentions": 0,
    "message": ""
   },
@@ -7558,7 +7558,7 @@
    "status": "ok",
    "items": 10,
    "mentions": 0,
-   "message": "Found RSS feed automatically"
+   "message": ""
   },
   {
    "name": "Il Post",
@@ -7576,7 +7576,7 @@
    "feed": "https://ilanganews.co.za/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 2,
+   "items": 7,
    "mentions": 0,
    "message": ""
   },
@@ -7616,7 +7616,7 @@
    "feed": "https://www.indiatoday.in/rss/home",
    "source": "feed",
    "status": "ok",
-   "items": 108,
+   "items": 107,
    "mentions": 0,
    "message": ""
   },
@@ -7626,7 +7626,7 @@
    "feed": "https://ictnews.org/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 2,
+   "items": 4,
    "mentions": 0,
    "message": ""
   },
@@ -7636,7 +7636,7 @@
    "feed": "https://infoamazonia.org/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -7646,7 +7646,7 @@
    "feed": "https://www.infobae.com/arc/outboundfeeds/rss/category/estados-unidos/",
    "source": "feed",
    "status": "ok",
-   "items": 53,
+   "items": 60,
    "mentions": 0,
    "message": ""
   },
@@ -7676,7 +7676,7 @@
    "feed": "https://theintercept.com/sitemap_index.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 2,
+   "items": 3,
    "mentions": 0,
    "message": ""
   },
@@ -7696,7 +7696,7 @@
    "feed": "https://www.iowapublicradio.org/news-sitemap-content.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 5,
+   "items": 42,
    "mentions": 0,
    "message": ""
   },
@@ -7726,7 +7726,7 @@
    "feed": "https://www.irishexaminer.com/feed/35-top_news.xml",
    "source": "feed",
    "status": "ok",
-   "items": 9,
+   "items": 8,
    "mentions": 0,
    "message": ""
   },
@@ -7736,7 +7736,7 @@
    "feed": "https://www.irishtimes.com/arc/outboundfeeds/rss/?outputType=xml",
    "source": "feed",
    "status": "ok",
-   "items": 82,
+   "items": 100,
    "mentions": 0,
    "message": ""
   },
@@ -7746,7 +7746,7 @@
    "feed": "https://daily.jstor.org/feed",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -7756,7 +7756,7 @@
    "feed": "https://www.jhnewsandguide.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 0,
+   "items": 8,
    "mentions": 0,
    "message": ""
   },
@@ -7766,7 +7766,7 @@
    "feed": "https://jacobin.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 2,
+   "items": 5,
    "mentions": 0,
    "message": ""
   },
@@ -7786,7 +7786,7 @@
    "feed": "https://www.jpost.com/rss/rssfeedsfrontpage.aspx",
    "source": "feed",
    "status": "ok",
-   "items": 20,
+   "items": 21,
    "mentions": 0,
    "message": ""
   },
@@ -7806,7 +7806,7 @@
    "feed": "https://www.jiji.com/rss/ranking.rdf",
    "source": "feed",
    "status": "ok",
-   "items": 10,
+   "items": 9,
    "mentions": 0,
    "message": ""
   },
@@ -7816,7 +7816,7 @@
    "feed": "https://johncombest.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 2,
    "mentions": 0,
    "message": ""
   },
@@ -7826,7 +7826,7 @@
    "feed": "https://www.joplinglobe.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 5,
+   "items": 11,
    "mentions": 0,
    "message": ""
   },
@@ -7846,7 +7846,7 @@
    "feed": "https://www.jb.com.br/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 13,
+   "items": 16,
    "mentions": 0,
    "message": ""
   },
@@ -7856,7 +7856,7 @@
    "feed": "https://www.thejournal.ie/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 34,
+   "items": 38,
    "mentions": 0,
    "message": ""
   },
@@ -7886,7 +7886,7 @@
    "feed": "https://www.kake.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 11,
+   "items": 18,
    "mentions": 0,
    "message": ""
   },
@@ -7896,7 +7896,7 @@
    "feed": "https://katv.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 11,
+   "items": 60,
    "mentions": 0,
    "message": ""
   },
@@ -7906,7 +7906,7 @@
    "feed": "https://www.kcci.com/sitemap_google_news.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 4,
+   "items": 24,
    "mentions": 0,
    "message": ""
   },
@@ -7916,7 +7916,7 @@
    "feed": "https://www.kcrg.com/arc/outboundfeeds/rss/?outputType=xml",
    "source": "feed",
    "status": "ok",
-   "items": 6,
+   "items": 20,
    "mentions": 0,
    "message": ""
   },
@@ -7926,7 +7926,7 @@
    "feed": "http://www.kcur.org/feeds/all.rss",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -7936,7 +7936,7 @@
    "feed": "https://www.ketv.com/sitemap_google_news.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 4,
+   "items": 24,
    "mentions": 0,
    "message": ""
   },
@@ -7956,7 +7956,7 @@
    "feed": "https://www.kgou.org/news-sitemap-content.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 57,
+   "items": 82,
    "mentions": 0,
    "message": ""
   },
@@ -7966,7 +7966,7 @@
    "feed": "https://www.khou.com/feeds/syndication/rss/news",
    "source": "feed",
    "status": "ok",
-   "items": 7,
+   "items": 39,
    "mentions": 0,
    "message": ""
   },
@@ -7976,7 +7976,7 @@
    "feed": "https://www.king5.com/feeds/syndication/rss/news",
    "source": "feed",
    "status": "ok",
-   "items": 6,
+   "items": 34,
    "mentions": 0,
    "message": ""
   },
@@ -7986,7 +7986,7 @@
    "feed": "https://www.kitv.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 0,
+   "items": 20,
    "mentions": 0,
    "message": ""
   },
@@ -7996,7 +7996,7 @@
    "feed": "https://www.3newsnow.com/index.rss",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 3,
    "mentions": 0,
    "message": ""
   },
@@ -8006,7 +8006,7 @@
    "feed": "https://www.komu.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 3,
+   "items": 24,
    "mentions": 0,
    "message": ""
   },
@@ -8016,7 +8016,7 @@
    "feed": "https://www.kpbs.org/index.rss",
    "source": "feed",
    "status": "ok",
-   "items": 4,
+   "items": 11,
    "mentions": 0,
    "message": ""
   },
@@ -8026,7 +8026,7 @@
    "feed": "https://laist.com/index.atom",
    "source": "feed",
    "status": "ok",
-   "items": 2,
+   "items": 8,
    "mentions": 0,
    "message": ""
   },
@@ -8036,7 +8036,7 @@
    "feed": "https://www.kpcw.org/rss.xml",
    "source": "feed",
    "status": "ok",
-   "items": 2,
+   "items": 8,
    "mentions": 0,
    "message": ""
   },
@@ -8046,7 +8046,7 @@
    "feed": "https://ww2.kqed.org/news/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 3,
+   "items": 7,
    "mentions": 0,
    "message": ""
   },
@@ -8056,7 +8056,7 @@
    "feed": "https://news3lv.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 11,
+   "items": 65,
    "mentions": 0,
    "message": ""
   },
@@ -8066,7 +8066,7 @@
    "feed": "https://www.ktoo.org/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 3,
    "mentions": 0,
    "message": ""
   },
@@ -8076,7 +8076,7 @@
    "feed": "https://www.ualrpublicradio.org/news-sitemap-content.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 11,
+   "items": 82,
    "mentions": 0,
    "message": ""
   },
@@ -8096,7 +8096,7 @@
    "feed": "https://kvia.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 33,
+   "items": 50,
    "mentions": 0,
    "message": ""
   },
@@ -8106,7 +8106,7 @@
    "feed": "https://www.kvue.com/feeds/syndication/rss/news",
    "source": "feed",
    "status": "ok",
-   "items": 8,
+   "items": 30,
    "mentions": 0,
    "message": ""
   },
@@ -8136,7 +8136,7 @@
    "feed": "https://dailytimes.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 0,
+   "items": 31,
    "mentions": 0,
    "message": ""
   },
@@ -8156,7 +8156,7 @@
    "feed": "https://www.kommersant.ru/RSS/main.xml",
    "source": "feed",
    "status": "ok",
-   "items": 11,
+   "items": 14,
    "mentions": 0,
    "message": ""
   },
@@ -8166,7 +8166,7 @@
    "feed": "https://api.krone.at/v1/rss/rssfeed-google.xml?id=2311992",
    "source": "feed",
    "status": "ok",
-   "items": 197,
+   "items": 199,
    "mentions": 0,
    "message": ""
   },
@@ -8196,7 +8196,7 @@
    "feed": "https://lataco.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -8216,7 +8216,7 @@
    "feed": "https://www.lex18.com/index.rss",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 3,
    "mentions": 0,
    "message": ""
   },
@@ -8226,7 +8226,7 @@
    "feed": "https://www.journaldemontreal.com/rss.xml",
    "source": "feed",
    "status": "ok",
-   "items": 40,
+   "items": 41,
    "mentions": 0,
    "message": ""
   },
@@ -8236,7 +8236,7 @@
    "feed": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/",
    "source": "feed",
    "status": "ok",
-   "items": 80,
+   "items": 74,
    "mentions": 0,
    "message": ""
   },
@@ -8246,7 +8246,7 @@
    "feed": "https://www.lne.es/rss",
    "source": "feed",
    "status": "ok",
-   "items": 19,
+   "items": 17,
    "mentions": 0,
    "message": ""
   },
@@ -8266,7 +8266,7 @@
    "feed": "https://www.laprensa.com.ar/sitemap.aspx",
    "source": "sitemap",
    "status": "ok",
-   "items": 29,
+   "items": 65,
    "mentions": 0,
    "message": ""
   },
@@ -8276,7 +8276,7 @@
    "feed": "https://www.lapresse.ca/newsSitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 147,
+   "items": 182,
    "mentions": 0,
    "message": ""
   },
@@ -8286,7 +8286,7 @@
    "feed": "https://www.larazon.es/?outputType=xml",
    "source": "feed",
    "status": "ok",
-   "items": 165,
+   "items": 174,
    "mentions": 0,
    "message": ""
   },
@@ -8296,7 +8296,7 @@
    "feed": "https://www.lastampa.it/rss/copertina.xml",
    "source": "feed",
    "status": "ok",
-   "items": 48,
+   "items": 58,
    "mentions": 0,
    "message": ""
   },
@@ -8316,7 +8316,7 @@
    "feed": "https://www.lavozdegalicia.es/index.xml",
    "source": "feed",
    "status": "ok",
-   "items": 90,
+   "items": 100,
    "mentions": 0,
    "message": ""
   },
@@ -8326,7 +8326,7 @@
    "feed": "https://lacrossetribune.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 4,
+   "items": 12,
    "mentions": 0,
    "message": ""
   },
@@ -8346,7 +8346,7 @@
    "feed": "https://www.lance.com.br/sitemap/news/today.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 41,
+   "items": 204,
    "mentions": 0,
    "message": ""
   },
@@ -8356,7 +8356,7 @@
    "feed": "https://www.reviewjournal.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 6,
+   "items": 29,
    "mentions": 0,
    "message": ""
   },
@@ -8366,7 +8366,7 @@
    "feed": "https://lasvegassun.com/feeds/headlines/all/",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 20,
    "mentions": 0,
    "message": ""
   },
@@ -8386,7 +8386,7 @@
    "feed": "https://www.lefigaro.fr/rss/figaro_actualites.xml",
    "source": "feed",
    "status": "ok",
-   "items": 18,
+   "items": 20,
    "mentions": 0,
    "message": ""
   },
@@ -8436,7 +8436,17 @@
    "feed": "http://thelensnola.org/feed",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 0,
+   "mentions": 0,
+   "message": ""
+  },
+  {
+   "name": "Lenta.ru",
+   "website": "https://lenta.ru",
+   "feed": "https://lenta.ru/rss",
+   "source": "feed",
+   "status": "ok",
+   "items": 200,
    "mentions": 0,
    "message": ""
   },
@@ -8446,7 +8456,7 @@
    "feed": "https://www.levernews.com/rss/",
    "source": "feed",
    "status": "ok",
-   "items": 2,
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -8466,7 +8476,7 @@
    "feed": "https://journalstar.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 5,
+   "items": 67,
    "mentions": 0,
    "message": ""
   },
@@ -8476,7 +8486,7 @@
    "feed": "https://littlegreenfootballs.com/lgf.rss",
    "source": "feed",
    "status": "ok",
-   "items": 5,
+   "items": 4,
    "mentions": 0,
    "message": ""
   },
@@ -8496,7 +8506,7 @@
    "feed": "https://localnewsmatters.org/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 10,
    "mentions": 0,
    "message": ""
   },
@@ -8513,12 +8523,12 @@
   {
    "name": "Lokpath",
    "website": "https://www.lokpath.com/",
-   "feed": "https://www.lokpath.com/feed",
+   "feed": "https://www.lokpath.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 21,
+   "items": 0,
    "mentions": 0,
-   "message": ""
+   "message": "Found RSS feed automatically"
   },
   {
    "name": "London Review of Books",
@@ -8536,7 +8546,7 @@
    "feed": "https://lookout.co/feed",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -8546,7 +8556,7 @@
    "feed": "https://www.latimes.com/index.rss",
    "source": "feed",
    "status": "ok",
-   "items": 17,
+   "items": 41,
    "mentions": 0,
    "message": ""
   },
@@ -8566,7 +8576,7 @@
    "feed": "https://www.nouvelobs.com/rss.xml",
    "source": "feed",
    "status": "ok",
-   "items": 29,
+   "items": 59,
    "mentions": 0,
    "message": ""
   },
@@ -8576,7 +8586,7 @@
    "feed": "https://www.mdr.de/nachrichten/index~atom.xml",
    "source": "feed",
    "status": "ok",
-   "items": 44,
+   "items": 45,
    "mentions": 0,
    "message": ""
   },
@@ -8586,7 +8596,7 @@
    "feed": "https://www.technologyreview.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 3,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -8636,7 +8646,7 @@
    "feed": "https://feeds.macrumors.com/MacRumors-All",
    "source": "feed",
    "status": "ok",
-   "items": 17,
+   "items": 8,
    "mentions": 0,
    "message": ""
   },
@@ -8646,7 +8656,7 @@
    "feed": "https://mg.co.za/atom/",
    "source": "feed",
    "status": "ok",
-   "items": 38,
+   "items": 7,
    "mentions": 0,
    "message": ""
   },
@@ -8656,7 +8666,7 @@
    "feed": "https://themainemonitor.org/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -8666,7 +8676,7 @@
    "feed": "https://maldita.es/feed",
    "source": "feed",
    "status": "ok",
-   "items": 15,
+   "items": 14,
    "mentions": 0,
    "message": ""
   },
@@ -8676,7 +8686,7 @@
    "feed": "https://www.marfapublicradio.org/news-sitemap-content.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 9,
+   "items": 13,
    "mentions": 0,
    "message": ""
   },
@@ -8686,7 +8696,7 @@
    "feed": "https://www.mdjonline.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 2,
+   "items": 20,
    "mentions": 0,
    "message": ""
   },
@@ -8706,7 +8716,7 @@
    "feed": "https://thedailyrecord.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -8716,7 +8726,7 @@
    "feed": "https://marylandmatters.org/feed/localFeed/",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -8726,7 +8736,7 @@
    "feed": "https://mashable.com/feeds/rss/all",
    "source": "feed",
    "status": "ok",
-   "items": 96,
+   "items": 97,
    "mentions": 0,
    "message": ""
   },
@@ -8736,7 +8746,7 @@
    "feed": "https://www.mcgilldaily.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -8756,7 +8766,7 @@
    "feed": "https://www.mediapart.fr/news_sitemap_editor_choice.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 16,
+   "items": 28,
    "mentions": 0,
    "message": ""
   },
@@ -8766,7 +8776,7 @@
    "feed": "https://zona.media/rss",
    "source": "feed",
    "status": "ok",
-   "items": 15,
+   "items": 8,
    "mentions": 0,
    "message": ""
   },
@@ -8777,7 +8787,7 @@
    "source": "feed",
    "status": "ok",
    "items": 30,
-   "mentions": 0,
+   "mentions": 1,
    "message": ""
   },
   {
@@ -8786,7 +8796,7 @@
    "feed": "https://meduza.io/rss/en/all",
    "source": "feed",
    "status": "ok",
-   "items": 21,
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -8796,7 +8806,7 @@
    "feed": "https://mendovoice.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 6,
+   "items": 8,
    "mentions": 0,
    "message": ""
   },
@@ -8806,7 +8816,7 @@
    "feed": "https://www.mercurynews.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 46,
+   "items": 130,
    "mentions": 0,
    "message": ""
   },
@@ -8826,7 +8836,7 @@
    "feed": "https://www.michigandaily.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 3,
+   "items": 10,
    "mentions": 0,
    "message": ""
   },
@@ -8846,7 +8856,7 @@
    "feed": "https://www.milenio.com/sitemap/sitemap-google-news-index.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 490,
+   "items": 399,
    "mentions": 0,
    "message": ""
   },
@@ -8866,7 +8876,7 @@
    "feed": "https://missionlocal.org/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 9,
    "mentions": 0,
    "message": ""
   },
@@ -8886,7 +8896,7 @@
    "feed": "https://mississippitoday.org/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 4,
+   "items": 2,
    "mentions": 0,
    "message": ""
   },
@@ -8896,7 +8906,7 @@
    "feed": "https://missoulian.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 2,
+   "items": 10,
    "mentions": 0,
    "message": ""
   },
@@ -8906,7 +8916,7 @@
    "feed": "https://missouriindependent.com/feed/localFeed/",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -8916,7 +8926,7 @@
    "feed": "https://news.mongabay.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 15,
+   "items": 2,
    "mentions": 0,
    "message": ""
   },
@@ -8926,7 +8936,7 @@
    "feed": "https://montanafreepress.org/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 2,
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -8936,7 +8946,7 @@
    "feed": "https://montrealgazette.com/news-sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 24,
+   "items": 29,
    "mentions": 0,
    "message": ""
   },
@@ -8956,7 +8966,7 @@
    "feed": "https://www.morningbrew.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 4,
+   "items": 5,
    "mentions": 0,
    "message": ""
   },
@@ -8966,7 +8976,7 @@
    "feed": "https://www.motherjones.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 3,
    "mentions": 0,
    "message": ""
   },
@@ -8976,7 +8986,7 @@
    "feed": "https://mountainstatespotlight.org/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -8986,7 +8996,7 @@
    "feed": "https://www.nbcbayarea.com/?rss=y",
    "source": "feed",
    "status": "ok",
-   "items": 3,
+   "items": 19,
    "mentions": 0,
    "message": ""
   },
@@ -8996,7 +9006,7 @@
    "feed": "https://www.nbcchicago.com/?rss=y",
    "source": "feed",
    "status": "ok",
-   "items": 4,
+   "items": 26,
    "mentions": 0,
    "message": ""
   },
@@ -9006,7 +9016,7 @@
    "feed": "https://www.nbcconnecticut.com/?rss=y",
    "source": "feed",
    "status": "ok",
-   "items": 9,
+   "items": 17,
    "mentions": 0,
    "message": ""
   },
@@ -9016,7 +9026,7 @@
    "feed": "https://www.nbcdfw.com/?rss=y",
    "source": "feed",
    "status": "ok",
-   "items": 10,
+   "items": 42,
    "mentions": 0,
    "message": ""
   },
@@ -9026,7 +9036,7 @@
    "feed": "https://www.nbcnews.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 21,
+   "items": 20,
    "mentions": 0,
    "message": ""
   },
@@ -9036,7 +9046,7 @@
    "feed": "https://www.nbcphiladelphia.com/?rss=y",
    "source": "feed",
    "status": "ok",
-   "items": 3,
+   "items": 18,
    "mentions": 0,
    "message": ""
   },
@@ -9066,7 +9076,7 @@
    "feed": "https://feeds.npr.org/1004/rss.xml",
    "source": "feed",
    "status": "ok",
-   "items": 3,
+   "items": 7,
    "mentions": 0,
    "message": ""
   },
@@ -9076,7 +9086,7 @@
    "feed": "https://www.nrc.nl/rss/",
    "source": "feed",
    "status": "ok",
-   "items": 73,
+   "items": 51,
    "mentions": 0,
    "message": ""
   },
@@ -9086,7 +9096,7 @@
    "feed": "https://www.nrk.no/toppsaker.rss",
    "source": "feed",
    "status": "ok",
-   "items": 17,
+   "items": 32,
    "mentions": 0,
    "message": ""
   },
@@ -9096,7 +9106,7 @@
    "feed": "https://www.nu.nl/rss/Algemeen",
    "source": "feed",
    "status": "ok",
-   "items": 29,
+   "items": 30,
    "mentions": 0,
    "message": ""
   },
@@ -9106,7 +9116,7 @@
    "feed": "http://www.ny1.com/services/contentfeed.nyc%7Call-boroughs%7Cnews.landing.rss",
    "source": "feed",
    "status": "ok",
-   "items": 2,
+   "items": 7,
    "mentions": 0,
    "message": ""
   },
@@ -9123,12 +9133,12 @@
   {
    "name": "Nagarik News",
    "website": "https://nagariknews.nagariknetwork.com/",
-   "feed": "https://nagariknews.nagariknetwork.com/feed",
+   "feed": "https://nagariknews.com/feeds",
    "source": "feed",
    "status": "ok",
-   "items": 20,
+   "items": 30,
    "mentions": 0,
-   "message": ""
+   "message": "Found RSS feed automatically"
   },
   {
    "name": "National",
@@ -9136,7 +9146,7 @@
    "feed": "https://www.thenational.scot/news/rss/",
    "source": "feed",
    "status": "ok",
-   "items": 30,
+   "items": 45,
    "mentions": 0,
    "message": ""
   },
@@ -9146,7 +9156,7 @@
    "feed": "https://www.ncronline.org/rss.xml",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 2,
    "mentions": 0,
    "message": ""
   },
@@ -9166,7 +9176,7 @@
    "feed": "https://nationalpost.com/news-sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 24,
+   "items": 36,
    "mentions": 0,
    "message": ""
   },
@@ -9176,7 +9186,7 @@
    "feed": "https://www.nationalreview.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 3,
+   "items": 6,
    "mentions": 0,
    "message": ""
   },
@@ -9201,22 +9211,12 @@
    "message": ""
   },
   {
-   "name": "Nepal Samacharpatra",
-   "website": "https://www.newsofnepal.com/",
-   "feed": "https://www.newsofnepal.com/feed",
-   "source": "feed",
-   "status": "ok",
-   "items": 12,
-   "mentions": 0,
-   "message": ""
-  },
-  {
    "name": "Nevada Public Radio",
    "website": "https://knpr.org/",
    "feed": "https://www.knpr.org/news-sitemap-content.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 9,
+   "items": 51,
    "mentions": 0,
    "message": ""
   },
@@ -9236,7 +9236,7 @@
    "feed": "https://www.nhpr.org/rss.xml",
    "source": "feed",
    "status": "ok",
-   "items": 4,
+   "items": 8,
    "mentions": 0,
    "message": ""
   },
@@ -9246,7 +9246,7 @@
    "feed": "https://newrepublic.com/rss.xml",
    "source": "feed",
    "status": "ok",
-   "items": 2,
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -9256,7 +9256,7 @@
    "feed": "https://www.newscientist.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 4,
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -9266,7 +9266,7 @@
    "feed": "https://www.newstatesman.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 3,
+   "items": 6,
    "mentions": 0,
    "message": ""
   },
@@ -9276,7 +9276,7 @@
    "feed": "https://nymag.com/news.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 23,
+   "items": 26,
    "mentions": 0,
    "message": ""
   },
@@ -9296,7 +9296,7 @@
    "feed": "http://feeds.feedburner.com/nybooks",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 2,
    "mentions": 0,
    "message": ""
   },
@@ -9306,7 +9306,7 @@
    "feed": "https://www.newyorker.com/feed/rss",
    "source": "feed",
    "status": "ok",
-   "items": 12,
+   "items": 11,
    "mentions": 0,
    "message": ""
   },
@@ -9316,7 +9316,7 @@
    "feed": "https://www.wrdw.com/arc/outboundfeeds/rss/?outputType=xml",
    "source": "feed",
    "status": "ok",
-   "items": 11,
+   "items": 20,
    "mentions": 0,
    "message": ""
   },
@@ -9326,7 +9326,7 @@
    "feed": "https://www.kvoa.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 1,
+   "items": 21,
    "mentions": 0,
    "message": ""
   },
@@ -9336,7 +9336,7 @@
    "feed": "https://newjersey.news12.com/sitemaps/news.xml.gz",
    "source": "sitemap",
    "status": "ok",
-   "items": 13,
+   "items": 19,
    "mentions": 0,
    "message": ""
   },
@@ -9346,7 +9346,7 @@
    "feed": "https://www.newsday.com/api/rss/recent",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 482,
    "mentions": 0,
    "message": ""
   },
@@ -9356,7 +9356,7 @@
    "feed": "https://www.newslaundry.com/stories.rss?time-period=last-7-days&exclude-section-ids=15848,15817",
    "source": "feed",
    "status": "ok",
-   "items": 3,
+   "items": 7,
    "mentions": 0,
    "message": ""
   },
@@ -9406,7 +9406,7 @@
    "feed": "https://www.nikkei.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 0,
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -9416,7 +9416,7 @@
    "feed": "https://www.ntdaily.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 0,
+   "items": 2,
    "mentions": 0,
    "message": ""
   },
@@ -9426,7 +9426,7 @@
    "feed": "https://www.nwaonline.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 5,
+   "items": 224,
    "mentions": 0,
    "message": ""
   },
@@ -9436,7 +9436,7 @@
    "feed": "https://notthebee.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 7,
+   "items": 11,
    "mentions": 0,
    "message": ""
   },
@@ -9446,7 +9446,7 @@
    "feed": "https://notesfrompoland.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 3,
+   "items": 2,
    "mentions": 0,
    "message": ""
   },
@@ -9456,7 +9456,7 @@
    "feed": "https://novayagazeta.eu/feed/rss",
    "source": "feed",
    "status": "ok",
-   "items": 17,
+   "items": 45,
    "mentions": 0,
    "message": ""
   },
@@ -9466,7 +9466,7 @@
    "feed": "https://oglobo.globo.com/rss/oglobo",
    "source": "feed",
    "status": "ok",
-   "items": 99,
+   "items": 100,
    "mentions": 0,
    "message": ""
   },
@@ -9486,7 +9486,7 @@
    "feed": "https://oc-media.org/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 12,
+   "items": 2,
    "mentions": 0,
    "message": ""
   },
@@ -9496,7 +9496,7 @@
    "feed": "https://www.occrp.org/en/feed",
    "source": "feed",
    "status": "ok",
-   "items": 4,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -9506,7 +9506,7 @@
    "feed": "https://oko.press/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 18,
+   "items": 22,
    "mentions": 0,
    "message": ""
   },
@@ -9546,7 +9546,7 @@
    "feed": "https://www.observatoriodaimprensa.com.br/feed",
    "source": "feed",
    "status": "ok",
-   "items": 10,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -9596,7 +9596,7 @@
    "feed": "https://omaha.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 10,
+   "items": 87,
    "mentions": 0,
    "message": ""
   },
@@ -9606,7 +9606,7 @@
    "feed": "https://www.omelete.com.br/sitemap-news.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 19,
+   "items": 52,
    "mentions": 0,
    "message": ""
   },
@@ -9616,7 +9616,7 @@
    "feed": "https://theonion.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 2,
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -9666,7 +9666,7 @@
    "feed": "https://oregoncapitalchronicle.com/feed/localFeed/",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -9676,7 +9676,7 @@
    "feed": "https://www.oregonlive.com/arc/outboundfeeds/rss/?outputType=xml",
    "source": "feed",
    "status": "ok",
-   "items": 42,
+   "items": 50,
    "mentions": 0,
    "message": ""
   },
@@ -9696,7 +9696,7 @@
    "feed": "https://www.ottumwacourier.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 7,
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -9736,7 +9736,7 @@
    "feed": "https://pagesix.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 4,
+   "items": 7,
    "mentions": 0,
    "message": ""
   },
@@ -9751,22 +9751,12 @@
    "message": ""
   },
   {
-   "name": "Pearl Post",
-   "website": "https://www.thepearlpost.com/",
-   "feed": "https://www.thepearlpost.com/feed/",
-   "source": "feed",
-   "status": "ok",
-   "items": 0,
-   "mentions": 0,
-   "message": ""
-  },
-  {
    "name": "Peninsula Press",
    "website": "https://peninsulapress.com/",
    "feed": "https://peninsulapress.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 2,
    "mentions": 0,
    "message": ""
   },
@@ -9796,7 +9786,7 @@
    "feed": "https://www.inquirer.com/arc/outboundfeeds/rss/?outputType=xml",
    "source": "feed",
    "status": "ok",
-   "items": 47,
+   "items": 100,
    "mentions": 0,
    "message": ""
   },
@@ -9806,7 +9796,7 @@
    "feed": "https://www.phillytrib.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 1,
+   "items": 16,
    "mentions": 0,
    "message": ""
   },
@@ -9816,7 +9806,7 @@
    "feed": "https://pitchfork.com/feed/rss",
    "source": "feed",
    "status": "ok",
-   "items": 2,
+   "items": 3,
    "mentions": 0,
    "message": ""
   },
@@ -9836,7 +9826,7 @@
    "feed": "https://www.post-gazette.com/arc/outboundfeeds/rss/?outputType=xml",
    "source": "feed",
    "status": "ok",
-   "items": 4,
+   "items": 43,
    "mentions": 0,
    "message": ""
   },
@@ -9893,12 +9883,12 @@
   {
    "name": "Portal Imprensa",
    "website": "https://www.portalimprensa.com.br/",
-   "feed": "https://portalimprensa.com.br/feed/",
-   "source": "feed",
+   "feed": "https://portalimprensa.com.br/sitemap.xml",
+   "source": "sitemap",
    "status": "ok",
-   "items": 1,
+   "items": 4,
    "mentions": 0,
-   "message": ""
+   "message": "Found news sitemap automatically"
   },
   {
    "name": "Portland Mercury",
@@ -9906,7 +9896,7 @@
    "feed": "https://www.portlandmercury.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -9916,7 +9906,7 @@
    "feed": "https://www.pressherald.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 2,
+   "items": 50,
    "mentions": 0,
    "message": ""
   },
@@ -9926,7 +9916,7 @@
    "feed": "https://www.postandcourier.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 63,
+   "items": 80,
    "mentions": 0,
    "message": ""
   },
@@ -9936,7 +9926,7 @@
    "feed": "https://www.powerlineblog.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 8,
+   "items": 10,
    "mentions": 0,
    "message": ""
   },
@@ -9966,7 +9956,7 @@
    "feed": "https://pressgazette.co.uk/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 3,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -10086,7 +10076,7 @@
    "feed": "https://qctimes.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 4,
+   "items": 43,
    "mentions": 0,
    "message": ""
   },
@@ -10096,7 +10086,7 @@
    "feed": "https://qz.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 1,
+   "items": 2,
    "mentions": 0,
    "message": ""
   },
@@ -10136,7 +10126,7 @@
    "feed": "https://ria.ru/export/rss2/archive/index.xml",
    "source": "feed",
    "status": "ok",
-   "items": 96,
+   "items": 99,
    "mentions": 0,
    "message": ""
   },
@@ -10146,19 +10136,19 @@
    "feed": "https://www.rnz.co.nz/rss/news.xml",
    "source": "feed",
    "status": "ok",
-   "items": 49,
+   "items": 38,
    "mentions": 0,
    "message": ""
   },
   {
    "name": "RT (English)",
    "website": "https://www.rt.com",
-   "feed": "https://www.rt.com/rss/",
+   "feed": "https://www.rt.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 27,
+   "items": 39,
    "mentions": 0,
-   "message": ""
+   "message": "Found RSS feed automatically"
   },
   {
    "name": "RT (Russian)",
@@ -10216,7 +10206,7 @@
    "feed": "https://www.radiosvoboda.org/api/",
    "source": "feed",
    "status": "ok",
-   "items": 19,
+   "items": 20,
    "mentions": 0,
    "message": ""
   },
@@ -10226,7 +10216,17 @@
    "feed": "https://www.patrika.com/google-news-sitemap-v1.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 398,
+   "items": 400,
+   "mentions": 0,
+   "message": ""
+  },
+  {
+   "name": "Rajdhani Daily",
+   "website": "https://rajdhanidaily.com/",
+   "feed": "https://rajdhanidaily.com/feed/",
+   "source": "feed",
+   "status": "ok",
+   "items": 10,
    "mentions": 0,
    "message": ""
   },
@@ -10276,7 +10276,7 @@
    "feed": "https://reason.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 8,
+   "items": 12,
    "mentions": 0,
    "message": ""
   },
@@ -10296,7 +10296,7 @@
    "feed": "https://redstate.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 14,
+   "items": 20,
    "mentions": 0,
    "message": ""
   },
@@ -10346,7 +10346,7 @@
    "feed": "https://richmond.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 19,
+   "items": 28,
    "mentions": 0,
    "message": ""
   },
@@ -10386,7 +10386,7 @@
    "feed": "https://www.rollingstone.com/feed/rss/",
    "source": "feed",
    "status": "ok",
-   "items": 9,
+   "items": 10,
    "mentions": 0,
    "message": ""
   },
@@ -10396,7 +10396,7 @@
    "feed": "http://www.northwestgeorgianews.com/search/?f=rss&t=article&c=rome&l=50&s=start_time&sd=desc",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 2,
    "mentions": 0,
    "message": ""
   },
@@ -10406,7 +10406,17 @@
    "feed": "https://www.theroot.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 3,
+   "items": 9,
+   "mentions": 0,
+   "message": ""
+  },
+  {
+   "name": "Ruidoso News",
+   "website": "https://www.ruidosonews.com/",
+   "feed": "https://ruidosonews.com/feed/",
+   "source": "feed",
+   "status": "ok",
+   "items": 10,
    "mentions": 0,
    "message": ""
   },
@@ -10416,7 +10426,7 @@
    "feed": "https://www.sbnation.com/rss/index.xml",
    "source": "feed",
    "status": "ok",
-   "items": 3,
+   "items": 5,
    "mentions": 0,
    "message": ""
   },
@@ -10426,7 +10436,7 @@
    "feed": "https://www.sbtnews.com.br/rss.xml",
    "source": "feed",
    "status": "ok",
-   "items": 94,
+   "items": 87,
    "mentions": 0,
    "message": ""
   },
@@ -10436,7 +10446,7 @@
    "feed": "https://www.scotusblog.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -10456,7 +10466,7 @@
    "feed": "https://www.statnews.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 6,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -10486,7 +10496,7 @@
    "feed": "https://www.sltrib.com/arc/outboundfeeds/rss/?outputType=xml",
    "source": "feed",
    "status": "ok",
-   "items": 9,
+   "items": 32,
    "mentions": 0,
    "message": ""
   },
@@ -10516,7 +10526,7 @@
    "feed": "https://sanjosespotlight.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 3,
    "mentions": 0,
    "message": ""
   },
@@ -10526,7 +10536,7 @@
    "feed": "https://sancharkendra.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 4,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -10536,7 +10546,7 @@
    "feed": "https://www.sankei.com/arc/outboundfeeds/rss/?outputType=xml",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 60,
    "mentions": 0,
    "message": ""
   },
@@ -10556,7 +10566,7 @@
    "feed": "https://www.santafenewmexican.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 15,
+   "items": 56,
    "mentions": 0,
    "message": ""
   },
@@ -10576,7 +10586,7 @@
    "feed": "https://www.scotsman.com/rss",
    "source": "feed",
    "status": "ok",
-   "items": 78,
+   "items": 37,
    "mentions": 0,
    "message": ""
   },
@@ -10601,22 +10611,12 @@
    "message": ""
   },
   {
-   "name": "Seattle Times",
-   "website": "https://www.seattletimes.com/",
-   "feed": "https://www.seattletimes.com/feed/",
-   "source": "feed",
-   "status": "ok",
-   "items": 28,
-   "mentions": 0,
-   "message": ""
-  },
-  {
    "name": "Semafor",
    "website": "https://www.semafor.com/",
    "feed": "https://www.semafor.com/rss.xml",
    "source": "feed",
    "status": "ok",
-   "items": 20,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -10656,7 +10656,7 @@
    "feed": "https://www.scdailypress.com/silvercitydailypress/news/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 3,
    "mentions": 0,
    "message": ""
   },
@@ -10686,7 +10686,7 @@
    "feed": "https://slate.com/feeds/all.rss",
    "source": "feed",
    "status": "ok",
-   "items": 13,
+   "items": 17,
    "mentions": 0,
    "message": ""
   },
@@ -10696,7 +10696,7 @@
    "feed": "https://readsludge.com/rss/",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -10706,7 +10706,7 @@
    "feed": "https://sourcenm.com/feed/localFeed/",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -10716,7 +10716,7 @@
    "feed": "https://thealmanac.net/feed",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -10726,7 +10726,7 @@
    "feed": "https://southsideweekly.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -10736,7 +10736,7 @@
    "feed": "https://www.sowetan.co.za//arc/outboundfeeds/rss/",
    "source": "feed",
    "status": "ok",
-   "items": 73,
+   "items": 44,
    "mentions": 0,
    "message": ""
   },
@@ -10746,7 +10746,7 @@
    "feed": "https://spacenews.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 2,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -10756,7 +10756,7 @@
    "feed": "https://www.space.com/feeds.xml",
    "source": "feed",
    "status": "ok",
-   "items": 13,
+   "items": 22,
    "mentions": 0,
    "message": ""
   },
@@ -10766,17 +10766,7 @@
    "feed": "https://www.spectator.co.uk/news-sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 18,
-   "mentions": 0,
-   "message": ""
-  },
-  {
-   "name": "Spokesman-Review",
-   "website": "https://www.spokesman.com/",
-   "feed": "https://www.spokesman.com/feeds/stories/",
-   "source": "feed",
-   "status": "ok",
-   "items": 2,
+   "items": 20,
    "mentions": 0,
    "message": ""
   },
@@ -10786,7 +10776,7 @@
    "feed": "https://www.si.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 86,
+   "items": 83,
    "mentions": 0,
    "message": ""
   },
@@ -10806,7 +10796,7 @@
    "feed": "https://www.spotlightpa.org/feeds/full.xml",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -10816,7 +10806,7 @@
    "feed": "https://sgfcitizen.org/news-sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 5,
+   "items": 43,
    "mentions": 0,
    "message": ""
   },
@@ -10826,7 +10816,7 @@
    "feed": "https://sputnikglobe.com/export/rss2/archive/index.xml",
    "source": "feed",
    "status": "ok",
-   "items": 26,
+   "items": 56,
    "mentions": 0,
    "message": ""
   },
@@ -10846,7 +10836,7 @@
    "feed": "https://www.stltoday.com/rss/news",
    "source": "feed",
    "status": "ok",
-   "items": 5,
+   "items": 10,
    "mentions": 0,
    "message": ""
   },
@@ -10856,7 +10846,7 @@
    "feed": "https://www.stlpr.org/news-sitemap-content.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 9,
+   "items": 15,
    "mentions": 0,
    "message": ""
   },
@@ -10886,7 +10876,7 @@
    "feed": "https://studyfinds.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 5,
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -10906,7 +10896,7 @@
    "feed": "https://suspilne.media/rss/all.rss",
    "source": "feed",
    "status": "ok",
-   "items": 200,
+   "items": 197,
    "mentions": 0,
    "message": ""
   },
@@ -10926,7 +10916,7 @@
    "feed": "https://tass.ru/rss/v2.xml",
    "source": "feed",
    "status": "ok",
-   "items": 99,
+   "items": 100,
    "mentions": 0,
    "message": ""
   },
@@ -10936,7 +10926,7 @@
    "feed": "https://www.thv11.com/feeds/syndication/rss/news",
    "source": "feed",
    "status": "ok",
-   "items": 5,
+   "items": 27,
    "mentions": 0,
    "message": ""
   },
@@ -10946,7 +10936,7 @@
    "feed": "https://time.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 6,
+   "items": 5,
    "mentions": 0,
    "message": ""
   },
@@ -10956,7 +10946,7 @@
    "feed": "https://www.tmz.com/rss.xml",
    "source": "feed",
    "status": "ok",
-   "items": 7,
+   "items": 20,
    "mentions": 0,
    "message": ""
   },
@@ -10976,17 +10966,7 @@
    "feed": "https://tvrain.ru/export/rss/all.xml",
    "source": "feed",
    "status": "ok",
-   "items": 45,
-   "mentions": 0,
-   "message": ""
-  },
-  {
-   "name": "TVN24",
-   "website": "https://tvn24.pl",
-   "feed": "https://tvn24.pl/najnowsze.xml",
-   "source": "feed",
-   "status": "ok",
-   "items": 25,
+   "items": 35,
    "mentions": 0,
    "message": ""
   },
@@ -10996,7 +10976,7 @@
    "feed": "https://www.tagesschau.de/xml/rss2",
    "source": "feed",
    "status": "ok",
-   "items": 38,
+   "items": 40,
    "mentions": 0,
    "message": ""
   },
@@ -11006,7 +10986,7 @@
    "feed": "https://www.tampabay.com/arc/outboundfeeds/rss/?outputType=xml",
    "source": "feed",
    "status": "ok",
-   "items": 6,
+   "items": 14,
    "mentions": 0,
    "message": ""
   },
@@ -11016,7 +10996,7 @@
    "feed": "https://taskandpurpose.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -11026,7 +11006,7 @@
    "feed": "https://techcrunch.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 5,
+   "items": 7,
    "mentions": 0,
    "message": ""
   },
@@ -11046,7 +11026,7 @@
    "feed": "https://technical.ly/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -11056,7 +11036,7 @@
    "feed": "https://www.teenvogue.com/feed/rss",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 2,
    "mentions": 0,
    "message": ""
   },
@@ -11066,7 +11046,7 @@
    "feed": "https://www.telemundochicago.com/?rss=y",
    "source": "feed",
    "status": "ok",
-   "items": 4,
+   "items": 24,
    "mentions": 0,
    "message": ""
   },
@@ -11076,7 +11056,7 @@
    "feed": "https://www.tpr.org/index.rss",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 2,
    "mentions": 0,
    "message": ""
   },
@@ -11126,7 +11106,7 @@
    "feed": "https://bismarcktribune.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 4,
+   "items": 39,
    "mentions": 0,
    "message": ""
   },
@@ -11136,7 +11116,7 @@
    "feed": "https://thebrunswicknews.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 0,
+   "items": 2,
    "mentions": 0,
    "message": ""
   },
@@ -11156,7 +11136,7 @@
    "feed": "https://theconversation.com/global/articles.atom",
    "source": "feed",
    "status": "ok",
-   "items": 5,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -11176,7 +11156,7 @@
    "feed": "https://www.thecut.com/_news.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 8,
+   "items": 15,
    "mentions": 0,
    "message": ""
   },
@@ -11196,7 +11176,7 @@
    "feed": "https://dbknews.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 2,
    "mentions": 0,
    "message": ""
   },
@@ -11216,7 +11196,7 @@
    "feed": "https://www.straight.com/rss.xml",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -11236,7 +11216,7 @@
    "feed": "https://www.theguardian.com/world/rss",
    "source": "feed",
    "status": "ok",
-   "items": 27,
+   "items": 31,
    "mentions": 0,
    "message": ""
   },
@@ -11246,7 +11226,7 @@
    "feed": "http://www.mississippivalleypublishing.com/search/?f=rss&t=article&c=the_hawk_eye&l=50&s=start_time&sd=desc",
    "source": "feed",
    "status": "ok",
-   "items": 12,
+   "items": 21,
    "mentions": 0,
    "message": ""
   },
@@ -11266,7 +11246,7 @@
    "feed": "https://www.independent.co.uk/news/world/rss",
    "source": "feed",
    "status": "ok",
-   "items": 40,
+   "items": 26,
    "mentions": 0,
    "message": ""
   },
@@ -11276,7 +11256,7 @@
    "feed": "https://theins.ru/feed",
    "source": "feed",
    "status": "ok",
-   "items": 33,
+   "items": 41,
    "mentions": 0,
    "message": ""
   },
@@ -11286,7 +11266,7 @@
    "feed": "https://theins.press/en/feed",
    "source": "feed",
    "status": "ok",
-   "items": 7,
+   "items": 8,
    "mentions": 0,
    "message": ""
   },
@@ -11326,7 +11306,7 @@
    "feed": "https://www.themoscowtimes.com/rss/news",
    "source": "feed",
    "status": "ok",
-   "items": 9,
+   "items": 3,
    "mentions": 0,
    "message": ""
   },
@@ -11336,7 +11316,7 @@
    "feed": "https://www.thenation.com/feed/?post_type=article",
    "source": "feed",
    "status": "ok",
-   "items": 5,
+   "items": 3,
    "mentions": 0,
    "message": ""
   },
@@ -11346,7 +11326,7 @@
    "feed": "https://www.times-herald.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 2,
+   "items": 3,
    "mentions": 0,
    "message": ""
   },
@@ -11366,7 +11346,7 @@
    "feed": "https://www.postregister.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 0,
+   "items": 6,
    "mentions": 0,
    "message": ""
   },
@@ -11376,7 +11356,7 @@
    "feed": "https://therecord.media/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 4,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -11386,7 +11366,7 @@
    "feed": "https://sfstandard.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 3,
+   "items": 10,
    "mentions": 0,
    "message": ""
   },
@@ -11396,7 +11376,7 @@
    "feed": "https://www.thesouthafrican.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 51,
+   "items": 75,
    "mentions": 0,
    "message": ""
   },
@@ -11416,7 +11396,17 @@
    "feed": "https://www.thesun.co.uk/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 29,
+   "items": 21,
+   "mentions": 0,
+   "message": ""
+  },
+  {
+   "name": "The Telegraph",
+   "website": "https://www.telegraph.co.uk/",
+   "feed": "https://www.telegraph.co.uk/rss/",
+   "source": "feed",
+   "status": "ok",
+   "items": 14,
    "mentions": 0,
    "message": ""
   },
@@ -11426,7 +11416,7 @@
    "feed": "https://www.timesenterprise.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 4,
    "mentions": 0,
    "message": ""
   },
@@ -11436,7 +11426,7 @@
    "feed": "https://thetriibe.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -11446,7 +11436,7 @@
    "feed": "https://www.theverge.com/rss/index.xml",
    "source": "feed",
    "status": "ok",
-   "items": 9,
+   "items": 10,
    "mentions": 0,
    "message": ""
   },
@@ -11456,7 +11446,7 @@
    "feed": "https://theweek.com/feeds.xml",
    "source": "feed",
    "status": "ok",
-   "items": 4,
+   "items": 5,
    "mentions": 0,
    "message": ""
   },
@@ -11506,7 +11496,7 @@
    "feed": "https://timesofindia.indiatimes.com/staticsitemap/toi/news/sitemap-index.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 386,
+   "items": 397,
    "mentions": 0,
    "message": ""
   },
@@ -11516,7 +11506,7 @@
    "feed": "https://www.timeslive.co.za/arc/outboundfeeds/rss/",
    "source": "feed",
    "status": "ok",
-   "items": 98,
+   "items": 97,
    "mentions": 0,
    "message": ""
   },
@@ -11526,7 +11516,7 @@
    "feed": "https://www.thestar.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 282,
+   "items": 400,
    "mentions": 0,
    "message": ""
   },
@@ -11556,7 +11546,7 @@
    "feed": "https://townhall.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 14,
+   "items": 34,
    "mentions": 0,
    "message": ""
   },
@@ -11576,7 +11566,7 @@
    "feed": "https://tribunedelyon.fr/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 10,
+   "items": 4,
    "mentions": 0,
    "message": ""
   },
@@ -11596,7 +11586,17 @@
    "feed": "https://truthout.org/feed/?withoutcomments=1",
    "source": "feed",
    "status": "ok",
-   "items": 12,
+   "items": 11,
+   "mentions": 0,
+   "message": ""
+  },
+  {
+   "name": "Tucson Sentinel",
+   "website": "http://www.tucsonsentinel.com/",
+   "feed": "https://www.tucsonsentinel.com/index.php/site/rss",
+   "source": "feed",
+   "status": "ok",
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -11616,7 +11616,7 @@
    "feed": "https://tylerpaper.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 4,
+   "items": 10,
    "mentions": 0,
    "message": ""
   },
@@ -11646,7 +11646,7 @@
    "feed": "https://www.ukrinform.ua/sitemap/last.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 259,
+   "items": 357,
    "mentions": 0,
    "message": ""
   },
@@ -11656,7 +11656,7 @@
    "feed": "https://unherd.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 4,
+   "items": 3,
    "mentions": 0,
    "message": ""
   },
@@ -11666,7 +11666,7 @@
    "feed": "https://unicornriot.ninja/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 2,
+   "items": 3,
    "mentions": 0,
    "message": ""
   },
@@ -11676,7 +11676,7 @@
    "feed": "https://udn.com/news/rssfeed",
    "source": "feed",
    "status": "ok",
-   "items": 198,
+   "items": 195,
    "mentions": 0,
    "message": ""
   },
@@ -11686,7 +11686,7 @@
    "feed": "https://www.univision.com/feed-sitemap/google-news",
    "source": "sitemap",
    "status": "ok",
-   "items": 5,
+   "items": 86,
    "mentions": 0,
    "message": ""
   },
@@ -11706,7 +11706,7 @@
    "feed": "https://www.usmagazine.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 8,
+   "items": 18,
    "mentions": 0,
    "message": ""
   },
@@ -11716,7 +11716,7 @@
    "feed": "https://www.uvaldeleadernews.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -11736,7 +11736,7 @@
    "feed": "https://www.vrt.be/vrtnws/nl.rss.articles.xml",
    "source": "feed",
    "status": "ok",
-   "items": 49,
+   "items": 43,
    "mentions": 0,
    "message": ""
   },
@@ -11746,7 +11746,7 @@
    "feed": "https://vtdigger.org/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 4,
+   "items": 9,
    "mentions": 0,
    "message": ""
   },
@@ -11756,7 +11756,7 @@
    "feed": "https://www.valdostadailytimes.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 8,
    "mentions": 0,
    "message": ""
   },
@@ -11766,7 +11766,7 @@
    "feed": "https://www.kvpr.org/news-sitemap-content.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 56,
+   "items": 81,
    "mentions": 0,
    "message": ""
   },
@@ -11796,7 +11796,7 @@
    "feed": "https://www.vanityfair.com/feed/rss",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 2,
    "mentions": 0,
    "message": ""
   },
@@ -11816,7 +11816,7 @@
    "feed": "https://www.vermontpublic.org/feeds/all.rss",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -11836,7 +11836,7 @@
    "feed": "https://www.vice.com/news-sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 35,
+   "items": 64,
    "mentions": 0,
    "message": ""
   },
@@ -11846,7 +11846,7 @@
    "feed": "https://www.vogue.com/feed/rss",
    "source": "feed",
    "status": "ok",
-   "items": 24,
+   "items": 19,
    "mentions": 0,
    "message": ""
   },
@@ -11856,7 +11856,7 @@
    "feed": "https://voiceofoc.org/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 2,
    "mentions": 0,
    "message": ""
   },
@@ -11866,7 +11866,17 @@
    "feed": "https://voiceofsandiego.org/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 1,
+   "mentions": 0,
+   "message": ""
+  },
+  {
+   "name": "Voices of Monterey Bay",
+   "website": "https://voicesofmontereybay.org/",
+   "feed": "https://voicesofmontereybay.org/feed/",
+   "source": "feed",
+   "status": "ok",
+   "items": 1,
    "mentions": 0,
    "message": ""
   },
@@ -11886,8 +11896,8 @@
    "feed": "https://www.vox.com/rss/index.xml",
    "source": "feed",
    "status": "ok",
-   "items": 4,
-   "mentions": 0,
+   "items": 5,
+   "mentions": 1,
    "message": ""
   },
   {
@@ -11896,7 +11906,7 @@
    "feed": "https://www.vulture.com/_news.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 1,
+   "items": 15,
    "mentions": 0,
    "message": ""
   },
@@ -11916,7 +11926,7 @@
    "feed": "https://www.walb.com/arc/outboundfeeds/rss/?outputType=xml",
    "source": "feed",
    "status": "ok",
-   "items": 7,
+   "items": 20,
    "mentions": 0,
    "message": ""
   },
@@ -11926,7 +11936,7 @@
    "feed": "https://www.wave3.com/arc/outboundfeeds/rss/?outputType=xml",
    "source": "feed",
    "status": "ok",
-   "items": 5,
+   "items": 20,
    "mentions": 0,
    "message": ""
   },
@@ -11936,7 +11946,7 @@
    "feed": "https://www.wbez.org/rss/index.xml",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -11946,7 +11956,7 @@
    "feed": "https://www.wbrc.com/arc/outboundfeeds/rss/?outputType=xml",
    "source": "feed",
    "status": "ok",
-   "items": 10,
+   "items": 20,
    "mentions": 0,
    "message": ""
   },
@@ -11956,7 +11966,7 @@
    "feed": "https://www.wbtv.com/arc/outboundfeeds/rss/?outputType=xml",
    "source": "feed",
    "status": "ok",
-   "items": 13,
+   "items": 20,
    "mentions": 0,
    "message": ""
   },
@@ -11966,7 +11976,7 @@
    "feed": "https://rss.wbur.org/wbur/rss",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 14,
    "mentions": 0,
    "message": ""
   },
@@ -11976,7 +11986,7 @@
    "feed": "https://www.wfaa.com/feeds/syndication/rss/news",
    "source": "feed",
    "status": "ok",
-   "items": 8,
+   "items": 38,
    "mentions": 0,
    "message": ""
   },
@@ -11986,7 +11996,7 @@
    "feed": "https://www.lpm.org/news.rss",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 5,
    "mentions": 0,
    "message": ""
   },
@@ -11996,7 +12006,7 @@
    "feed": "https://www.wgrz.com/feeds/syndication/rss/news",
    "source": "feed",
    "status": "ok",
-   "items": 25,
+   "items": 40,
    "mentions": 0,
    "message": ""
   },
@@ -12006,7 +12016,7 @@
    "feed": "https://www.whas11.com/feeds/syndication/rss/news",
    "source": "feed",
    "status": "ok",
-   "items": 6,
+   "items": 33,
    "mentions": 0,
    "message": ""
   },
@@ -12016,7 +12026,7 @@
    "feed": "https://whyy.org/feed",
    "source": "feed",
    "status": "ok",
-   "items": 4,
+   "items": 11,
    "mentions": 0,
    "message": ""
   },
@@ -12026,7 +12036,7 @@
    "feed": "https://www.wkyt.com/arc/outboundfeeds/rss/?outputType=xml",
    "source": "feed",
    "status": "ok",
-   "items": 14,
+   "items": 20,
    "mentions": 0,
    "message": ""
   },
@@ -12036,7 +12046,7 @@
    "feed": "https://www.wnd.com/news-sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 11,
+   "items": 32,
    "mentions": 0,
    "message": ""
   },
@@ -12056,7 +12066,7 @@
    "feed": "https://wnyt.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 14,
+   "items": 22,
    "mentions": 0,
    "message": ""
   },
@@ -12066,7 +12076,7 @@
    "feed": "https://www.local10.com/arc/outboundfeeds/rss/?outputType=xml",
    "source": "feed",
    "status": "ok",
-   "items": 32,
+   "items": 100,
    "mentions": 0,
    "message": ""
   },
@@ -12076,7 +12086,7 @@
    "feed": "https://www.wral.com/news-sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 20,
+   "items": 250,
    "mentions": 0,
    "message": ""
   },
@@ -12086,7 +12096,7 @@
    "feed": "https://www.wsbtv.com/arc/outboundfeeds/rss/?outputType=xml",
    "source": "feed",
    "status": "ok",
-   "items": 9,
+   "items": 15,
    "mentions": 0,
    "message": ""
   },
@@ -12096,7 +12106,7 @@
    "feed": "https://www.wtoc.com/arc/outboundfeeds/rss/?outputType=xml",
    "source": "feed",
    "status": "ok",
-   "items": 6,
+   "items": 20,
    "mentions": 0,
    "message": ""
   },
@@ -12116,7 +12126,7 @@
    "feed": "https://www.wtvm.com/arc/outboundfeeds/rss/?outputType=xml",
    "source": "feed",
    "status": "ok",
-   "items": 5,
+   "items": 20,
    "mentions": 0,
    "message": ""
   },
@@ -12146,7 +12156,7 @@
    "feed": "https://freebeacon.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 0,
+   "items": 4,
    "mentions": 0,
    "message": ""
   },
@@ -12156,7 +12166,7 @@
    "feed": "https://wcfcourier.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 5,
+   "items": 25,
    "mentions": 0,
    "message": ""
   },
@@ -12166,7 +12176,7 @@
    "feed": "https://weather.com/api/payload/v1/sitemaps/en-US/news.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 10,
+   "items": 15,
    "mentions": 0,
    "message": ""
   },
@@ -12176,7 +12186,7 @@
    "feed": "https://westerngazette.ca/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 0,
+   "items": 5,
    "mentions": 0,
    "message": ""
   },
@@ -12186,7 +12196,7 @@
    "feed": "https://www.windowscentral.com/feeds.xml",
    "source": "feed",
    "status": "ok",
-   "items": 21,
+   "items": 24,
    "mentions": 0,
    "message": ""
   },
@@ -12196,7 +12206,7 @@
    "feed": "https://www.wired.com/feed/rss",
    "source": "feed",
    "status": "ok",
-   "items": 33,
+   "items": 47,
    "mentions": 0,
    "message": ""
   },
@@ -12206,7 +12216,7 @@
    "feed": "https://madison.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 17,
+   "items": 75,
    "mentions": 0,
    "message": ""
   },
@@ -12216,7 +12226,7 @@
    "feed": "https://www.wonkette.com/feed",
    "source": "feed",
    "status": "ok",
-   "items": 4,
+   "items": 3,
    "mentions": 0,
    "message": ""
   },
@@ -12226,7 +12236,7 @@
    "feed": "https://www.thewrap.com/feed/",
    "source": "feed",
    "status": "ok",
-   "items": 6,
+   "items": 10,
    "mentions": 0,
    "message": ""
   },
@@ -12236,17 +12246,7 @@
    "feed": "https://www.wyomingnews.com/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 39,
-   "mentions": 0,
-   "message": ""
-  },
-  {
-   "name": "Y-City News",
-   "website": "https://ycitynews.com/",
-   "feed": "https://ycitynews.com/feed/",
-   "source": "feed",
-   "status": "ok",
-   "items": 0,
+   "items": 87,
    "mentions": 0,
    "message": ""
   },
@@ -12266,7 +12266,7 @@
    "feed": "https://news.yahoo.com/rss",
    "source": "feed",
    "status": "ok",
-   "items": 8,
+   "items": 9,
    "mentions": 0,
    "message": ""
   },
@@ -12276,7 +12276,7 @@
    "feed": "https://www.ynet.co.il/Integration/StoryRss2.xml",
    "source": "feed",
    "status": "ok",
-   "items": 30,
+   "items": 29,
    "mentions": 0,
    "message": ""
   },
@@ -12286,7 +12286,7 @@
    "feed": "https://www.yomiuri.co.jp/sitemap.xml",
    "source": "sitemap",
    "status": "ok",
-   "items": 531,
+   "items": 734,
    "mentions": 0,
    "message": ""
   },
@@ -12296,7 +12296,7 @@
    "feed": "https://zn.ua/ukr/rss/full/",
    "source": "feed",
    "status": "ok",
-   "items": 25,
+   "items": 24,
    "mentions": 0,
    "message": ""
   },
@@ -12316,7 +12316,7 @@
    "feed": "https://cms.zerohedge.com/fullrss2.xml",
    "source": "feed",
    "status": "ok",
-   "items": 24,
+   "items": 25,
    "mentions": 0,
    "message": ""
   },
@@ -12336,7 +12336,7 @@
    "feed": "https://bianet.org/rss/bianet",
    "source": "feed",
    "status": "ok",
-   "items": 22,
+   "items": 21,
    "mentions": 0,
    "message": ""
   },
@@ -12346,7 +12346,7 @@
    "feed": "https://www.volkskrant.nl/voorpagina/rss.xml",
    "source": "feed",
    "status": "ok",
-   "items": 41,
+   "items": 62,
    "mentions": 0,
    "message": ""
   },
@@ -12366,7 +12366,7 @@
    "feed": "https://www.eldiario.es/rss/",
    "source": "feed",
    "status": "ok",
-   "items": 96,
+   "items": 89,
    "mentions": 0,
    "message": ""
   },
@@ -12376,7 +12376,7 @@
    "feed": "https://www.francetvinfo.fr/titres.rss",
    "source": "feed",
    "status": "ok",
-   "items": 29,
+   "items": 31,
    "mentions": 0,
    "message": ""
   },
@@ -12386,7 +12386,7 @@
    "feed": "https://g1.globo.com/rss/g1/",
    "source": "feed",
    "status": "ok",
-   "items": 93,
+   "items": 99,
    "mentions": 0,
    "message": ""
   },
@@ -12396,7 +12396,7 @@
    "feed": "https://inews.co.uk/feed",
    "source": "feed",
    "status": "ok",
-   "items": 9,
+   "items": 10,
    "mentions": 0,
    "message": ""
   },
@@ -12406,7 +12406,7 @@
    "feed": "https://ilmanifesto.it/feed",
    "source": "feed",
    "status": "ok",
-   "items": 38,
+   "items": 50,
    "mentions": 0,
    "message": ""
   },
@@ -12426,7 +12426,7 @@
    "feed": "https://www.repubblica.it/rss/homepage/rss2.0.xml",
    "source": "feed",
    "status": "ok",
-   "items": 27,
+   "items": 28,
    "mentions": 0,
    "message": ""
   },
@@ -12466,7 +12466,7 @@
    "feed": "https://piaui.folha.uol.com.br/feed",
    "source": "feed",
    "status": "ok",
-   "items": 1,
+   "items": 0,
    "mentions": 0,
    "message": ""
   },
@@ -12476,7 +12476,7 @@
    "feed": "https://taz.de/!p4608;rss/",
    "source": "feed",
    "status": "ok",
-   "items": 50,
+   "items": 42,
    "mentions": 0,
    "message": ""
   },
