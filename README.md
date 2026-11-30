@@ -1,20 +1,24 @@
 # Bellingcat media monitor
 
-_Last updated 2026-11-29 15:46:22 UTC. Runs automatically every two days._
+_Last updated 2026-11-30 09:28:02 UTC. Runs automatically every two days._
 
 **[Open the dashboard](https://eoghanbcat.github.io/bellingcat-monitor/)** · [Download all mentions (CSV)](docs/mentions.csv) · [RSS feed](https://eoghanbcat.github.io/bellingcat-monitor/feed.xml) · [How to change what is monitored](HOW-TO-EDIT.md)
 
-**Last 2 days:** 10 mentions · **Last 7 days:** 87 · **All time:** 173 · **New this run:** 12
+**Last 2 days:** 11 mentions · **Last 7 days:** 81 · **All time:** 177 · **New this run:** 4
 
-**Last 7 days by type:** News & periodicals 86, Podcasts 1
+**Last 7 days by type:** News & periodicals 80, Podcasts 1
 
-**Last 7 days by language:** de 34, ? 22, en 11, uk 4, ru 4, es 3, nl 2, ja 2, pt 2, fr 2, ar 1
+**Last 7 days by language:** de 31, ? 22, en 10, uk 4, ru 4, ja 2, es 2, pt 2, fr 2, nl 1, ar 1
 
 ## Latest mentions
 
 | Date | Type | Source | Mention | Lang |
 |---|---|---|---|---|
+| 2026-11-29 | News & periodicals | slguardian.org | [A Hobby Plane, a Global Cocaine Route - Sri Lanka Guardian](https://slguardian.org/a-hobby-plane-a-global-cocaine-route/) |  |
+| 2026-11-29 | News & periodicals | Sri Lanka Guardian | [A Hobby Plane, a Global Cocaine Route](https://news.google.com/rss/articles/CBMibEFVX3lxTE5MQ0MzLUtuTTFNbW81OTZQcEZmMkJoMW93dzg4RVZhWjZRaDlvY2RRYlJ5VURCTC1pejlKN1pqbHR0WUNCZE5kYUlaQy1LejQ1OWluRTVIek5BbEF2VG51aEFUY1lYRmFmeFJRXw?oc=5) | en |
+| 2026-11-29 | News & periodicals | instagram.com | [Bellingcat last year revealed links between a pilot who died surrounded by drugs when his ...](https://www.instagram.com/p/DgVRKjkDDtC/) |  |
 | 2026-11-29 | News & periodicals | EADaily | [Transport, November 29th, 2026](https://eadaily.com/en/news/transport/2026/11/29/) | de |
+| 2026-11-29 | News & periodicals | note | [(Exclusive) Why Akihabara's Maidreamin Refused 70 Million Yen and Won't Vacate: The 3.6-Million-Yen-a-Month Tr](https://note.com/agile_duck9283/n/nf23074b5a2ab?hl=en) | de |
 | 2026-11-28 | News & periodicals | news.ycombinator.com | [Bellingcat Challenge / Hacker News](https://news.ycombinator.com/item?id=50680232) | en |
 | 2026-11-28 | News & periodicals | TVvisie | [Ontdek wat National Geographic te bieden heeft in december](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUUZaWk5FNUcySHNfVzZ4d29KVDduT3h6a2J3aUprZmx1RXE4dnZvXzM1QjdQeTlMOFpVRm9TOUZwTS1hR2dsRGFYbXZxelBxcW1HaGhKZFdiempEcHh1VFdHQ1lqVDlGRGhsaTFZcnNrYWczc3R3c0R4NGFGT0lQazZMRmc0T2pjWTJrSHJyaDg3Zm1UeFJzemphLU96Mmpy?oc=5) | nl |
 | 2026-11-28 | News & periodicals | bsky.app | [Post by @ bellingcat .com — Bluesky](https://bsky.app/profile/bellingcat.com/post/3n3eyze37f22v) |  |
@@ -70,24 +74,20 @@ _Last updated 2026-11-29 15:46:22 UTC. Runs automatically every two days._
 | 2026-11-24 | News & periodicals | The Baltimore Sun | [Global land mine casualties hit a 5-year high, driven by Myanmar’s brutal civil war and Syria](https://www.baltimoresun.com/2026/11/24/global-land-mine-casualties-myanmar/) | de |
 | 2026-11-24 | News & periodicals | Toronto Star | [Global land mine casualties hit a 5-year high, driven by Myanmar’s brutal civil war and Syria](https://www.thestar.com/news/world/asia/global-land-mine-casualties-hit-a-5-year-high-driven-by-myanmar-s-brutal-civil-war-and-syria/article_4552182b-05bf-5309-9863-2889f2a6ccee.html) | en |
 | 2026-11-24 | News & periodicals | Philadelphia Inquirer | [Global land mine casualties hit a 5-year high, driven by Myanmar’s brutal civil war and Syria](https://www.inquirer.com/wires/ap/global-land-mine-casualties-hit-5-year-high-driven-by-myanmars-brutal-civil-war-syria-20261124.html) | en |
-| 2026-11-24 | News & periodicals | Bastille Post | [Meet the major players in Spain's general election](https://www.bastillepost.com/global/article/6392117-meet-the-major-players-in-spains-general-election) | de |
-| 2026-11-24 | News & periodicals | South China Morning Post on MSN | [Myanmar, Syria top list as global landmine casualties hit 5-year high of 7,000](https://www.msn.com/en-xl/news/other/myanmar-syria-top-list-as-global-landmine-casualties-hit-5-year-high-of-7000/ar-AA2i7w7R) | de |
-| 2026-11-24 | News & periodicals | bsky.app | [19 reposts - Post by @bellingcat.com — Bluesky](https://bsky.app/profile/bellingcat.com/post/3n2iqshftg22n/reposted-by) |  |
-| 2026-11-24 | News & periodicals | Asharq Al-Awsat | [Trump to Meet NATO Chief Mark Rutte on Wednesday, White House Says](https://english.aawsat.com/world/5345009-trump-meet-nato-chief-mark-rutte-wednesday-white-house-says) | de |
 
 ## Source health
 
 | Source | Status | Checked | Found | Notes |
 |---|---|---|---|---|
-| Google News | ✅ working | 15 | 5 |  |
+| Google News | ✅ working | 26 | 6 |  |
 | GDELT | ✅ working | 1 | 1 |  |
-| Bing News | ✅ working | 101 | 23 |  |
-| Google Alerts | ✅ working | 4 | 4 |  |
+| Bing News | ✅ working | 99 | 24 |  |
+| Google Alerts | ✅ working | 2 | 2 |  |
 | Guardian API | ⏸ off | 0 | 0 | No GUARDIAN_API_KEY secret added (optional) |
-| Outlet list | ✅ working | 7374 | 2 | 661 read by RSS feed, 189 by news sitemap, 390 by Google News site search only, of 1240 outlets; 7372 full articles read; 7248 left for next run |
+| Outlet list | ✅ working | 7344 | 1 | 665 read by RSS feed, 189 by news sitemap, 386 by Google News site search only, of 1240 outlets; 7343 full articles read; 3556 left for next run |
 | Bluesky | ⚠️ problem | 0 | 0 | Bluesky now requires a login for search. Add the BSKY_HANDLE and BSKY_APP_PASSWORD secrets (see setup guide). |
 | Mastodon | ✅ working | 85 | 3 |  |
-| Telegram | ✅ working | 715 | 0 |  |
+| Telegram | ✅ working | 693 | 0 |  |
 | Hacker News | ✅ working | 1 | 1 |  |
 | Podcasts (Apple) | ✅ working | 100 | 1 | Searches episode titles and descriptions (not the audio itself) |
 | YouTube | ⏸ off | 0 | 0 | No YOUTUBE_API_KEY secret added (optional) |
