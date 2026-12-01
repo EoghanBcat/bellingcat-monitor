@@ -1,19 +1,31 @@
 # Bellingcat media monitor
 
-_Last updated 2026-11-30 09:28:02 UTC. Runs automatically every two days._
+_Last updated 2026-12-01 12:24:13 UTC. Runs automatically every two days._
 
 **[Open the dashboard](https://eoghanbcat.github.io/bellingcat-monitor/)** · [Download all mentions (CSV)](docs/mentions.csv) · [RSS feed](https://eoghanbcat.github.io/bellingcat-monitor/feed.xml) · [How to change what is monitored](HOW-TO-EDIT.md)
 
-**Last 2 days:** 11 mentions · **Last 7 days:** 81 · **All time:** 177 · **New this run:** 4
+**Last 2 days:** 15 mentions · **Last 7 days:** 64 · **All time:** 189 · **New this run:** 12
 
-**Last 7 days by type:** News & periodicals 80, Podcasts 1
+**Last 7 days by type:** News & periodicals 62, Social media 1, Podcasts 1
 
-**Last 7 days by language:** de 31, ? 22, en 10, uk 4, ru 4, ja 2, es 2, pt 2, fr 2, nl 1, ar 1
+**Last 7 days by language:** ? 21, de 17, en 10, nl 4, uk 4, ru 4, ja 2, es 1, ar 1
 
 ## Latest mentions
 
 | Date | Type | Source | Mention | Lang |
 |---|---|---|---|---|
+| 2026-12-01 | Social media | Hacker News | [Hacker News comment: Iran used Elon Musk's Starlink to help wage attacks against U.S.](https://news.ycombinator.com/item?id=50713838) | en |
+| 2026-12-01 | News & periodicals | Global Investigative Journalism Network (GIJN) | [GIJN’s Top Investigative Tools of 2026](https://gijn.org/stories/top-investigative-tools-2026/) | en |
+| 2026-11-30 | News & periodicals | facebook.com | [A fatal crash in Brazil led to a drug investigation across eight states. Federal police say 10 ...](https://www.facebook.com/photo.php?fbid=1045210305271577&set=a.852711667854776&type=3) |  |
+| 2026-11-30 | News & periodicals | facebook.com | [Brazilian police say information from Australia helped them link a 2025 fatal plane crash to ...](https://www.facebook.com/100093478501434/posts/brazilian-police-say-information-from-australia-helped-them-link-a-2025-fatal-pl/1045207765271831/) |  |
+| 2026-11-30 | News & periodicals | Crimesite | [Australische piloot gelinkt aan Kinahan-kartel crashte met 200 kilo coke aan boord in privéjet](https://news.google.com/rss/articles/CBMivAFBVV95cUxQbi1XTEliM05HNVJ1T2x2QktPX2dHMVpTZDBVTWRtMDFGd3dCd1NlcWNxZ0I2LS02UV9NejNueTFhYlE2ekJxRFE3Rm5uWUY3dzZHdHNKdjVoZEtRRXlWXzM3aG1zT1NtajhoN3FMYTJLd0xIQUt2emNKWGc5eklGXzRvdk4ydWFGcloxbjJjNDNha2hXOFRvaDJNRjFoTjBhcTdjSVNXUmtYSmQzS2poX29rY0xFYlE2a1pGRg?oc=5) | nl |
+| 2026-11-30 | News & periodicals | De Morgen | [Laura Duchâtelet, dochter van: ‘Papa drukte ons altijd op het hart dat we moesten kunnen genieten van de eenvo](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPQnhvM2xSc0M5WFRJWjRBVmYzV0daSjh1S2NWNlY0QmRkMzJlMTdJMVBXWm9BSHlfLUE4MmN0bGRlUmZjY3RIWUtLcDJUTmxUV1ktSWF3ZTdqanhXTFcxU0g5X1F0cE81WDNIQUxYLW9meEU1NnhCVUVMQVJhMnNSdjVNSUpXTlVuS1pQYU90eVBfcWUtNkJzbnlkVG9PdE5ua1hhdm1iOThadF9fdUFSaUNQbi1oY3NrdEdiSFZxSGoxY2t5dlg4QXNscS1GQ2FtRnZxdXhkS2J4dWdlN1R2V0w0bF94dkhuRFFsZkY0Z0c0QXVGdlJGU3JmZw?oc=5) | nl |
+| 2026-11-30 | News & periodicals | reddit.com | [Beyond the visual: 3D modelling as a tool for open research- New podcast episode! - Reddit](https://www.reddit.com/r/bellingcat/comments/1y93u5s/beyond_the_visual_3d_modelling_as_a_tool_for_open/) |  |
+| 2026-11-30 | News & periodicals | facebook.com | [In the most recent Stage Talk, freelance open-source researcher and Bellingcat Volunteer ...](https://www.facebook.com/bellingcat/posts/in-the-most-recent-stage-talk-freelance-open-source-researcher-and-bellingcat-vo/1818420956744543/) |  |
+| 2026-11-30 | News & periodicals | The Blogs / The Times of Israel | [Cyber Risk Assessment: The Gulf States](https://blogs.timesofisrael.com/cyber-risk-assessment-the-gulf-states/) | de |
+| 2026-11-30 | News & periodicals | Tech Times | [EU AI Nudifier Ban Starts Wednesday: Loosely Defined Safeguards Test Decides Who Faces Fines](https://www.techtimes.com/articles/331794/20261130/eu-ai-nudifier-ban-starts-wednesday-loosely-defined-safeguards-test-decides-who-faces-fines.htm) | de |
+| 2026-11-29 | News & periodicals | bsky.app | [Post by @carceralabolition.bsky.social — Bluesky](https://bsky.app/profile/carceralabolition.bsky.social/post/3n3i7mopfu223) |  |
+| 2026-11-29 | News & periodicals | TV Visie | [Kijk naar de 'Best of 2026' op National Geographic](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWlJSeDdZWmQxcjlFRkZzaFg2TkdyWXJSWDdONW9QVjl3bDJoOGhjRFdUd1VKT3R3MmhpTWxYRHMteTFSR3A1bmF1OG02R0NGek9jaXNNV1o2MWxkZmxjSTVWSGRXanpsVGZ2SmJFUExiNzF1M1JaTTdVOUQ1WG80d1FBOW56SFhuMWVMOGJrQlBDbzZLMEVMUm9TUmJDZ1VuSHNiaHJsWlNLRjA?oc=5) | nl |
 | 2026-11-29 | News & periodicals | slguardian.org | [A Hobby Plane, a Global Cocaine Route - Sri Lanka Guardian](https://slguardian.org/a-hobby-plane-a-global-cocaine-route/) |  |
 | 2026-11-29 | News & periodicals | Sri Lanka Guardian | [A Hobby Plane, a Global Cocaine Route](https://news.google.com/rss/articles/CBMibEFVX3lxTE5MQ0MzLUtuTTFNbW81OTZQcEZmMkJoMW93dzg4RVZhWjZRaDlvY2RRYlJ5VURCTC1pejlKN1pqbHR0WUNCZE5kYUlaQy1LejQ1OWluRTVIek5BbEF2VG51aEFUY1lYRmFmeFJRXw?oc=5) | en |
 | 2026-11-29 | News & periodicals | instagram.com | [Bellingcat last year revealed links between a pilot who died surrounded by drugs when his ...](https://www.instagram.com/p/DgVRKjkDDtC/) |  |
@@ -62,32 +74,20 @@ _Last updated 2026-11-30 09:28:02 UTC. Runs automatically every two days._
 | 2026-11-24 | News & periodicals | bellingcat-shop.fourthwall.com | [Bellingcat](https://bellingcat-shop.fourthwall.com/) |  |
 | 2026-11-24 | News & periodicals | Military Africa | [Africa Corps runs Mali’s long-range drone war with Russian systems](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdkVDR1ptTlFkSFdhSXJZTkRycnRwRXM3ZzNRa3hneV9GbG9pdXhBaFJ2dTMyNTdyaFQ4dm9BVlJaV0Y4d3FGeXNkdzVDU2V3a1ZOX3ZYc2NXdWZ3Z1NLS3lPVWJab090NW93YnRBYUh6VzluY21qVC1POUR1N1JsdnVqbXlKWHNHa25UU2ZnbG9lWGk0NnQzOWZyMmg2WkJNbmdfMw?oc=5) | en |
 | 2026-11-24 | News & periodicals | Wits University | [Investigative journalists gather in East Africa for AIJC 2026](https://www.wits.ac.za/news/latest-news/research-news/2026/2026-11/investigative-journalists-gather-in-east-africa-for-aijc-2026-.html) | de |
-| 2026-11-24 | News & periodicals | x.com | [Jayanta Bhattacharya on X: "Well, @ bellingcat should independently investigate this matter." / X](https://x.com/goldenarcher/status/2125163790849523737) |  |
-| 2026-11-24 | News & periodicals | The Star | [Global land mine casualties hit a five-year high, driven by Myanmar’s brutal civil war and Syria](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/25/global-land-mine-casualties-hit-a-five-year-high-driven-by-myanmars-brutal-civil-war-and-syria) | de |
-| 2026-11-24 | News & periodicals | x.com | [Bellingcat's Eliot Higgins warns AI deepfakes can turn "one picture" of any woman or child ...](https://x.com/FurkanGozukara/status/2125205990245011747/video/1) |  |
-| 2026-11-24 | News & periodicals | reddit.com | [What if 3D models weren't just the end product of research, but a tool for discovery? - Reddit](https://www.reddit.com/r/bellingcat/comments/1y3pkez/what_if_3d_models_werent_just_the_end_product_of/) |  |
-| 2026-11-24 | News & periodicals | The Slovak Spectator | [Women in Slovakia are joining the national defence forces, to prepare for crises](https://spectator.sme.sk/politics-and-society/c/women-in-slovakia-are-joining-the-national-defence-forces-to-prepare-for-crises) | de |
-| 2026-11-24 | News & periodicals | contestedground.info | [Credited Collaborations & Outreach - Contested Ground Portfolio](https://contestedground.info/portfolio) |  |
-| 2026-11-24 | News & periodicals | scmp.com | [Myanmar, Syria top list as global landmine casualties hit 5-year high of 7,000](https://www.scmp.com/news/world/middle-east/article/3375629/myanmar-syria-top-list-global-landmine-casualties-hit-5-year-high-7000) | de |
-| 2026-11-24 | News & periodicals | Los Angeles Times | [Global land mine casualties hit a 5-year high, driven by Myanmar’s brutal civil war and Syria](https://www.latimes.com/world-nation/story/2026-11-24/global-land-mine-casualties-hit-5-year-high-driven-by-myanmars-brutal-civil-war-syria) | pt |
-| 2026-11-24 | News & periodicals | BOL | [Minas terrestres deixam 6.929 vítimas e atingem recorde em 5 anos](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOM1BJMURJQ1RRRXhWSW15TVZtV2lnVGUtNHQ3bEpDT1lYYm1JcHA5OUZNdVhlSXNWSEE3MkpBaFMtN1R2N1N6eW1nQnBiWUlqTm5ZclpzMmVCT0lsZ05sTVEyM1dGWGk3bmF6cGc1VklfbFZ3NEd4aVBFZGVpUGptX013TVNkejVFSWRHNG5zRGRpN1k3X0o5eVdHVWVRV29wX21pbDBMSU1TUDdtczhPbDRQcEc5QklhMTFB0gG7AUFVX3lxTE4zUEkxRElDVFFFeFZJbXlNVm1XaWdUZS00dDdsSkNPWVhibUlwcDk5Rk11WGVJc1ZIQTcySkFoUy03VHY3U3p5bWdCcGJZSWpObllyWnMyZUJPSWxnTmxNUTIzV0ZYaTduYXpwZzVWSV9sVnc0R3hpUEVkZWlQam1fTXdNU2R6NUVJZEc0bnNEZGk3WTdfSjl5V0dVZVFXb3BfbWlsMExJTVNQN21zOE9sNFBwRzlCSWExMUE?oc=5) | pt |
-| 2026-11-24 | News & periodicals | The Baltimore Sun | [Global land mine casualties hit a 5-year high, driven by Myanmar’s brutal civil war and Syria](https://www.baltimoresun.com/2026/11/24/global-land-mine-casualties-myanmar/) | de |
-| 2026-11-24 | News & periodicals | Toronto Star | [Global land mine casualties hit a 5-year high, driven by Myanmar’s brutal civil war and Syria](https://www.thestar.com/news/world/asia/global-land-mine-casualties-hit-a-5-year-high-driven-by-myanmar-s-brutal-civil-war-and-syria/article_4552182b-05bf-5309-9863-2889f2a6ccee.html) | en |
-| 2026-11-24 | News & periodicals | Philadelphia Inquirer | [Global land mine casualties hit a 5-year high, driven by Myanmar’s brutal civil war and Syria](https://www.inquirer.com/wires/ap/global-land-mine-casualties-hit-5-year-high-driven-by-myanmars-brutal-civil-war-syria-20261124.html) | en |
 
 ## Source health
 
 | Source | Status | Checked | Found | Notes |
 |---|---|---|---|---|
-| Google News | ✅ working | 26 | 6 |  |
+| Google News | ✅ working | 33 | 8 |  |
 | GDELT | ✅ working | 1 | 1 |  |
-| Bing News | ✅ working | 99 | 24 |  |
-| Google Alerts | ✅ working | 2 | 2 |  |
+| Bing News | ✅ working | 102 | 22 |  |
+| Google Alerts | ✅ working | 5 | 5 |  |
 | Guardian API | ⏸ off | 0 | 0 | No GUARDIAN_API_KEY secret added (optional) |
-| Outlet list | ✅ working | 7344 | 1 | 665 read by RSS feed, 189 by news sitemap, 386 by Google News site search only, of 1240 outlets; 7343 full articles read; 3556 left for next run |
+| Outlet list | ✅ working | 7420 | 0 | 664 read by RSS feed, 187 by news sitemap, 389 by Google News site search only, of 1240 outlets; 7420 full articles read; 7748 left for next run |
 | Bluesky | ⚠️ problem | 0 | 0 | Bluesky now requires a login for search. Add the BSKY_HANDLE and BSKY_APP_PASSWORD secrets (see setup guide). |
 | Mastodon | ✅ working | 85 | 3 |  |
-| Telegram | ✅ working | 693 | 0 |  |
-| Hacker News | ✅ working | 1 | 1 |  |
+| Telegram | ✅ working | 769 | 0 |  |
+| Hacker News | ✅ working | 2 | 2 |  |
 | Podcasts (Apple) | ✅ working | 100 | 1 | Searches episode titles and descriptions (not the audio itself) |
 | YouTube | ⏸ off | 0 | 0 | No YOUTUBE_API_KEY secret added (optional) |
