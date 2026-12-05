@@ -1,14 +1,14 @@
 # Bellingcat media monitor
 
-_Last updated 2026-12-05 13:01:41 UTC. Runs automatically every two days._
+_Last updated 2026-12-05 15:51:54 UTC. Runs automatically every two days._
 
 **[Open the dashboard](https://eoghanbcat.github.io/bellingcat-monitor/)** · [Download all mentions (CSV)](docs/mentions.csv) · [RSS feed](https://eoghanbcat.github.io/bellingcat-monitor/feed.xml) · [How to change what is monitored](HOW-TO-EDIT.md)
 
-**Last 2 days:** 23 mentions · **Last 7 days:** 67 · **All time:** 237 · **New this run:** 7
+**Last 2 days:** 26 mentions · **Last 7 days:** 71 · **All time:** 242 · **New this run:** 5
 
-**Last 7 days by type:** News & periodicals 66, Social media 1
+**Last 7 days by type:** News & periodicals 70, Social media 1
 
-**Last 7 days by language:** ? 24, de 16, en 6, nl 4, es 3, fr 3, ar 3, uk 2, ru 2, ja 2, pl 1, pt 1
+**Last 7 days by language:** ? 23, de 19, en 6, fr 4, nl 4, es 3, ar 3, pt 2, uk 2, ru 2, ja 2, pl 1
 
 ## Latest mentions
 
@@ -17,6 +17,11 @@ _Last updated 2026-12-05 13:01:41 UTC. Runs automatically every two days._
 | 2026-12-05 | News & periodicals | El Nacional.cat | [¿Quién compra los nuevos pisos de Mariúpol? La operación rusa para reescribir la ciudad](https://news.google.com/rss/articles/CBMixwFBVV95cUxQX3RMdzV0eEdUcFpTSzJtTW1EQnk5RjN6NWJORnJ1NS1fWm1OY05hcjFVSloxZXdXQmlaUi1YU09RWFRndlo4bF83TkNXQS1lazNmSkJSTWZFdjlaUXNjcHdNejE2LWF5dENNSEZSZEE4Unc5dzVRbHZ3YzlfcDhTMVpxSEdsZHNvaFZObUtIZFhLNTVnRkEwQWFGZXdCV2Zmam9EcUNTaFVqdVA1WmttbG9TN3FLNWxiQ0Mtenh6QmVldEhqVlhF?oc=5) | es |
 | 2026-12-04 | News & periodicals | El Nacional | [Qui compra els nous pisos de Mariúpol? L'operació russa per reescriure la ciutat](https://www.elnacional.cat/ca/internacional/qui-compra-nous-pisos-mariupol-operacio-russa-reescriure-ciutat_1734809_102.html) | es |
 | 2026-12-04 | News & periodicals | El Nacional on MSN | [¿Quién compra los nuevos pisos de Mariúpol? La operación rusa para reescribir la ciudad](https://www.msn.com/es-es/dinero/general/qui%C3%A9n-compra-los-nuevos-pisos-de-mari%C3%BApol-la-operaci%C3%B3n-rusa-para-reescribir-la-ciudad/ar-AA2iTFIW) | de |
+| 2026-12-04 | News & periodicals | Общественная служба новостей | [«Челси» обыграл «Ливерпуль» со счетом 3:0 в матче АПЛ](https://www.osnmedia.ru/sport/chelsi-obygral-liverpul-so-schetom-3-0-v-matche-apl/) | de |
+| 2026-12-04 | News & periodicals | Общественная служба новостей | [Хаджар впервые выиграл квалификацию в «Формуле-1»](https://www.osnmedia.ru/sport/hadzhar-vpervye-vyigral-kvalifikatsiyu-v-formule-1/) | de |
+| 2026-12-04 | News & periodicals | SibMedia.ru | [В Красноярском крае «Ойские утесы» получат статус памятника природы](https://www.sibmedia.ru/krasnoyarsk/v-krasnoyarskom-krae-ojskie-utesy-poluchat-status-pamyatnika-prirody/) | pt |
+| 2026-12-04 | News & periodicals | Общественная служба новостей | [Лавров напомнил о хороших отношениях с Балтией до вступления в НАТО и ЕС](https://www.osnmedia.ru/politika/lavrov-napomnil-o-horoshih-otnosheniyah-s-baltiej-do-vstupleniya-v-nato-i-es/) | fr |
+| 2026-12-04 | News & periodicals | ИА REX | [О ходе спецоперации на Украине: сводка Минобороны РФ на 5 декабря 2026 года](https://iarex.ru/news/154810.html) | de |
 | 2026-12-04 | News & periodicals | darkwebsite.link | [Bellingcat Onion Link: Verified .onion Address](https://darkwebsite.link/onion/bellingcat-onion/) |  |
 | 2026-12-04 | News & periodicals | Общественная служба новостей | [Следователь-взяточник Тамбиев объявил голодовку в нижегородской ИК-11](https://www.osnmedia.ru/obshhestvo/sledovatel-vzyatochnik-tambiev-obyavil-golodovku-v-nizhegorodskoj-ik-11/) | fr |
 | 2026-12-04 | News & periodicals | Общественная служба новостей | [Подвиг в сердцах народов: на Поклонной горе почтили память героев битвы за Москву](https://www.osnmedia.ru/obshhestvo/podvig-v-serdtsah-narodov-na-poklonnoj-gore-pochtili-pamyat-geroev-bitvy-za-moskvu/) | fr |
@@ -69,11 +74,6 @@ _Last updated 2026-12-05 13:01:41 UTC. Runs automatically every two days._
 | 2026-11-30 | News & periodicals | facebook.com | [In the most recent Stage Talk, freelance open-source researcher and Bellingcat Volunteer ...](https://www.facebook.com/bellingcat/posts/in-the-most-recent-stage-talk-freelance-open-source-researcher-and-bellingcat-vo/1818420956744543/) |  |
 | 2026-11-30 | News & periodicals | The Blogs / The Times of Israel | [Cyber Risk Assessment: The Gulf States](https://blogs.timesofisrael.com/cyber-risk-assessment-the-gulf-states/) | de |
 | 2026-11-30 | News & periodicals | De Morgen | [Laura Duchâtelet: ‘Ben ik een nepobaby? Dat is een terechte vraag, maar ik kan niets doen aan de context waari](https://www.demorgen.be/nieuws/laura-duchatelet-ben-ik-een-nepobaby-dat-is-een-terechte-vraag-maar-ik-kan-niets-doen-aan-de-context-waarin-ik-geboren-ben~b4f30e1a/) | en |
-| 2026-11-30 | News & periodicals | Tech Times | [EU AI Nudifier Ban Starts Wednesday: Loosely Defined Safeguards Test Decides Who Faces Fines](https://www.techtimes.com/articles/331794/20261130/eu-ai-nudifier-ban-starts-wednesday-loosely-defined-safeguards-test-decides-who-faces-fines.htm) | de |
-| 2026-11-29 | News & periodicals | bsky.app | [Post by @carceralabolition.bsky.social — Bluesky](https://bsky.app/profile/carceralabolition.bsky.social/post/3n3i7mopfu223) |  |
-| 2026-11-29 | News & periodicals | TV Visie | [Kijk naar de 'Best of 2026' op National Geographic](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWlJSeDdZWmQxcjlFRkZzaFg2TkdyWXJSWDdONW9QVjl3bDJoOGhjRFdUd1VKT3R3MmhpTWxYRHMteTFSR3A1bmF1OG02R0NGek9jaXNNV1o2MWxkZmxjSTVWSGRXanpsVGZ2SmJFUExiNzF1M1JaTTdVOUQ1WG80d1FBOW56SFhuMWVMOGJrQlBDbzZLMEVMUm9TUmJDZ1VuSHNiaHJsWlNLRjA?oc=5) | nl |
-| 2026-11-29 | News & periodicals | slguardian.org | [A Hobby Plane, a Global Cocaine Route - Sri Lanka Guardian](https://slguardian.org/a-hobby-plane-a-global-cocaine-route/) |  |
-| 2026-11-29 | News & periodicals | Sri Lanka Guardian | [A Hobby Plane, a Global Cocaine Route](https://news.google.com/rss/articles/CBMibEFVX3lxTE5MQ0MzLUtuTTFNbW81OTZQcEZmMkJoMW93dzg4RVZhWjZRaDlvY2RRYlJ5VURCTC1pejlKN1pqbHR0WUNCZE5kYUlaQy1LejQ1OWluRTVIek5BbEF2VG51aEFUY1lYRmFmeFJRXw?oc=5) | en |
 
 ## Source health
 
@@ -81,22 +81,13 @@ _Last updated 2026-12-05 13:01:41 UTC. Runs automatically every two days._
 |---|---|---|---|---|
 | Google News | ✅ working | 3 | 2 |  |
 | GDELT | ✅ working | 0 | 0 |  |
-| Bing News | ✅ working | 104 | 24 |  |
+| Bing News | ✅ working | 101 | 28 |  |
 | Google Alerts | ✅ working | 3 | 3 |  |
 | Guardian API | ⏸ off | 0 | 0 | No GUARDIAN_API_KEY secret added (optional) |
-| Outlet list | ✅ working | 0 | 0 | 659 read by RSS feed, 191 by news sitemap, 388 by Google News site search only, of 1240 outlets; 0 full articles read; 12060 left for next run |
+| Outlet list | ✅ working | 7265 | 2 | 657 read by RSS feed, 190 by news sitemap, 393 by Google News site search only, of 1240 outlets; 7263 full articles read; 5040 left for next run |
 | Bluesky | ⚠️ problem | 0 | 0 | Bluesky now requires a login for search. Add the BSKY_HANDLE and BSKY_APP_PASSWORD secrets (see setup guide). |
 | Mastodon | ✅ working | 85 | 0 |  |
-| Telegram | ✅ working | 929 | 0 |  |
+| Telegram | ✅ working | 889 | 0 |  |
 | Hacker News | ✅ working | 0 | 0 |  |
 | Podcasts (Apple) | ✅ working | 100 | 1 | Searches episode titles and descriptions (not the audio itself) |
 | YouTube | ⏸ off | 0 | 0 | No YOUTUBE_API_KEY secret added (optional) |
-
-<details><summary>2 outlets that couldn't be read (still covered by Google News and GDELT)</summary>
-
-| Outlet | Problem |
-|---|---|
-| Stern | no RSS feed or news sitemap found |
-| chess24 | homepage answered HTTP 404; no RSS feed or news sitemap found |
-
-</details>
