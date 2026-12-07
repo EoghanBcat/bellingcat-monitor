@@ -1,19 +1,32 @@
 # Bellingcat media monitor
 
-_Last updated 2026-12-05 15:51:54 UTC. Runs automatically every two days._
+_Last updated 2026-12-07 19:55:20 UTC. Runs automatically every two days._
 
 **[Open the dashboard](https://eoghanbcat.github.io/bellingcat-monitor/)** · [Download all mentions (CSV)](docs/mentions.csv) · [RSS feed](https://eoghanbcat.github.io/bellingcat-monitor/feed.xml) · [How to change what is monitored](HOW-TO-EDIT.md)
 
-**Last 2 days:** 26 mentions · **Last 7 days:** 71 · **All time:** 242 · **New this run:** 5
+**Last 2 days:** 11 mentions · **Last 7 days:** 66 · **All time:** 256 · **New this run:** 14
 
-**Last 7 days by type:** News & periodicals 70, Social media 1
+**Last 7 days by type:** News & periodicals 65, Social media 1
 
-**Last 7 days by language:** ? 23, de 19, en 6, fr 4, nl 4, es 3, ar 3, pt 2, uk 2, ru 2, ja 2, pl 1
+**Last 7 days by language:** ? 20, de 18, ru 6, fr 6, en 4, es 3, ar 3, pt 2, uk 2, pl 1, ja 1
 
 ## Latest mentions
 
 | Date | Type | Source | Mention | Lang |
 |---|---|---|---|---|
+| 2026-12-07 | News & periodicals | https://theins.press/en | [Russia’s PM Mikhail Mishustin grants special status to Defense Ministry research center linked to development ](https://theins.press/en/news/300351) | en |
+| 2026-12-07 | News & periodicals | medium.com | [BellingCat December Daily: Challenge 7 Write-up - Medium](https://medium.com/@bexxtrexx/bellingcat-december-daily-challenge-7-write-up-28e320ed0b72) |  |
+| 2026-12-07 | News & periodicals | Novaya Gazeta Europe | [Центру Минобороны, связанному с разработкой «Новичка», присвоили статус государственного научного центра](https://novayagazeta.eu/articles/2026/12/07/tsentru-minoborony-sviazannomu-s-razrabotkoi-novichka-prisvoili-status-gosudarstvennogo-nauchnogo-tsentra-news) | ru |
+| 2026-12-07 | News & periodicals | The Insider | [Американский F-16 над Ормузским проливом сбили дружественным огнем. В Пентагоне теперь решили отказаться от эт](https://theins.ru/news/300324) | ru |
+| 2026-12-06 | News & periodicals | Общественная служба новостей | [Доходы крупнейших оборонных компаний мира в 2025 году достигли рекордных $766 млрд](https://www.osnmedia.ru/ekonomika/dohody-krupnejshih-oboronnyh-kompanij-mira-v-2025-godu-dostigli-rekordnyh-766-mlrd/) | de |
+| 2026-12-06 | News & periodicals | Общественная служба новостей | [Врач Литвинова: у 70 % людей с выявленным гастритом на самом деле его нет](https://www.osnmedia.ru/obshhestvo/vrach-litvinova-u-70-lyudej-s-vyyavlennym-gastritom-na-samom-dele-ego-net/) | fr |
+| 2026-12-06 | News & periodicals | ИА REX | [Четверо детей и их мать погибли при пожаре в Бурятии](https://iarex.ru/news/154819.html) | de |
+| 2026-12-06 | News & periodicals | threads.com | [Bellingcat is a non-profit and the ability to carry out our work is dependent on the kind ... - Threads](https://www.threads.com/@bellingcatofficial/post/DgksLUlCPNA/bellingcat-is-a-non-profit-and-the-ability-to-carry-out-our-work-is-dependent/) |  |
+| 2026-12-06 | News & periodicals | The Insider | [Мишустин присвоил статус государственного научного центра учреждению Минобороны, связанному с разработкой «Нов](https://theins.ru/news/300318) | ru |
+| 2026-12-06 | News & periodicals | Радио Свобода | [Научному центру, связанному с отравлением Навального, присвоен статус государственного](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZWFGblZadWo3dGhOdkUydldNajNQamhVaDhzYzZ4ZlY2WkpzbmtNU0EtNm9BQ2kyU0syOVV0bmc5MmpZM0tmQ3pBYTFSbS01VjMwU3U0X0htenpJMGN3eEtOcE1WeTc1MU9pOVlTd2hRNTNzdmRKQUV5U21zUWZZdnJSS2xFNmI4Vnc4dXN4WDJJUktpSXpsRlExdkVDZnhlZFRfc2IyVW5WbzVJNFMwQ213U0JqLWQ5bXdkZVg1dUNRRWQwTXR1cdIByAFBVV95cUxNZWFGblZadWo3dGhOdkUydldNajNQamhVaDhzYzZ4ZlY2WkpzbmtNU0EtNm9BQ2kyU0syOVV0bmc5MmpZM0tmQ3pBYTFSbS01VjMwU3U0X0htenpJMGN3eEtOcE1WeTc1MU9pOVlTd2hRNTNzdmRKQUV5U21zUWZZdnJSS2xFNmI4Vnc4dXN4WDJJUktpSXpsRlExdkVDZnhlZFRfc2IyVW5WbzVJNFMwQ213U0JqLWQ5bXdkZVg1dUNRRWQwTXR1cQ?oc=5) | ru |
+| 2026-12-06 | News & periodicals | L'Express | ["Je doute que le FSB reste entièrement loyal à Poutine" : le journaliste en exil Roman Dobrokhotov, épine dans](https://www.lexpress.fr/monde/europe/roman-dobrokhotov-journaliste-dinvestigation-russe-je-doute-que-le-fsb-reste-entierement-loyal-a-TT4MTIPYVFGKHJ4IPTIVKJXGHA/) | fr |
+| 2026-12-05 | News & periodicals | Vijesti | [London is having a hard time parting ways with Russian oligarchs](https://en.vijesti.me/world-a/evropa/839802/London-is-having-a-hard-time-parting-ways-with-Russian-oligarchs) | de |
+| 2026-12-05 | News & periodicals | 100 Days in Appalachia | [Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges](https://www.100daysinappalachia.com/2026/12/beyond-nitazenes-a-new-generation-of-deadly-synthetic-opioids-emerges/) | en |
 | 2026-12-05 | News & periodicals | El Nacional.cat | [¿Quién compra los nuevos pisos de Mariúpol? La operación rusa para reescribir la ciudad](https://news.google.com/rss/articles/CBMixwFBVV95cUxQX3RMdzV0eEdUcFpTSzJtTW1EQnk5RjN6NWJORnJ1NS1fWm1OY05hcjFVSloxZXdXQmlaUi1YU09RWFRndlo4bF83TkNXQS1lazNmSkJSTWZFdjlaUXNjcHdNejE2LWF5dENNSEZSZEE4Unc5dzVRbHZ3YzlfcDhTMVpxSEdsZHNvaFZObUtIZFhLNTVnRkEwQWFGZXdCV2Zmam9EcUNTaFVqdVA1WmttbG9TN3FLNWxiQ0Mtenh6QmVldEhqVlhF?oc=5) | es |
 | 2026-12-04 | News & periodicals | El Nacional | [Qui compra els nous pisos de Mariúpol? L'operació russa per reescriure la ciutat](https://www.elnacional.cat/ca/internacional/qui-compra-nous-pisos-mariupol-operacio-russa-reescriure-ciutat_1734809_102.html) | es |
 | 2026-12-04 | News & periodicals | El Nacional on MSN | [¿Quién compra los nuevos pisos de Mariúpol? La operación rusa para reescribir la ciudad](https://www.msn.com/es-es/dinero/general/qui%C3%A9n-compra-los-nuevos-pisos-de-mari%C3%BApol-la-operaci%C3%B3n-rusa-para-reescribir-la-ciudad/ar-AA2iTFIW) | de |
@@ -40,6 +53,7 @@ _Last updated 2026-12-05 15:51:54 UTC. Runs automatically every two days._
 | 2026-12-03 | News & periodicals | x.com | [Covert Intel and Operations on X: "Excellent investigation by Bellingcat : Socialite, Widow ...](https://x.com/covert_intel/status/2128433956143992870) |  |
 | 2026-12-03 | News & periodicals | medium.com | [BellingCat December Daily: Challenge 2 Write-up - Medium](https://medium.com/@bexxtrexx/bellingcat-december-daily-challenge-2-write-up-05a1178c5b18) |  |
 | 2026-12-03 | News & periodicals | إرم نيوز | [صور فضائية حديثة تكشف اتساع "دائرة الدمار" في قطاع غزة](https://www.eremnews.com/news/arab-world/16op87o) | ar |
+| 2026-12-03 | News & periodicals | Department of Political and Peacebuilding Affairs - United Nations | [This Week in DPPA: 28 November - 4 December 2026](https://dppa.un.org/en/news/this-week-in-dppa-28-november-4-december-2026) | de |
 | 2026-12-03 | News & periodicals | haikuthenews.io | [Bellingcat - Haiku the News](https://haikuthenews.io/institution/Bellingcat) |  |
 | 2026-12-03 | News & periodicals | news.sky.com | [Russia hits Kyiv shopping centre - as mayor says Vladmir Putin is 'talking with missiles'](https://news.sky.com/story/ukraine-war-latest-russia-fake-alert-12541713?postid=3631089) |  |
 | 2026-12-03 | News & periodicals | medium.com | [BellingCat December Daily: Challenge 1 Write-up - Medium](https://medium.com/@bexxtrexx/bellingcat-december-daily-challenge-1-write-up-15cbe8944692) |  |
@@ -60,34 +74,20 @@ _Last updated 2026-12-05 15:51:54 UTC. Runs automatically every two days._
 | 2026-12-01 | News & periodicals | Знай.ua | [Любая журналистская исследовательская группа эффективнее в 10 раз крупной государственной разведки, – Сер](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdGtVaEI3TVZvZDRKNzVqX0ctbld4TURuSHc4Q0JHdXpYbUozUUxOV0M1enVqY3pPTVVUZEZoYThFWVhGMzg2TnVwWGkxZjlPNm9VWF9CdEptd3NTRHJqS3ktbG5rRHhQVFczSmVmUWw5eWIzRXFFZ1FEX2pNWWx2dld6MUZKdGNhUFQ1c1E0eTkyeGJWb19PQzdaS0VaempDenJneHBveV9HLXRwcHN1YlJ5aGJTbjZmRExoQWRwbDBOUzliZF9aRDl0OEJXWnNNZGo3UEhDdE95cDIzdGZNWFlB0gHiAUFVX3lxTE50a1VoQjdNVm9kNEo3NWpfRy1uV3hNRG5IdzhDQkd1elhtSjNRTE5XQzV6dWpjek9NVVRkRmhhOEVZWEYzODZOdXBYaTFmOU82b1VYX0J0Sm13c1NEcmpLeS1sbmtEeFBUVzNKZWZRbDl5YjNFcUVnUURfak1ZbHZ2V3oxRkp0Y2FQVDVzUTR5OTJ4YlZvX09DN1pLRVp6akN6cmd4cG95X0ctdHBwc3ViUnloYlNuNmZETGhBZHBsME5TOWJkX1pEOXQ4Qldac01kajdQSEN0T3lwMjN0Zk1YWUE?oc=5) | ru |
 | 2026-12-01 | News & periodicals | Global Investigative Journalism Network | [Electoral Scandals, Weight-Loss Scams, and the Rise of the Independent Creator Media: 2026’s Best Investigativ](https://gijn.org/stories/2026-editors-picks-india/) | de |
 | 2026-12-01 | Social media | Hacker News | [Hacker News comment: Iran used Elon Musk's Starlink to help wage attacks against U.S.](https://news.ycombinator.com/item?id=50713838) | en |
-| 2026-12-01 | News & periodicals | adf-magazine.com | [Drug Traffickers Target Ghana](https://adf-magazine.com/2026/12/drug-traffickers-target-ghana/) | de |
-| 2026-12-01 | News & periodicals | linkedin.com | [#bellingcatchallenge #opensourcechallenge #puzzle #geolocation #chronolocation ... - LinkedIn](https://www.linkedin.com/posts/bellingcat_bellingcatchallenge-opensourcechallenge-activity-7533464722722197504-o5eD) |  |
-| 2026-12-01 | News & periodicals | Global Investigative Journalism Network (GIJN) | [GIJN’s Top Investigative Tools of 2026](https://gijn.org/stories/top-investigative-tools-2026/) | en |
-| 2026-12-01 | News & periodicals | The Maritime Executive | [Benghazi Attack Highlights Port’s Role in Ukrainian Grain Trade](https://maritime-executive.com/article/benghazi-attack-highlights-port-s-role-in-ukrainian-grain-trade) | de |
-| 2026-11-30 | News & periodicals | facebook.com | [A fatal crash in Brazil led to a drug investigation across eight states. Federal police say 10 ...](https://www.facebook.com/photo.php?fbid=1045210305271577&set=a.852711667854776&type=3) |  |
-| 2026-11-30 | News & periodicals | facebook.com | [Brazilian police say information from Australia helped them link a 2025 fatal plane crash to ...](https://www.facebook.com/100093478501434/posts/brazilian-police-say-information-from-australia-helped-them-link-a-2025-fatal-pl/1045207765271831/) |  |
-| 2026-11-30 | News & periodicals | note | [Toward an Era of "Decentralization and Mutual Oversight": The Limits of Mass Media and Social Media as the "Fi](https://note.com/lionmaru_bob/n/n7271eaf0e5ab?hl=en) | de |
-| 2026-11-30 | News & periodicals | note | [権力の「分散と相互監視」の時代へ：マスメディアの限界と「第五の権力」としてのSNS](https://note.com/lionmaru_bob/n/n7271eaf0e5ab) | ja |
-| 2026-11-30 | News & periodicals | Crimesite | [Australische piloot gelinkt aan Kinahan-kartel crashte met 200 kilo coke aan boord in privéjet](https://www.crimesite.nl/australische-piloot-gelinkt-aan-kinahan-kartel-crashte-met-200-kilo-coke-aan-boord-in-privejet/) | nl |
-| 2026-11-30 | News & periodicals | De Morgen | [Laura Duchâtelet, dochter van: ‘Papa drukte ons altijd op het hart dat we moesten kunnen genieten van de eenvo](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPQnhvM2xSc0M5WFRJWjRBVmYzV0daSjh1S2NWNlY0QmRkMzJlMTdJMVBXWm9BSHlfLUE4MmN0bGRlUmZjY3RIWUtLcDJUTmxUV1ktSWF3ZTdqanhXTFcxU0g5X1F0cE81WDNIQUxYLW9meEU1NnhCVUVMQVJhMnNSdjVNSUpXTlVuS1pQYU90eVBfcWUtNkJzbnlkVG9PdE5ua1hhdm1iOThadF9fdUFSaUNQbi1oY3NrdEdiSFZxSGoxY2t5dlg4QXNscS1GQ2FtRnZxdXhkS2J4dWdlN1R2V0w0bF94dkhuRFFsZkY0Z0c0QXVGdlJGU3JmZw?oc=5) | nl |
-| 2026-11-30 | News & periodicals | reddit.com | [Beyond the visual: 3D modelling as a tool for open research- New podcast episode! - Reddit](https://www.reddit.com/r/bellingcat/comments/1y93u5s/beyond_the_visual_3d_modelling_as_a_tool_for_open/) |  |
-| 2026-11-30 | News & periodicals | facebook.com | [In the most recent Stage Talk, freelance open-source researcher and Bellingcat Volunteer ...](https://www.facebook.com/bellingcat/posts/in-the-most-recent-stage-talk-freelance-open-source-researcher-and-bellingcat-vo/1818420956744543/) |  |
-| 2026-11-30 | News & periodicals | The Blogs / The Times of Israel | [Cyber Risk Assessment: The Gulf States](https://blogs.timesofisrael.com/cyber-risk-assessment-the-gulf-states/) | de |
-| 2026-11-30 | News & periodicals | De Morgen | [Laura Duchâtelet: ‘Ben ik een nepobaby? Dat is een terechte vraag, maar ik kan niets doen aan de context waari](https://www.demorgen.be/nieuws/laura-duchatelet-ben-ik-een-nepobaby-dat-is-een-terechte-vraag-maar-ik-kan-niets-doen-aan-de-context-waarin-ik-geboren-ben~b4f30e1a/) | en |
 
 ## Source health
 
 | Source | Status | Checked | Found | Notes |
 |---|---|---|---|---|
-| Google News | ✅ working | 3 | 2 |  |
+| Google News | ✅ working | 23 | 7 |  |
 | GDELT | ✅ working | 0 | 0 |  |
-| Bing News | ✅ working | 101 | 28 |  |
+| Bing News | ✅ working | 102 | 21 |  |
 | Google Alerts | ✅ working | 3 | 3 |  |
 | Guardian API | ⏸ off | 0 | 0 | No GUARDIAN_API_KEY secret added (optional) |
-| Outlet list | ✅ working | 7265 | 2 | 657 read by RSS feed, 190 by news sitemap, 393 by Google News site search only, of 1240 outlets; 7263 full articles read; 5040 left for next run |
+| Outlet list | ✅ working | 7368 | 6 | 658 read by RSS feed, 190 by news sitemap, 392 by Google News site search only, of 1240 outlets; 7362 full articles read; 8337 left for next run |
 | Bluesky | ⚠️ problem | 0 | 0 | Bluesky now requires a login for search. Add the BSKY_HANDLE and BSKY_APP_PASSWORD secrets (see setup guide). |
 | Mastodon | ✅ working | 85 | 0 |  |
-| Telegram | ✅ working | 889 | 0 |  |
-| Hacker News | ✅ working | 0 | 0 |  |
+| Telegram | ✅ working | 674 | 0 |  |
+| Hacker News | ✅ working | 1 | 0 |  |
 | Podcasts (Apple) | ✅ working | 100 | 1 | Searches episode titles and descriptions (not the audio itself) |
 | YouTube | ⏸ off | 0 | 0 | No YOUTUBE_API_KEY secret added (optional) |
