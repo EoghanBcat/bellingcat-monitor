@@ -1,20 +1,29 @@
 # Bellingcat media monitor
 
-_Last updated 2026-12-11 10:06:32 UTC. Runs automatically every two days._
+_Last updated 2026-12-11 23:46:51 UTC. Runs automatically every two days._
 
 **[Open the dashboard](https://eoghanbcat.github.io/bellingcat-monitor/)** · [Download all mentions (CSV)](docs/mentions.csv) · [RSS feed](https://eoghanbcat.github.io/bellingcat-monitor/feed.xml) · [How to change what is monitored](HOW-TO-EDIT.md)
 
-**Last 2 days:** 17 mentions · **Last 7 days:** 57 · **All time:** 289 · **New this run:** 14
+**Last 2 days:** 20 mentions · **Last 7 days:** 55 · **All time:** 298 · **New this run:** 9
 
-**Last 7 days by type:** News & periodicals 57
+**Last 7 days by type:** News & periodicals 55
 
-**Last 7 days by language:** de 18, ? 15, fr 6, ru 5, en 4, uk 2, pl 2, es 2, ar 1, nl 1, pt 1
+**Last 7 days by language:** ? 18, de 16, ru 5, fr 4, en 4, uk 2, es 2, pl 2, ar 1, nl 1
 
 ## Latest mentions
 
 | Date | Type | Source | Mention | Lang |
 |---|---|---|---|---|
+| 2026-12-11 | News & periodicals | medium.com | [Bellingcat's December Daily Challenge Day 11 - Medium](https://medium.com/@faaizkaleem/bellingcats-december-daily-challenge-day-11-949ecd309f38) |  |
+| 2026-12-11 | News & periodicals | Mezha | [The Insider: Signal Research Center bought reagents for $6 million in 2025 - 2026](https://mezha.net/eng/news/mezha-bdf8f7892bbb1db704f5ff9f_the_insider-_signal/) | de |
+| 2026-12-11 | News & periodicals | Українська правда | [ЗМІ: Російський розробник отрут для політичних убивств продовжує купувати західні реагенти](https://www.pravda.com.ua/news/2026/12/11/8067381/) | de |
+| 2026-12-11 | News & periodicals | github.com | [Issues · bellingcat /quitobaquito - GitHub](https://github.com/bellingcat/quitobaquito/labels/duplicate) |  |
 | 2026-12-11 | News & periodicals | Detector Media | [«Новий Нюрнберг», отруєння йодом і «реваншизм»: фейкові відео під брендами BBC, DW, Reuters, CNN проти підтрим](https://disinfo.detector.media/uk/post/novyi-niurnberh-otruiennia-iodom-i-revanshyzm-feikovi-video-pid-brendamy-bbc-dw-reuters-cnn-proty-pidtrymky-ukrainy) | uk |
+| 2026-12-11 | News & periodicals | Общественная служба новостей | [Родила дома и оставила в мусорном баке: погибла новорожденная девочка](https://www.osnmedia.ru/proisshestviya/rodila-doma-i-ostavila-v-musornom-bake-pogibla-novorozhdennaya-devochka/) | es |
+| 2026-12-11 | News & periodicals | Общественная служба новостей | [Прокуратура Будапешта начала расследование в отношении Орбана и его сына](https://www.osnmedia.ru/world/prokuratura-budapeshta-nachala-rassledovanie-v-otnoshenii-orbana-i-ego-syna/) | fr |
+| 2026-12-11 | News & periodicals | github.com | [CouncilSearcher/.env at main - GitHub](https://github.com/bellingcat/CouncilSearcher/blob/main/.env) |  |
+| 2026-12-11 | News & periodicals | innovationauthority.com | [Bellingcat Open-Source Investigation / Innovation Authority](https://innovationauthority.com/records/bellingcat-open-source-investigation) |  |
+| 2026-12-11 | News & periodicals | x.com | [@ bellingcat - Search / X](https://x.com/search?q=%40bellingcat&src=typed_query&f=user) |  |
 | 2026-12-10 | News & periodicals | medium.com | [Bellingcat December Event — Day 1: The Pharmacy Google Maps Forgot - Medium](https://medium.com/@zetrocleirbag/bellingcat-december-event-day-1-the-pharmacy-google-maps-forgot-f953d5a7e5ac) |  |
 | 2026-12-10 | News & periodicals | tiktok.com | [We sat down with Eliot Higgins, founder of Bellingcat , to explore how ... / TikTok](https://www.tiktok.com/@peoplearedeep/video/7717722646191803670) |  |
 | 2026-12-10 | News & periodicals | CORRECTIV | [Russlands Kolonialkriege. Kriegsverbrechen als strukturelles Merkmal](https://correctiv.org/aktuelles/russland-ukraine-2/2026/12/10/russlands-kolonialkriege/) | de |
@@ -65,29 +74,20 @@ _Last updated 2026-12-11 10:06:32 UTC. Runs automatically every two days._
 | 2026-12-04 | News & periodicals | Общественная служба новостей | [«Челси» обыграл «Ливерпуль» со счетом 3:0 в матче АПЛ](https://www.osnmedia.ru/sport/chelsi-obygral-liverpul-so-schetom-3-0-v-matche-apl/) | de |
 | 2026-12-04 | News & periodicals | Общественная служба новостей | [Хаджар впервые выиграл квалификацию в «Формуле-1»](https://www.osnmedia.ru/sport/hadzhar-vpervye-vyigral-kvalifikatsiyu-v-formule-1/) | de |
 | 2026-12-04 | News & periodicals | SibMedia.ru | [В Красноярском крае «Ойские утесы» получат статус памятника природы](https://www.sibmedia.ru/krasnoyarsk/v-krasnoyarskom-krae-ojskie-utesy-poluchat-status-pamyatnika-prirody/) | pt |
-| 2026-12-04 | News & periodicals | Общественная служба новостей | [Лавров напомнил о хороших отношениях с Балтией до вступления в НАТО и ЕС](https://www.osnmedia.ru/politika/lavrov-napomnil-o-horoshih-otnosheniyah-s-baltiej-do-vstupleniya-v-nato-i-es/) | fr |
-| 2026-12-04 | News & periodicals | ИА REX | [О ходе спецоперации на Украине: сводка Минобороны РФ на 5 декабря 2026 года](https://iarex.ru/news/154810.html) | de |
-| 2026-12-04 | News & periodicals | darkwebsite.link | [Bellingcat Onion Link: Verified .onion Address](https://darkwebsite.link/onion/bellingcat-onion/) |  |
-| 2026-12-04 | News & periodicals | Общественная служба новостей | [Следователь-взяточник Тамбиев объявил голодовку в нижегородской ИК-11](https://www.osnmedia.ru/obshhestvo/sledovatel-vzyatochnik-tambiev-obyavil-golodovku-v-nizhegorodskoj-ik-11/) | fr |
-| 2026-12-04 | News & periodicals | Общественная служба новостей | [Подвиг в сердцах народов: на Поклонной горе почтили память героев битвы за Москву](https://www.osnmedia.ru/obshhestvo/podvig-v-serdtsah-narodov-na-poklonnoj-gore-pochtili-pamyat-geroev-bitvy-za-moskvu/) | fr |
-| 2026-12-04 | News & periodicals | medium.com | [BellingCat December Daily: Challenge 4 Write-up - Medium](https://medium.com/@bexxtrexx/bellingcat-december-daily-challenge-4-write-up-87677de0e1f2) |  |
-| 2026-12-04 | News & periodicals | Новий формат | [На Кубані атакували порт, який забезпечує логістику анексованого Криму](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUTkzMk1GcnZyb0dNRGVEUkl4QTg5LUFjSVcwakoyTGN0YkxlWk9lMVpETC1nQTc4RzNEUG51RG43X01GWlRVTVI1UWxkVm1xeWtMeG1zS2Q1QWNGc3cxQl9DWlFwQ2tGMGdFb3lGdk83TUh4SjU1YzMzTzFFTFlxT1F2R3F6NDJpU09yQmdBMk50aVZNUHBCQXViaDlnXzFmMDl1OVBXVEo?oc=5) | uk |
-| 2026-12-04 | News & periodicals | Common Dreams | [Slowing Economy Bleeds Jobs in Underwhelming November Report](https://www.commondreams.org/newswire/slowing-economy-bleeds-jobs-in-underwhelming-november-report) | de |
-| 2026-12-04 | News & periodicals | Hromadske | [«Мене дуже непокоять розмови про можливу ліквідацію Мінветеранів». Оксана Коляда про ветеранську політику, фах](https://hromadske.ua/personaliyi/275459-mene-duze-nepokoiat-rozmovy-pro-mozlyvu-likvidatsiiu-minveteraniv-oksana-koliada-pro-veteransku-polityku-fakhivtsiv-iz-suprovodu-ta-tinyove-ministerstvo) | uk |
 
 ## Source health
 
 | Source | Status | Checked | Found | Notes |
 |---|---|---|---|---|
-| Google News | ✅ working | 2 | 2 |  |
+| Google News | ✅ working | 1 | 1 |  |
 | GDELT | ✅ working | 0 | 0 |  |
-| Bing News | ✅ working | 101 | 18 |  |
-| Google Alerts | ✅ working | 8 | 8 |  |
+| Bing News | ✅ working | 101 | 20 |  |
+| Google Alerts | ✅ working | 7 | 7 |  |
 | Guardian API | ⏸ off | 0 | 0 | No GUARDIAN_API_KEY secret added (optional) |
-| Outlet list | ✅ working | 7354 | 5 | 662 read by RSS feed, 188 by news sitemap, 390 by Google News site search only, of 1240 outlets; 7349 full articles read; 11502 left for next run |
+| Outlet list | ✅ working | 7332 | 4 | 660 read by RSS feed, 189 by news sitemap, 391 by Google News site search only, of 1240 outlets; 7328 full articles read; 9138 left for next run |
 | Bluesky | ⚠️ problem | 0 | 0 | Bluesky now requires a login for search. Add the BSKY_HANDLE and BSKY_APP_PASSWORD secrets (see setup guide). |
 | Mastodon | ✅ working | 85 | 0 |  |
-| Telegram | ✅ working | 1297 | 0 |  |
+| Telegram | ✅ working | 1317 | 0 |  |
 | Hacker News | ✅ working | 0 | 0 |  |
-| Podcasts (Apple) | ✅ working | 100 | 1 | Searches episode titles and descriptions (not the audio itself) |
+| Podcasts (Apple) | ✅ working | 100 | 0 | Searches episode titles and descriptions (not the audio itself) |
 | YouTube | ⏸ off | 0 | 0 | No YOUTUBE_API_KEY secret added (optional) |

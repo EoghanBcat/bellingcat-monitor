@@ -1,5 +1,90 @@
 [
 {
+"id": "3d52cf4e6b861eac",
+"url": "https://medium.com/@faaizkaleem/bellingcats-december-daily-challenge-day-11-949ecd309f38",
+"title": "Bellingcat's December Daily Challenge Day 11 - Medium",
+"snippet": "Bellingcat's December Daily Challenge Day 11 - Medium",
+"source": "medium.com",
+"domain": "medium.com",
+"channel": "News & periodicals",
+"platform": "Web",
+"language": "",
+"country": "",
+"outlet_type": "",
+"author": "",
+"published": "2026-12-11T14:19:24Z",
+"found": "2026-12-11T23:42:14Z",
+"term": "Bellingcat",
+"category": "main",
+"via": [
+"Google Alerts"
+]
+},
+{
+"id": "0c0b127a68de182d",
+"url": "https://mezha.net/eng/news/mezha-bdf8f7892bbb1db704f5ff9f_the_insider-_signal/",
+"title": "The Insider: Signal Research Center bought reagents for $6 million in 2025 - 2026",
+"snippet": "…40 Russian companies whose turnover was at least $5 million. Among Western companies, only Israel’s ba 'Emek Advanced Technologies worked directly with Khimmed. Background In 2020, The Insider and Bellingcat found that Signal Research Center and the Russian Defense Ministry’s 27th Scientific Center were involved in creating Novichok, which was used to poison Alexei Navalny that year. In October and…",
+"source": "Mezha",
+"domain": "mezha.net",
+"channel": "News & periodicals",
+"platform": "Web",
+"language": "de",
+"country": "",
+"outlet_type": "",
+"author": "",
+"published": "2026-12-11T14:10:00Z",
+"found": "2026-12-11T23:42:12Z",
+"term": "Bellingcat",
+"category": "main",
+"via": [
+"Bing News"
+]
+},
+{
+"id": "5a865de779d37803",
+"url": "https://www.pravda.com.ua/news/2026/12/11/8067381/",
+"title": "ЗМІ: Російський розробник отрут для політичних убивств продовжує купувати західні реагенти",
+"snippet": "…щонайменше 5 мільйонів доларів. Серед західних компаній напряму з \"Хіммедом\" працювала лише ізраїльська ba 'Emek Advanced Technologies. Що передувало: - У 2020 році розслідувачі The Insider та Bellingcat з'ясували, що науковий центр \"Сигнал\" та 27-й науковий центр Міноборони РФ причетні до створення бойової речовини класу \"Новачок\", якою того ж року отруїли Олексія Навального. - У жовтні та грудні…",
+"source": "Українська правда",
+"domain": "pravda.com.ua",
+"channel": "News & periodicals",
+"platform": "Web",
+"language": "de",
+"country": "Ukraine",
+"outlet_type": "independent",
+"author": "",
+"published": "2026-12-11T14:00:00Z",
+"found": "2026-12-11T23:42:12Z",
+"term": "Bellingcat",
+"category": "main",
+"via": [
+"Bing News",
+"Outlet feed"
+]
+},
+{
+"id": "9f3795e3dfe2de11",
+"url": "https://github.com/bellingcat/quitobaquito/labels/duplicate",
+"title": "Issues · bellingcat /quitobaquito - GitHub",
+"snippet": "Issues · bellingcat /quitobaquito - GitHub",
+"source": "github.com",
+"domain": "github.com",
+"channel": "News & periodicals",
+"platform": "Web",
+"language": "",
+"country": "",
+"outlet_type": "",
+"author": "",
+"published": "2026-12-11T08:15:54Z",
+"found": "2026-12-11T23:42:14Z",
+"term": "Bellingcat",
+"category": "main",
+"via": [
+"Google Alerts"
+]
+},
+{
 "id": "a886f6c3923f9d20",
 "url": "https://disinfo.detector.media/uk/post/novyi-niurnberh-otruiennia-iodom-i-revanshyzm-feikovi-video-pid-brendamy-bbc-dw-reuters-cnn-proty-pidtrymky-ukrainy",
 "title": "«Новий Нюрнберг», отруєння йодом і «реваншизм»: фейкові відео під брендами BBC, DW, Reuters, CNN проти підтримки України",
@@ -18,6 +103,111 @@
 "category": "main",
 "via": [
 "Outlet article"
+]
+},
+{
+"id": "8efc597d8f3457e5",
+"url": "https://www.osnmedia.ru/proisshestviya/rodila-doma-i-ostavila-v-musornom-bake-pogibla-novorozhdennaya-devochka/",
+"title": "Родила дома и оставила в мусорном баке: погибла новорожденная девочка",
+"snippet": "The search term appears in the article text (found by Bing News).",
+"source": "Общественная служба новостей",
+"domain": "osnmedia.ru",
+"channel": "News & periodicals",
+"platform": "Web",
+"language": "es",
+"country": "",
+"outlet_type": "",
+"author": "",
+"published": "2026-12-11T03:58:00Z",
+"found": "2026-12-11T23:42:12Z",
+"term": "Bellingcat",
+"category": "main",
+"via": [
+"Bing News"
+]
+},
+{
+"id": "a1d49810785df3d6",
+"url": "https://www.osnmedia.ru/world/prokuratura-budapeshta-nachala-rassledovanie-v-otnoshenii-orbana-i-ego-syna/",
+"title": "Прокуратура Будапешта начала расследование в отношении Орбана и его сына",
+"snippet": "The search term appears in the article text (found by Bing News).",
+"source": "Общественная служба новостей",
+"domain": "osnmedia.ru",
+"channel": "News & periodicals",
+"platform": "Web",
+"language": "fr",
+"country": "",
+"outlet_type": "",
+"author": "",
+"published": "2026-12-11T03:47:00Z",
+"found": "2026-12-11T23:42:12Z",
+"term": "Bellingcat",
+"category": "main",
+"via": [
+"Bing News"
+]
+},
+{
+"id": "877fae06491bd889",
+"url": "https://github.com/bellingcat/CouncilSearcher/blob/main/.env",
+"title": "CouncilSearcher/.env at main - GitHub",
+"snippet": "Find verbatim quotes from council meetings in the UK and Ireland using this free open source research tool by Bellingcat .",
+"source": "github.com",
+"domain": "github.com",
+"channel": "News & periodicals",
+"platform": "Web",
+"language": "",
+"country": "",
+"outlet_type": "",
+"author": "",
+"published": "2026-12-11T03:27:12Z",
+"found": "2026-12-11T23:42:14Z",
+"term": "Bellingcat",
+"category": "main",
+"via": [
+"Google Alerts"
+]
+},
+{
+"id": "f6c4311971331d8e",
+"url": "https://innovationauthority.com/records/bellingcat-open-source-investigation",
+"title": "Bellingcat Open-Source Investigation | Innovation Authority",
+"snippet": "Bellingcat Open-Source Investigation | Innovation Authority",
+"source": "innovationauthority.com",
+"domain": "innovationauthority.com",
+"channel": "News & periodicals",
+"platform": "Web",
+"language": "",
+"country": "",
+"outlet_type": "",
+"author": "",
+"published": "2026-12-11T02:14:53Z",
+"found": "2026-12-11T23:42:14Z",
+"term": "Bellingcat",
+"category": "main",
+"via": [
+"Google Alerts"
+]
+},
+{
+"id": "5360c4870eba61b9",
+"url": "https://x.com/search?q=%40bellingcat&src=typed_query&f=user",
+"title": "@ bellingcat - Search / X",
+"snippet": "@ bellingcat - Search / X",
+"source": "x.com",
+"domain": "x.com",
+"channel": "News & periodicals",
+"platform": "Web",
+"language": "",
+"country": "",
+"outlet_type": "",
+"author": "",
+"published": "2026-12-11T01:52:11Z",
+"found": "2026-12-11T23:42:14Z",
+"term": "Bellingcat",
+"category": "main",
+"via": [
+"Google Alerts"
 ]
 },
 {
