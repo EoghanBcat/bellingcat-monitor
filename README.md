@@ -1,22 +1,32 @@
 # Bellingcat media monitor
 
-_Last updated 2026-12-11 23:46:51 UTC. Runs automatically every two days._
+_Last updated 2026-12-13 23:29:53 UTC. Runs automatically every two days._
 
 **[Open the dashboard](https://eoghanbcat.github.io/bellingcat-monitor/)** · [Download all mentions (CSV)](docs/mentions.csv) · [RSS feed](https://eoghanbcat.github.io/bellingcat-monitor/feed.xml) · [How to change what is monitored](HOW-TO-EDIT.md)
 
-**Last 2 days:** 20 mentions · **Last 7 days:** 55 · **All time:** 298 · **New this run:** 9
+**Last 2 days:** 7 mentions · **Last 7 days:** 59 · **All time:** 310 · **New this run:** 12
 
-**Last 7 days by type:** News & periodicals 55
+**Last 7 days by type:** News & periodicals 59
 
-**Last 7 days by language:** ? 18, de 16, ru 5, fr 4, en 4, uk 2, es 2, pl 2, ar 1, nl 1
+**Last 7 days by language:** de 19, ? 18, fr 5, en 4, pl 3, ru 3, es 2, uk 2, pt 1, ar 1, nl 1
 
 ## Latest mentions
 
 | Date | Type | Source | Mention | Lang |
 |---|---|---|---|---|
+| 2026-12-13 | News & periodicals | Watson | [So gelangt Putins Giftmischer an westliche Chemikalien](https://news.google.com/rss/articles/CBMixAFBVV95cUxPakJlMTJzbU5qS0RZdWVLN3FSdzdUWTFWTmZ1SEhiUzN0LUJaT3pxQV8yNlZpeWpQWnFSbjB0NWpRaDRTOS1CaTlDVTNiWE5JTXh0bmhBZjI3Q21McERFMUtiMWlDWGw2R1dFLWh2VmhpQjZjOVExNENXb3lkaUZfZ0NzRFc4dHp0Tl9PSTh0dzduYnhsZUFmYjZGaElXaUFpYldoWGJRSVI0X2M2bkl1OGxEa0x4VmY3OW1iaUpKRUNVb1h1?oc=5) | de |
+| 2026-12-13 | News & periodicals | Общественная служба новостей | [Актер из США Ли Мэйджорс скончался в возрасте 87 лет](https://www.osnmedia.ru/world/akter-iz-ssha-li-mejdzhors-skonchalsya-v-vozraste-87-let/) | pt |
+| 2026-12-13 | News & periodicals | bsky.app | [Post by @antongerashchenko.bsky.social — Bluesky](https://bsky.app/profile/antongerashchenko.bsky.social/post/3n4iqss4hps26) |  |
+| 2026-12-13 | News & periodicals | t-online.de on MSN | [So gelangt Putins Giftmischer an westliche Chemikalien](https://www.msn.com/de-de/finanzen/allgemein/so-gelangt-putins-giftmischer-an-westliche-chemikalien/ar-AA2jsmsX) | fr |
+| 2026-12-13 | News & periodicals | Общественная служба новостей | [Врач Дроздова сообщила, что маски и гигиена рук снизят передачу вирусов в семье](https://www.osnmedia.ru/meditsina/vrach-drozdova-soobshhila-chto-maski-i-gigiena-ruk-snizyat-peredachu-virusov-v-seme/) | de |
+| 2026-12-12 | News & periodicals | Around Prague | [Explosives plant blast in Serbia: 11 dead, 1,800 injured](https://aroundprague.cz/en/news/world/explosions-at-a-serbian-plant-11-dead-and-about-1-800-injured) | de |
+| 2026-12-12 | News & periodicals | Pausa | [Apuestas deportivas: 1xBet y sus "granjas" de fútbol amateur](https://news.google.com/rss/articles/CBMilgFBVV95cUxOUlJXUzhmWEREb1JyRHk2TTU4MlNBb3VVdmlIV2RCZy1LYmIzOG5FMDRiWDJjQmFpSDBVNV95MFBwSDl2NkVsdW5Od1FSbjlzNG5EdTR1LVM5MjBmX1ZVc3JGVXdUOWJ0UDlLRTZMS1R1MkM4Q0VOWXhhVDNYNHBqcHpLX2F3eG9MSWMyeEw3QkVEYlcwLXc?oc=5) | es |
+| 2026-12-11 | News & periodicals | Defence24 | [Elita rosyjskiego wojska ponosi dotkliwe straty. Nowe dane z frontu](https://defence24.pl/premium/elita-rosyjskiego-wojska-ponosi-dotkliwe-straty-nowe-dane-z-frontu) | pl |
 | 2026-12-11 | News & periodicals | medium.com | [Bellingcat's December Daily Challenge Day 11 - Medium](https://medium.com/@faaizkaleem/bellingcats-december-daily-challenge-day-11-949ecd309f38) |  |
 | 2026-12-11 | News & periodicals | Mezha | [The Insider: Signal Research Center bought reagents for $6 million in 2025 - 2026](https://mezha.net/eng/news/mezha-bdf8f7892bbb1db704f5ff9f_the_insider-_signal/) | de |
 | 2026-12-11 | News & periodicals | Українська правда | [ЗМІ: Російський розробник отрут для політичних убивств продовжує купувати західні реагенти](https://www.pravda.com.ua/news/2026/12/11/8067381/) | de |
+| 2026-12-11 | News & periodicals | Ukrainska Pravda on MSN | [Russian developer of poisons for political assassinations continues to purchase Western reagents – The Insider](https://www.msn.com/en-us/money/general/russian-developer-of-poisons-for-political-assassinations-continues-to-purchase-western-reagents-the-insider/ar-AA2jokBi) | de |
+| 2026-12-11 | News & periodicals | Yahoo | [Russian developer of poisons for political assassinations continues to purchase Western reagents – The Insider](https://www.yahoo.com/news/world/articles/russian-developer-poisons-political-assassinations-200000630.html) | fr |
 | 2026-12-11 | News & periodicals | github.com | [Issues · bellingcat /quitobaquito - GitHub](https://github.com/bellingcat/quitobaquito/labels/duplicate) |  |
 | 2026-12-11 | News & periodicals | Detector Media | [«Новий Нюрнберг», отруєння йодом і «реваншизм»: фейкові відео під брендами BBC, DW, Reuters, CNN проти підтрим](https://disinfo.detector.media/uk/post/novyi-niurnberh-otruiennia-iodom-i-revanshyzm-feikovi-video-pid-brendamy-bbc-dw-reuters-cnn-proty-pidtrymky-ukrainy) | uk |
 | 2026-12-11 | News & periodicals | Общественная служба новостей | [Родила дома и оставила в мусорном баке: погибла новорожденная девочка](https://www.osnmedia.ru/proisshestviya/rodila-doma-i-ostavila-v-musornom-bake-pogibla-novorozhdennaya-devochka/) | es |
@@ -50,6 +60,7 @@ _Last updated 2026-12-11 23:46:51 UTC. Runs automatically every two days._
 | 2026-12-08 | News & periodicals | Omroep Brabant | [Neonazi-leider die landen niet meer in mag, was scheidsrechter in Oeffelt](https://news.google.com/rss/articles/CBMitwFBVV95cUxPaUZsalk0UjB1YjR4NFo4WDBnWkdZLVZPYTBLcjE3YlRpM3F1SkNRV3lpRUpMakl1VXRuVHRJekdDSDdjVWpqb2lySS13NVJiTUhJbG44aEZ0OGl1UGFjZEdqUmsySEN3eWVsRnJKcDBrRFI0T3RLaElPQ1RSMFhVTDNzaVdSNkx3NGVpU2k3bFI5NXREWTJ4cjl3MjlYaGNVU3NUU28xWlV3eFBpbWZCal9RRDZTVFE?oc=5) | nl |
 | 2026-12-08 | News & periodicals | An-Nahar | [What’s GRU? A look at Russia’s shadowy military spies](https://www.annahar.com/english/article/855811-whats-gru-a-look-at-russias-shadowy-military-spies) | de |
 | 2026-12-08 | News & periodicals | RealClearDefense | [Time for the U.S To Admit to a Tragic Mistake?](https://www.realcleardefense.com/pentagon/articles/c-2026-12-08) | de |
+| 2026-12-07 | News & periodicals | Omroep Brabant | [Neonazi-leider die landen niet meer in mag, was scheidsrechter in Oeffelt in Oeffelt](https://www.omroepbrabant.nl/nieuws/6037759/neonazi-leider-die-landen-niet-meer-in-mag-was-scheidsrechter-in-oeffelt) | en |
 | 2026-12-07 | News & periodicals | NRC | [Europese neonazi-leider die Duitsland niet meer in mag, was scheidsrechter bij kooigevechten in Nederland](https://www.nrc.nl/nieuws/2026/12/08/europese-neonazi-leider-die-duitsland-niet-meer-in-mag-was-scheidsrechter-bij-kooigevechten-in-nederland-a4943201) | en |
 | 2026-12-07 | News & periodicals | Волинські Новини | [В Одесі дівчина отруїла 26-річного військового](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUWRpQVFvWXJoNk5mWVBSX0RUX2FueXotNVpPelQxc0dJTHF3dDFpY1ZKanZkZEVmc0lTdHFzTy1TNUdycmVMaUhmX284aFVZcTRvX1pxaDlkZ2libnRPLUkyREFXMUc0dk9nRm1TLWNkM2treTIwWlVWc1ltTUVKd3dVc2JDWkx3cGdzaA?oc=5) | uk |
 | 2026-12-07 | News & periodicals | https://theins.press/en | [Russia’s PM Mikhail Mishustin grants special status to Defense Ministry research center linked to development ](https://theins.press/en/news/300351) | en |
@@ -63,31 +74,20 @@ _Last updated 2026-12-11 23:46:51 UTC. Runs automatically every two days._
 | 2026-12-06 | News & periodicals | Общественная служба новостей | [Врач Литвинова: у 70 % людей с выявленным гастритом на самом деле его нет](https://www.osnmedia.ru/obshhestvo/vrach-litvinova-u-70-lyudej-s-vyyavlennym-gastritom-na-samom-dele-ego-net/) | fr |
 | 2026-12-06 | News & periodicals | ИА REX | [Четверо детей и их мать погибли при пожаре в Бурятии](https://iarex.ru/news/154819.html) | de |
 | 2026-12-06 | News & periodicals | threads.com | [Bellingcat is a non-profit and the ability to carry out our work is dependent on the kind ... - Threads](https://www.threads.com/@bellingcatofficial/post/DgksLUlCPNA/bellingcat-is-a-non-profit-and-the-ability-to-carry-out-our-work-is-dependent/) |  |
-| 2026-12-06 | News & periodicals | The Insider | [Мишустин присвоил статус государственного научного центра учреждению Минобороны, связанному с разработкой «Нов](https://theins.ru/news/300318) | ru |
-| 2026-12-06 | News & periodicals | Радио Свобода | [Научному центру, связанному с отравлением Навального, присвоен статус государственного](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZWFGblZadWo3dGhOdkUydldNajNQamhVaDhzYzZ4ZlY2WkpzbmtNU0EtNm9BQ2kyU0syOVV0bmc5MmpZM0tmQ3pBYTFSbS01VjMwU3U0X0htenpJMGN3eEtOcE1WeTc1MU9pOVlTd2hRNTNzdmRKQUV5U21zUWZZdnJSS2xFNmI4Vnc4dXN4WDJJUktpSXpsRlExdkVDZnhlZFRfc2IyVW5WbzVJNFMwQ213U0JqLWQ5bXdkZVg1dUNRRWQwTXR1cdIByAFBVV95cUxNZWFGblZadWo3dGhOdkUydldNajNQamhVaDhzYzZ4ZlY2WkpzbmtNU0EtNm9BQ2kyU0syOVV0bmc5MmpZM0tmQ3pBYTFSbS01VjMwU3U0X0htenpJMGN3eEtOcE1WeTc1MU9pOVlTd2hRNTNzdmRKQUV5U21zUWZZdnJSS2xFNmI4Vnc4dXN4WDJJUktpSXpsRlExdkVDZnhlZFRfc2IyVW5WbzVJNFMwQ213U0JqLWQ5bXdkZVg1dUNRRWQwTXR1cQ?oc=5) | ru |
-| 2026-12-06 | News & periodicals | L'Express | ["Je doute que le FSB reste entièrement loyal à Poutine" : le journaliste en exil Roman Dobrokhotov, épine dans](https://www.lexpress.fr/monde/europe/roman-dobrokhotov-journaliste-dinvestigation-russe-je-doute-que-le-fsb-reste-entierement-loyal-a-TT4MTIPYVFGKHJ4IPTIVKJXGHA/) | fr |
-| 2026-12-05 | News & periodicals | Vijesti | [London is having a hard time parting ways with Russian oligarchs](https://en.vijesti.me/world-a/evropa/839802/London-is-having-a-hard-time-parting-ways-with-Russian-oligarchs) | de |
-| 2026-12-05 | News & periodicals | 100 Days in Appalachia | [Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges](https://www.100daysinappalachia.com/2026/12/beyond-nitazenes-a-new-generation-of-deadly-synthetic-opioids-emerges/) | en |
-| 2026-12-05 | News & periodicals | El Nacional.cat | [¿Quién compra los nuevos pisos de Mariúpol? La operación rusa para reescribir la ciudad](https://news.google.com/rss/articles/CBMixwFBVV95cUxQX3RMdzV0eEdUcFpTSzJtTW1EQnk5RjN6NWJORnJ1NS1fWm1OY05hcjFVSloxZXdXQmlaUi1YU09RWFRndlo4bF83TkNXQS1lazNmSkJSTWZFdjlaUXNjcHdNejE2LWF5dENNSEZSZEE4Unc5dzVRbHZ3YzlfcDhTMVpxSEdsZHNvaFZObUtIZFhLNTVnRkEwQWFGZXdCV2Zmam9EcUNTaFVqdVA1WmttbG9TN3FLNWxiQ0Mtenh6QmVldEhqVlhF?oc=5) | es |
-| 2026-12-04 | News & periodicals | El Nacional | [Qui compra els nous pisos de Mariúpol? L'operació russa per reescriure la ciutat](https://www.elnacional.cat/ca/internacional/qui-compra-nous-pisos-mariupol-operacio-russa-reescriure-ciutat_1734809_102.html) | es |
-| 2026-12-04 | News & periodicals | El Nacional on MSN | [¿Quién compra los nuevos pisos de Mariúpol? La operación rusa para reescribir la ciudad](https://www.msn.com/es-es/dinero/general/qui%C3%A9n-compra-los-nuevos-pisos-de-mari%C3%BApol-la-operaci%C3%B3n-rusa-para-reescribir-la-ciudad/ar-AA2iTFIW) | de |
-| 2026-12-04 | News & periodicals | Общественная служба новостей | [«Челси» обыграл «Ливерпуль» со счетом 3:0 в матче АПЛ](https://www.osnmedia.ru/sport/chelsi-obygral-liverpul-so-schetom-3-0-v-matche-apl/) | de |
-| 2026-12-04 | News & periodicals | Общественная служба новостей | [Хаджар впервые выиграл квалификацию в «Формуле-1»](https://www.osnmedia.ru/sport/hadzhar-vpervye-vyigral-kvalifikatsiyu-v-formule-1/) | de |
-| 2026-12-04 | News & periodicals | SibMedia.ru | [В Красноярском крае «Ойские утесы» получат статус памятника природы](https://www.sibmedia.ru/krasnoyarsk/v-krasnoyarskom-krae-ojskie-utesy-poluchat-status-pamyatnika-prirody/) | pt |
 
 ## Source health
 
 | Source | Status | Checked | Found | Notes |
 |---|---|---|---|---|
-| Google News | ✅ working | 1 | 1 |  |
-| GDELT | ✅ working | 0 | 0 |  |
-| Bing News | ✅ working | 101 | 20 |  |
-| Google Alerts | ✅ working | 7 | 7 |  |
+| Google News | ✅ working | 9 | 3 |  |
+| GDELT | ⚠️ problem | 0 | 0 | GDELT busy or rate-limited after 5 tries (HTTP 429); will try again next run |
+| Bing News | ✅ working | 99 | 23 |  |
+| Google Alerts | ✅ working | 1 | 1 |  |
 | Guardian API | ⏸ off | 0 | 0 | No GUARDIAN_API_KEY secret added (optional) |
-| Outlet list | ✅ working | 7332 | 4 | 660 read by RSS feed, 189 by news sitemap, 391 by Google News site search only, of 1240 outlets; 7328 full articles read; 9138 left for next run |
+| Outlet list | ✅ working | 1 | 1 | 665 read by RSS feed, 192 by news sitemap, 383 by Google News site search only, of 1240 outlets; 0 full articles read; 15912 left for next run |
 | Bluesky | ⚠️ problem | 0 | 0 | Bluesky now requires a login for search. Add the BSKY_HANDLE and BSKY_APP_PASSWORD secrets (see setup guide). |
 | Mastodon | ✅ working | 85 | 0 |  |
-| Telegram | ✅ working | 1317 | 0 |  |
+| Telegram | ✅ working | 787 | 0 |  |
 | Hacker News | ✅ working | 0 | 0 |  |
 | Podcasts (Apple) | ✅ working | 100 | 0 | Searches episode titles and descriptions (not the audio itself) |
 | YouTube | ⏸ off | 0 | 0 | No YOUTUBE_API_KEY secret added (optional) |
