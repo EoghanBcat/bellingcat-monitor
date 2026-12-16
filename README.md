@@ -1,20 +1,38 @@
 # Bellingcat media monitor
 
-_Last updated 2026-12-13 23:29:53 UTC. Runs automatically every two days._
+_Last updated 2026-12-16 02:38:21 UTC. Runs automatically every two days._
 
 **[Open the dashboard](https://eoghanbcat.github.io/bellingcat-monitor/)** · [Download all mentions (CSV)](docs/mentions.csv) · [RSS feed](https://eoghanbcat.github.io/bellingcat-monitor/feed.xml) · [How to change what is monitored](HOW-TO-EDIT.md)
 
-**Last 2 days:** 7 mentions · **Last 7 days:** 59 · **All time:** 310 · **New this run:** 12
+**Last 2 days:** 15 mentions · **Last 7 days:** 55 · **All time:** 328 · **New this run:** 18
 
-**Last 7 days by type:** News & periodicals 59
+**Last 7 days by type:** News & periodicals 54, Social media 1
 
-**Last 7 days by language:** de 19, ? 18, fr 5, en 4, pl 3, ru 3, es 2, uk 2, pt 1, ar 1, nl 1
+**Last 7 days by language:** ? 19, de 18, fr 5, en 3, pl 3, es 2, it 1, ja 1, ru 1, pt 1, uk 1
 
 ## Latest mentions
 
 | Date | Type | Source | Mention | Lang |
 |---|---|---|---|---|
+| 2026-12-15 | News & periodicals | Общественная служба новостей | [В США мужчина выиграл 50 тысяч долларов благодаря номеру комнаты в отеле](https://www.osnmedia.ru/world/v-ssha-muzhchina-vyigral-50-tysyach-dollarov-blagodarya-nomeru-komnaty-v-otele/) | fr |
+| 2026-12-15 | News & periodicals | SibMedia.ru | [В ОКБ № 1 Тюмени идут кадровые изменения](https://www.sibmedia.ru/tyumen/v-okb-1-tyumeni-idut-kadrovye-izmeneniya/) | fr |
+| 2026-12-15 | News & periodicals | AD HOC NEWS | [Strafbar gemeldet gelöscht? Warum Hasskommentare meist stehen bleiben / Gegen Hasskommentare ...](https://www.ad-hoc-news.de/unterhaltung/boulevard/strafbar-gemeldet-geloescht-warum-hasskommentare-meist-stehen-bleiben-gegen-hasskommentare-im-netz/70674806) | de |
+| 2026-12-15 | News & periodicals | Internazionale | [Ottant’anni per identificare un criminale nazista da una foto](https://news.google.com/rss/articles/CBMieEFVX3lxTFByMi1YOFNPdm55SzkyZDBUT3BYVHFpOUk1X3puZGtqUTFSdFZUYzlmbTVUcUlUbFRuRVFTWUtnZDMybEtPbGtlSW1FRzVaWG15MXZuVlVScFI2YlRSVVZrVFlhZEVSSUtUOFJ6NFpTc1F4UHp2RktONQ?oc=5) | it |
+| 2026-12-15 | News & periodicals | The Rio Times | [Trump Did Not Order Liang Suspects’ Parents Deported](https://www.riotimesonline.com/fake-video-trump-deport-parents-liang-case/) | de |
+| 2026-12-15 | News & periodicals | Maeil Business Newspaper | [「勝敗をうまく当てれば1カ月で190億ウォン稼げる」…スポーツベッティング、一方では170億ウォン失う](https://www.mk.co.kr/jp/economy/12234384) | ja |
+| 2026-12-15 | News & periodicals | mk.co.kr | [“Call the Results Right, Make 19 Billion Won in a Month”... Sports Betting Sees One Side ...](https://www.mk.co.kr/en/economy/12234384) |  |
+| 2026-12-15 | News & periodicals | 매일경제 | [“Call the Results Right, Make 19 Billion Won in a Month”... Sports Betting Sees One Side Lose 17 Billion Won](https://news.google.com/rss/articles/CBMiUkFVX3lxTE55dDE4RFI5cjA3R2h4eGt5SFdZWGMyZ211alhMNWs4Umg2cTVjeTdMTmxlemU2OHlIOU9hc1Ywd3I4OENSVHVLNlpFTDl6MmpDdlE?oc=5) | en |
+| 2026-12-14 | News & periodicals | medium.com | [Bellingcat's December Daily Challenge Day 14 / by Faaiz K. / Dec, 2026 - Medium](https://medium.com/@faaizkaleem/bellingcats-december-daily-challenge-day-14-1c50ed5d5452) |  |
+| 2026-12-14 | News & periodicals | The Insider | [Пушилин объявил приватизацию гостиничного комплекса «Виктория» в Донецке и оператора связи, созданного на базе](https://theins.ru/news/300659) | ru |
+| 2026-12-14 | News & periodicals | Nieman Journalism Lab | [What’s coming in journalism in 2025](https://www.niemanlab.org/wrap/whats-coming-in-journalism-in-2025/) | de |
+| 2026-12-14 | News & periodicals | خبرگزاری میزان | [ردپای شرکت تسلیحاتی ریتون در جنایت‌های آمریکا؛ از فاجعه میناب تا لامرد و کوهستک](https://www.mizanonline.ir/fa/news/4934766/%D8%B1%D8%AF%D9%BE%D8%A7%DB%8C-%D8%B4%D8%B1%DA%A9%D8%AA-%D8%AA%D8%B3%D9%84%DB%8C%D8%AD%D8%A7%D8%AA%DB%8C-%D8%B1%DB%8C%D8%AA%D9%88%D9%86-%D8%AF%D8%B1-%D8%AC%D9%86%D8%A7%DB%8C%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A7%D8%B2-%D9%81%D8%A7%D8%AC%D8%B9%D9%87-%D9%85%DB%8C%D9%86%D8%A7%D8%A8-%D8%AA%D8%A7-%D9%84%D8%A7%D9%85%D8%B1%D8%AF-%D9%88-%DA%A9%D9%88%D9%87%D8%B3%D8%AA%DA%A9) | de |
+| 2026-12-14 | News & periodicals | biblio.com | [We Are Bellingcat : The Online Sleuths Solving Global Crimes (Paperback) Higgins, Eliot by ... - Biblio](https://www.biblio.com/book/we-bellingcat-online-sleuths-solving-global/d/1687437392) |  |
+| 2026-12-14 | Social media | Hacker News | [Hacker News comment: Ask HN: Best podcasts of 2026?](https://news.ycombinator.com/item?id=50888779) | en |
+| 2026-12-14 | News & periodicals | Polskie Radio | ['Operation Matryoshka’: How Russia mimics trusted sources to spread disinformation](https://www.polskieradio.pl/395/7789/Artykul/3763531,operation-matryoshka%E2%80%99-how-russia-mimics-trusted-sources-to-spread-disinformation) | de |
+| 2026-12-14 | News & periodicals | Sri Lanka Guardian | [The War on Opioids Is Creating Its Next Killer](https://news.google.com/rss/articles/CBMiekFVX3lxTE1aUFg0Y0h4WDdoTjk5eTdpSDIzNzZ0dHNqbU8xc0I5WWtXbzdsWXFIT0dsVkhhdzlJY3I2QzZ3QXNodmlETXFRelZxSFpBVVdhNDduaUZhM0tqbkdwNjQ4a0NTMjdaUWdBWWNvWDBkWUh5S1l4S0x4UWVR?oc=5) | en |
+| 2026-12-13 | News & periodicals | eurotopics | [Explosion near Belgrade: what caused it?](https://www.eurotopics.net/en/368706/explosion-near-belgrade-what-caused-it) | de |
 | 2026-12-13 | News & periodicals | Watson | [So gelangt Putins Giftmischer an westliche Chemikalien](https://news.google.com/rss/articles/CBMixAFBVV95cUxPakJlMTJzbU5qS0RZdWVLN3FSdzdUWTFWTmZ1SEhiUzN0LUJaT3pxQV8yNlZpeWpQWnFSbjB0NWpRaDRTOS1CaTlDVTNiWE5JTXh0bmhBZjI3Q21McERFMUtiMWlDWGw2R1dFLWh2VmhpQjZjOVExNENXb3lkaUZfZ0NzRFc4dHp0Tl9PSTh0dzduYnhsZUFmYjZGaElXaUFpYldoWGJRSVI0X2M2bkl1OGxEa0x4VmY3OW1iaUpKRUNVb1h1?oc=5) | de |
+| 2026-12-13 | News & periodicals | europesays | [Russia: Kaliningrad’s rearmament – is Putin playing a clever game?](https://www.europesays.com/3441981/) | de |
 | 2026-12-13 | News & periodicals | Общественная служба новостей | [Актер из США Ли Мэйджорс скончался в возрасте 87 лет](https://www.osnmedia.ru/world/akter-iz-ssha-li-mejdzhors-skonchalsya-v-vozraste-87-let/) | pt |
 | 2026-12-13 | News & periodicals | bsky.app | [Post by @antongerashchenko.bsky.social — Bluesky](https://bsky.app/profile/antongerashchenko.bsky.social/post/3n4iqss4hps26) |  |
 | 2026-12-13 | News & periodicals | t-online.de on MSN | [So gelangt Putins Giftmischer an westliche Chemikalien](https://www.msn.com/de-de/finanzen/allgemein/so-gelangt-putins-giftmischer-an-westliche-chemikalien/ar-AA2jsmsX) | fr |
@@ -56,38 +74,20 @@ _Last updated 2026-12-13 23:29:53 UTC. Runs automatically every two days._
 | 2026-12-08 | News & periodicals | facebook.com | [Bellingcat (@ bellingcat ) - Facebook](https://www.facebook.com/bellingcat/albums/566716855248299/) |  |
 | 2026-12-08 | News & periodicals | Daily Maverick | [Global ‘cocaine planes’ in focus as R94m stash from Brazil seized at OR Tambo](https://www.dailymaverick.co.za/article/2026-12-08-global-cocaine-planes-in-focus-as-r94m-stash-from-brazil-seized-at-or-tambo/) | de |
 | 2026-12-08 | News & periodicals | Dialogue Earth | [The Brazilian community living in the shadow of ‘green lithium’](https://dialogue.earth/en/energy/the-brazilian-community-living-in-the-shadow-of-green-lithium/) | de |
-| 2026-12-08 | News & periodicals | حفريات | ["أشبال الأسود"... كيف حوّل "إخوان السودان" منصات التواصل إلى ساحة لتجنيد الأطفال في الحرب؟](https://hafryat.com/ar/blog/%D8%A3%D8%B4%D8%A8%D8%A7%D9%84-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF-%D9%83%D9%8A%D9%81-%D8%AD%D9%88%D9%91%D9%84-%D8%A5%D8%AE%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D9%85%D9%86%D8%B5%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%A5%D9%84%D9%89-%D8%B3%D8%A7%D8%AD%D8%A9-%D9%84%D8%AA%D8%AC%D9%86%D9%8A%D8%AF-%D8%A7%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8%D8%9F) | ar |
-| 2026-12-08 | News & periodicals | Omroep Brabant | [Neonazi-leider die landen niet meer in mag, was scheidsrechter in Oeffelt](https://news.google.com/rss/articles/CBMitwFBVV95cUxPaUZsalk0UjB1YjR4NFo4WDBnWkdZLVZPYTBLcjE3YlRpM3F1SkNRV3lpRUpMakl1VXRuVHRJekdDSDdjVWpqb2lySS13NVJiTUhJbG44aEZ0OGl1UGFjZEdqUmsySEN3eWVsRnJKcDBrRFI0T3RLaElPQ1RSMFhVTDNzaVdSNkx3NGVpU2k3bFI5NXREWTJ4cjl3MjlYaGNVU3NUU28xWlV3eFBpbWZCal9RRDZTVFE?oc=5) | nl |
-| 2026-12-08 | News & periodicals | An-Nahar | [What’s GRU? A look at Russia’s shadowy military spies](https://www.annahar.com/english/article/855811-whats-gru-a-look-at-russias-shadowy-military-spies) | de |
-| 2026-12-08 | News & periodicals | RealClearDefense | [Time for the U.S To Admit to a Tragic Mistake?](https://www.realcleardefense.com/pentagon/articles/c-2026-12-08) | de |
-| 2026-12-07 | News & periodicals | Omroep Brabant | [Neonazi-leider die landen niet meer in mag, was scheidsrechter in Oeffelt in Oeffelt](https://www.omroepbrabant.nl/nieuws/6037759/neonazi-leider-die-landen-niet-meer-in-mag-was-scheidsrechter-in-oeffelt) | en |
-| 2026-12-07 | News & periodicals | NRC | [Europese neonazi-leider die Duitsland niet meer in mag, was scheidsrechter bij kooigevechten in Nederland](https://www.nrc.nl/nieuws/2026/12/08/europese-neonazi-leider-die-duitsland-niet-meer-in-mag-was-scheidsrechter-bij-kooigevechten-in-nederland-a4943201) | en |
-| 2026-12-07 | News & periodicals | Волинські Новини | [В Одесі дівчина отруїла 26-річного військового](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUWRpQVFvWXJoNk5mWVBSX0RUX2FueXotNVpPelQxc0dJTHF3dDFpY1ZKanZkZEVmc0lTdHFzTy1TNUdycmVMaUhmX284aFVZcTRvX1pxaDlkZ2libnRPLUkyREFXMUc0dk9nRm1TLWNkM2treTIwWlVWc1ltTUVKd3dVc2JDWkx3cGdzaA?oc=5) | uk |
-| 2026-12-07 | News & periodicals | https://theins.press/en | [Russia’s PM Mikhail Mishustin grants special status to Defense Ministry research center linked to development ](https://theins.press/en/news/300351) | en |
-| 2026-12-07 | News & periodicals | medium.com | [BellingCat December Daily: Challenge 7 Write-up - Medium](https://medium.com/@bexxtrexx/bellingcat-december-daily-challenge-7-write-up-28e320ed0b72) |  |
-| 2026-12-07 | News & periodicals | Common Dreams | [Trump Bypasses Congressional Authorization to Fund Obsession with Vanity Projects through TikTok Settlement](https://www.commondreams.org/newswire/trump-bypasses-congressional-authorization-to-fund-obsession-with-vanity-projects-through-tiktok-settlement) | de |
-| 2026-12-07 | News & periodicals | Novaya Gazeta Europe | [Центру Минобороны, связанному с разработкой «Новичка», присвоили статус государственного научного центра](https://novayagazeta.eu/articles/2026/12/07/tsentru-minoborony-sviazannomu-s-razrabotkoi-novichka-prisvoili-status-gosudarstvennogo-nauchnogo-tsentra-news) | ru |
-| 2026-12-07 | News & periodicals | The Insider | [Американский F-16 над Ормузским проливом сбили дружественным огнем. В Пентагоне теперь решили отказаться от эт](https://theins.ru/news/300324) | ru |
-| 2026-12-07 | News & periodicals | Портал РЕПОСТ | [Российские власти предоставили особый статус подсанкционному институту Минобороны, разрабатывавшему яды • Порт](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSTl4cDdCVnItZ2U5aXJZbXRGcGctZ1ljWTVaaXVhUHh5QmE2NjRKNUhSRUZpMzlFVDdJcVpTSGdxekh6b2tBZW8zN2o0YzV0Uk5TSWFQdjd2Q1pJSm5oMmtacVVyRi1qcmcxOTFoNDNGdTJRaGt2SGxVVkQtalRycFpZTk4yaHl0Si02OHBKaV9BSDhBOWJaNmFaV0pDUElIX2tQREdlUHhtQmtzVC1mQmRVanAteEFGelM2STBKejM0Qm93S2hDaFNzaEg4N3FwWGxqZkpBd2ZLMjI1eXc?oc=5) | ru |
-| 2026-12-07 | News & periodicals | Bota Sot | [Lavrov denies Russian state involvement in Navalny poisoning](https://news.google.com/rss/articles/CBMitwFBVV95cUxQOFdnUVhmdExsZDBaYzJpanRmTnZkLVJScHdHSG81MC14R0xxVTdMdDM1RHItVzBZc1FTVS1RSldHd0w2azdiTkc1bHdaRGx3S0NkM3d4UnI0UXpxYlg4QS1WU25RcUFpRnFTb1d5cU9CN3YyQ0hqYnRKNG8tNFEwUzVWZDJBcDdaM2tqUV9ncmFHaUNVNFVPMHJOWWJRUHZhcXRSY2ZzbGlfZkNEMS12ZTVwRTlaaU0?oc=5) | en |
-| 2026-12-06 | News & periodicals | Общественная служба новостей | [Доходы крупнейших оборонных компаний мира в 2025 году достигли рекордных $766 млрд](https://www.osnmedia.ru/ekonomika/dohody-krupnejshih-oboronnyh-kompanij-mira-v-2025-godu-dostigli-rekordnyh-766-mlrd/) | de |
-| 2026-12-06 | News & periodicals | Общественная служба новостей | [Врач Литвинова: у 70 % людей с выявленным гастритом на самом деле его нет](https://www.osnmedia.ru/obshhestvo/vrach-litvinova-u-70-lyudej-s-vyyavlennym-gastritom-na-samom-dele-ego-net/) | fr |
-| 2026-12-06 | News & periodicals | ИА REX | [Четверо детей и их мать погибли при пожаре в Бурятии](https://iarex.ru/news/154819.html) | de |
-| 2026-12-06 | News & periodicals | threads.com | [Bellingcat is a non-profit and the ability to carry out our work is dependent on the kind ... - Threads](https://www.threads.com/@bellingcatofficial/post/DgksLUlCPNA/bellingcat-is-a-non-profit-and-the-ability-to-carry-out-our-work-is-dependent/) |  |
 
 ## Source health
 
 | Source | Status | Checked | Found | Notes |
 |---|---|---|---|---|
-| Google News | ✅ working | 9 | 3 |  |
+| Google News | ✅ working | 15 | 5 |  |
 | GDELT | ⚠️ problem | 0 | 0 | GDELT busy or rate-limited after 5 tries (HTTP 429); will try again next run |
-| Bing News | ✅ working | 99 | 23 |  |
-| Google Alerts | ✅ working | 1 | 1 |  |
+| Bing News | ✅ working | 99 | 19 |  |
+| Google Alerts | ✅ working | 3 | 3 |  |
 | Guardian API | ⏸ off | 0 | 0 | No GUARDIAN_API_KEY secret added (optional) |
-| Outlet list | ✅ working | 1 | 1 | 665 read by RSS feed, 192 by news sitemap, 383 by Google News site search only, of 1240 outlets; 0 full articles read; 15912 left for next run |
+| Outlet list | ✅ working | 7309 | 1 | 664 read by RSS feed, 190 by news sitemap, 386 by Google News site search only, of 1240 outlets; 7308 full articles read; 13092 left for next run |
 | Bluesky | ⚠️ problem | 0 | 0 | Bluesky now requires a login for search. Add the BSKY_HANDLE and BSKY_APP_PASSWORD secrets (see setup guide). |
 | Mastodon | ✅ working | 85 | 0 |  |
-| Telegram | ✅ working | 787 | 0 |  |
-| Hacker News | ✅ working | 0 | 0 |  |
+| Telegram | ✅ working | 848 | 0 |  |
+| Hacker News | ✅ working | 1 | 1 |  |
 | Podcasts (Apple) | ✅ working | 100 | 0 | Searches episode titles and descriptions (not the audio itself) |
 | YouTube | ⏸ off | 0 | 0 | No YOUTUBE_API_KEY secret added (optional) |
