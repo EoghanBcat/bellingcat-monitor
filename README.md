@@ -1,14 +1,14 @@
 # Bellingcat media monitor
 
-_Last updated 2026-12-21 14:14:08 UTC. Runs automatically every two days._
+_Last updated 2026-12-21 15:49:17 UTC. Runs automatically every two days._
 
 **[Open the dashboard](https://eoghanbcat.github.io/bellingcat-monitor/)** · [Download all mentions (CSV)](docs/mentions.csv) · [RSS feed](https://eoghanbcat.github.io/bellingcat-monitor/feed.xml) · [How to change what is monitored](HOW-TO-EDIT.md)
 
-**Last 2 days:** 13 mentions · **Last 7 days:** 110 · **All time:** 427 · **New this run:** 17
+**Last 2 days:** 13 mentions · **Last 7 days:** 109 · **All time:** 427 · **New this run:** 0
 
-**Last 7 days by type:** News & periodicals 110
+**Last 7 days by type:** News & periodicals 109
 
-**Last 7 days by language:** ? 40, de 21, en 15, ru 12, uk 10, fr 6, nl 2, ar 1, es 1, it 1, ja 1
+**Last 7 days by language:** ? 39, de 21, en 15, ru 12, uk 10, fr 6, nl 2, ar 1, es 1, it 1, ja 1
 
 ## Latest mentions
 
@@ -79,15 +79,15 @@ _Last updated 2026-12-21 14:14:08 UTC. Runs automatically every two days._
 
 | Source | Status | Checked | Found | Notes |
 |---|---|---|---|---|
-| Google News | ✅ working | 27 | 7 |  |
-| GDELT | ✅ working | 0 | 0 |  |
+| Google News | ✅ working | 24 | 6 |  |
+| GDELT | ⚠️ problem | 0 | 0 | GDELT busy or rate-limited after 5 tries (HTTP 429); will try again next run |
 | Bing News | ✅ working | 104 | 19 |  |
 | Google Alerts | ✅ working | 20 | 20 |  |
 | Guardian API | ⏸ off | 0 | 0 | No GUARDIAN_API_KEY secret added (optional) |
-| Outlet list | ✅ working | 0 | 0 | 666 read by RSS feed, 191 by news sitemap, 383 by Google News site search only, of 1240 outlets; 0 full articles read; 17591 left for next run |
+| Outlet list | ✅ working | 7255 | 2 | 666 read by RSS feed, 191 by news sitemap, 383 by Google News site search only, of 1240 outlets; 7253 full articles read; 10113 left for next run |
 | Bluesky | ⚠️ problem | 0 | 0 | Bluesky now requires a login for search. Add the BSKY_HANDLE and BSKY_APP_PASSWORD secrets (see setup guide). |
 | Mastodon | ✅ working | 85 | 0 |  |
-| Telegram | ✅ working | 723 | 0 |  |
+| Telegram | ✅ working | 719 | 0 |  |
 | Hacker News | ✅ working | 0 | 0 |  |
 | Podcasts (Apple) | ✅ working | 100 | 1 | Searches episode titles and descriptions (not the audio itself) |
 | YouTube | ⏸ off | 0 | 0 | No YOUTUBE_API_KEY secret added (optional) |
