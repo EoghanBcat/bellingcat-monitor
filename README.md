@@ -1,20 +1,33 @@
 # Bellingcat media monitor
 
-_Last updated 2026-12-21 15:49:17 UTC. Runs automatically every two days._
+_Last updated 2026-12-22 23:17:28 UTC. Runs automatically every two days._
 
 **[Open the dashboard](https://eoghanbcat.github.io/bellingcat-monitor/)** · [Download all mentions (CSV)](docs/mentions.csv) · [RSS feed](https://eoghanbcat.github.io/bellingcat-monitor/feed.xml) · [How to change what is monitored](HOW-TO-EDIT.md)
 
-**Last 2 days:** 13 mentions · **Last 7 days:** 109 · **All time:** 427 · **New this run:** 0
+**Last 2 days:** 15 mentions · **Last 7 days:** 108 · **All time:** 442 · **New this run:** 15
 
-**Last 7 days by type:** News & periodicals 109
+**Last 7 days by type:** News & periodicals 107, Podcasts 1
 
-**Last 7 days by language:** ? 39, de 21, en 15, ru 12, uk 10, fr 6, nl 2, ar 1, es 1, it 1, ja 1
+**Last 7 days by language:** ? 46, de 18, en 14, ru 11, uk 10, fr 3, ar 2, nl 2, pl 1, es 1
 
 ## Latest mentions
 
 | Date | Type | Source | Mention | Lang |
 |---|---|---|---|---|
+| 2026-12-22 | News & periodicals | Tysol.pl | [Ukraińscy żołnierze w Kongu? Nowy front rywalizacji z Rosją](https://news.google.com/rss/articles/CBMikwFBVV95cUxQTVVmNnZ4bHhQUFc2dldrcHNsRkhya1U0ZV9MbkFfYWVNdGhtOHpkOE9aWTVFZzNVbHdxa0h2QjdYempzUjlEY01lM09xZnRWaTVOYjRQbTE2RDZDU3V0YldRUndiZDhQYzJabEdWaG5nQmxqZGpUQ19wR1dqUGJuWEFoYXE0enRLTkwwQ0pRZUt2ZXc?oc=5) | pl |
+| 2026-12-22 | News & periodicals | linkedin.com | ["The Open Kitchen: Building A Newsroom From The Ground Up" with Daniel Drepper / Bellingcat](https://www.linkedin.com/posts/bellingcat_the-open-kitchen-building-a-newsroom-from-activity-7541060643060125696-jo_i) |  |
+| 2026-12-22 | News & periodicals | PassBlue | [Roll Up Your Sleeves: Seriously Choosing the Next UN Secretary-General](https://passblue.com/2026/12/22/roll-up-your-sleeves-seriously-choosing-the-next-un-secretary-general/) | de |
+| 2026-12-22 | News & periodicals | threads.com | [For our final Stage Talk of 2026, we explore the possibilities and challenges of building ... - Threads](https://www.threads.com/@bellingcatofficial/post/DhPqGe3iDgJ/for-our-final-stage-talk-of-we-explore-the-possibilities-and-challenges-of/) |  |
+| 2026-12-22 | News & periodicals | medium.com | [(GEOINT — OSINT) Bellingcat's December Challenge Day 19: Write-Up - Medium](https://medium.com/@0xmanikmaya/geoint-osint-bellingcats-december-challenge-day-19-write-up-122ad9c1f6bd) |  |
+| 2026-12-22 | News & periodicals | medium.com | [(GEOINT — OSINT) Bellingcat's December Challenge Day 17: Write-Up - Medium](https://medium.com/@0xmanikmaya/geoint-osint-bellingcats-december-challenge-day-17-write-up-511afdcd2cbb) |  |
+| 2026-12-22 | News & periodicals | medium.com | [(GEOINT — OSINT) Bellingcat's December Challenge Day 16: Write-Up - Medium](https://medium.com/@0xmanikmaya/geoint-osint-bellingcats-december-challenge-day-16-write-up-47a09826ad52) |  |
+| 2026-12-22 | News & periodicals | medium.com | [(GEOINT — OSINT) Bellingcat's December Challenge Day 18: Write-Up - Medium](https://medium.com/@0xmanikmaya/geoint-osint-bellingcats-december-challenge-day-18-write-up-3b13885af550) |  |
+| 2026-12-22 | News & periodicals | youtube.com | [One Photo Can Reveal More Than You Think - YouTube](https://www.youtube.com/shorts/S6mCHos2dbA) |  |
+| 2026-12-22 | News & periodicals | mubi.com | [TRAILER - Bellingcat : Truth in a Post-truth World (2018) - MUBI](https://mubi.com/en/films/bellingcat-truth-in-a-post-truth-world/trailer?menu=hidden) |  |
+| 2026-12-22 | News & periodicals | voiceofemirates | [جماعة نصرة الإسلام والمسلمين الإرهابية.. كيف تعيد القاعدة رسم خريطة النفوذ في الساحل الأفريقي؟](https://www.voiceofemirates.com/politics/2026/12/22/%d8%ac%d9%85%d8%a7%d8%b9%d8%a9-%d9%86%d8%b5%d8%b1%d8%a9-%d8%a7%d9%84%d8%a5%d8%b3%d9%84%d8%a7%d9%85-%d9%88%d8%a7%d9%84%d9%85%d8%b3%d9%84%d9%85%d9%8a%d9%86-%d8%a7%d9%84%d8%a5%d8%b1%d9%87%d8%a7%d8%a8/) | ar |
+| 2026-12-21 | Podcasts | Stage Talks with Bellingcat | ["The Open Kitchen: Building A Newsroom From The Ground Up" with Daniel Drepper](https://podcasts.apple.com/us/podcast/the-open-kitchen-building-a-newsroom-from-the/id1842893341?i=1000808731034&uo=4) |  |
 | 2026-12-21 | News & periodicals | Radio Prague International | [Врбетице и Скрипаль: диверсий ГРУ становится больше, сербский завод мог быть целью](https://news.google.com/rss/articles/CBMirwFBVV95cUxPcVlNYVAxYm5JTGoza2Q2eVJVUXVobG9ZRU1ZS2xfNmtaaXJTekM1WjdKc3VSellSaW9WR0VVQTFwVDFWQ3R1N212UFBGSmNqWDlENWhabkpNajVtdkpBYndWcXI4ZldIdXFKNndaVGlUa1ZuZmp2bklGY1JvMzBqRVh0V2xiemVBZVVib3l4RjFvSktQVVgyRUttcVUxdHJNaVJqYmlNOGd2UVZFMVZZ?oc=5) | ru |
+| 2026-12-21 | News & periodicals | Public Broadcasting Service (PBS) | [Watch 2026’s 10 Most-Streamed FRONTLINE Documentaries](https://www.pbs.org/wgbh/frontline/article/watch-2026s-10-most-streamed-frontline-documentaries/) | de |
 | 2026-12-21 | News & periodicals | Daily Maverick | [Watch — Don’t look up! The cocaine planes circling South Africa](https://www.dailymaverick.co.za/video/2026-12-21-watch-dont-look-up-the-cocaine-planes-circling-south-africa/) | de |
 | 2026-12-20 | News & periodicals | Nairobi Law Monthly | [Sudan war is miserable enough for victims, and foreign arms flows are not helping](https://nairobilawmonthly.com/sudan-war-miserable-for-victims/) | de |
 | 2026-12-20 | News & periodicals | medium.com | [(GEOINT — OSINT) Bellingcat's December Challenge Day 15: Write-Up - Medium](https://medium.com/@0xmanikmaya/geoint-osint-bellingcats-december-challenge-day-15-write-up-6e0724fcb25f) |  |
@@ -61,33 +74,20 @@ _Last updated 2026-12-21 15:49:17 UTC. Runs automatically every two days._
 | 2026-12-18 | News & periodicals | BBC Russian | [Футболистка и еще трое бразильцев сидят в России за наркотики. Москва готова обменять их на своего «наркоторго](https://www.bbc.com/russian/articles/cjlyddgv1xqko?at_medium=RSS&at_campaign=rss) | ru |
 | 2026-12-18 | News & periodicals | whatschan.com | [Bellingcat WhatsApp Channel Link – 6K Followers](https://whatschan.com/channel/bellingcat/) |  |
 | 2026-12-18 | News & periodicals | ТСН | [В МВФ увидели выгоду в массовой миграции сирийцев в Европу](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNYkVucUtzYXhQdlh0TDBOeGsyd2VRcERwQXBKZ3lfTlZFTGh1a0F2T1pfSVZQWkpUT0wwY0IyZGVhcEdjaDVLazRSSWhmTnI3d0dNT3lEcGtPNm43M2xNeGI2QUVoNzFRVDJUaDQ5Z1BIUVAyOGJidkRtd01XVXI3TUtJc0VqRi12WnUwTGJxX18xVFdadDU5MGZsSFoyUzRfbDhZc3VBWG1WZ0dtdFluRmZpS0w3RngyUG1UUU00aGczRkFyS3A3V2k0NGltU0p6Um44ZEFRSUV4Zy1WeG16Zk1jeDRWSGpqSjdfYWZELXlqbVnSAZ4BQVVfeXFMTTBLNTB4UDN6dFFneWxQY1I0V0ZjTTVZeEE3VGtfY0VBdG51LS1zajMtdUxiRG1weF9BOERvR3FWR0g2NTd2YnFRRUUzSlhlcG05dUgtX0xtdUJyUThxc1c2T1hxZFhrNjFQLVRsLVBTV1hFZHJEU1JsNWc5ZHNDOHJya2hBWG5ZalZUOGxSLXh4YnBPM2RCUnBwMFJJT1E?oc=5) | ru |
-| 2026-12-18 | News & periodicals | guides.co | [Case Study: The Kinahan Cartel / OSINT - Guides.co](https://guides.co/g/open-source-journalism/768373) |  |
-| 2026-12-17 | News & periodicals | Global Investigative Journalism Network | [Editor’s Picks: Best of Data Journalism Projects from 2026](https://gijn.org/stories/2026-editors-picks-data-journalism/) | de |
-| 2026-12-17 | News & periodicals | Zaxid.net | [Бійці ГУР могли проводити операцію в ДР Конго: на це вказує фото Буданова - ZAXID.NET](https://news.google.com/rss/articles/CBMirwFBVV95cUxOUU4yWlEwTThjWUJYVngtQWtBZlltU2RhRGhzRlJ2enFsc3Y3SVdTOVFURmE4aGlOSzE3N0hjemxUT3dPUUVZa0loa0R4eEF3bUptRjdIU0daLWRsOXhBaVFlUklMTTM0ZGtLUmVLNlFXclBSVjBOalhFSE41ZGJGQWdydXBZTk1SQ0tFdWNkUWJJZXV3R2lRQlhRR0phdzczaDlSMVhXek44U21ZVzNr0gG0AUFVX3lxTE5TdWpXRFpZcnpYbGxhOGRDcDFvZ21OMkc1T1NWX0ZSOXpkdFB4TTdyUHRhZTBfMUo1Rlk0TVVPMUVPUVNQdjQ4QV9mcVpHZmhGTlVSREJYSkVEcU90OG40QnNPVzFQRk1kaE9CV1VLeDZQWUVOdXBPQUNPcll0YlRBN1k4dzJONzdsSUFDT0trWGE1OVRWdVcyWHJNMUxtTEFlbm5UMU1Iby1XWlB1Q1N6UjFlNw?oc=5) | uk |
-| 2026-12-17 | News & periodicals | The Africa Report | [Ukrainian operatives, Erik Prince and drones: The DRC’s hidden battlefield](https://news.google.com/rss/articles/CBMisAFBVV95cUxOdzlXaHVCYkxjT1NVODdLMUxvZHhqREFiZVhnMUx4cE9MajA0dks2XzZ1ZHJDY2p1ck5iUkxvRnFjX0ctcGRST2phN2x2czZDaVRLMy1zMVVrRWtock55MXNySE9OT2IwamxwdkFTTkJ0MXdYV3F3Ui1lRHRvWXBZWFdUeTB0NW95STBiVlNFaU02Sm8tV1BUa2szbmlrRGNsZjlDZDJqaWJSZ2hyVUpwYw?oc=5) | en |
-| 2026-12-17 | News & periodicals | Бабель | [Bellingcat: Ukrainian intelligence operatives may have been involved in operations in the Democratic Republic ](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYzNNNnNVNVY3WWw4LXhUd3RUQ2ZHZzl3bFc5U3lSMnI1UElncXlqaUZGcjlFVUlGYzhxVXlmbEdIcV83SzdmSjBvcUNoRGV3WjFmQm9ZMndETklrdzlYMnVKeFc2dHBoX01kTHVweGhZTHZmTDlzeXNIeWVHN3JVSHczLUZmanI3Z2ZpR2NrUldWUWJNZlB4dmpJNmQ0dXBnZkFaR3BGeWpFcWlpaUc4bm9qTmZwN0UyRzJ5emZWYzR6MnBieVQwZW5lUGc4aGdFay12UjNVc1FodnZ1VnJLYWxIOWlZaVpi0gHuAUFVX3lxTE91RlZjamM2eXJ5b2dVYjFjTHVDZnBiMlBEU2RMTWxuWTQ0SUpPUkVoNTh1cUtJcS1ScmstY1dicXRSRFZxUXk5dkdabVFJN1AxRmdMSEYzZUE2b01TTk5oNEd5ODRmSlNvajg5OURaYzNRTjlzcnBqa2RWOWlUVUdkTEVEZkItTzg3cHp2cVlCWDYzUnVoQnRiWlBFWC15cG5IaENEMGRYbHFGVC1rMkJIR1BnU2NkNlZDZXY3V0k3NG5SemFvMkZEM0pqT2lqdTVXa010NTgwNmV5S21jYUROUXhwb1FORS1ZNVFOb3c?oc=5) | en |
-| 2026-12-17 | News & periodicals | Мілітарний | [Bellingcat Says Budanov’s Photo May Be Linked to a Defense Intelligence of Ukraine Operation in DR Congo](https://militarnyi.com/en/news/defense-intelligence-of-ukraine-in-dr-congo/) | en |
-| 2026-12-17 | News & periodicals | Розслідувач.інфо | [Українська розвідка, ймовірно, працювала в Африці: Bellingcat визначив геолокацію фото Буданова на сході Конго](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUEhyR2h4S2JRWnB4M1FZWHU4NUhTWF84V3R3TnVFdkFtcEtLcy03a0FYMWY1dl8yeUZobjBuTGlMa3otdTBYaGpPYUZSN0JPRmVpX2JSdTlKcVN0azBQR3VPRExGRHFzYksza0lBMGhsWG9FV0NHdmRvWENJS1d5UUFSRlZldDc2VmZqRzNHMzQtcTIzSjUtT2wyTXBtSmhveDkxS24zeWxtRUVzUkdqWEdwSE1uNm5KeGlQZmxSVU5tenR6cmhmcFRLNmN6NENKWXZ1ajdFalNMVHhpeXRjSmVSMDBpZTBFWDJOYVo4RQ?oc=5) | uk |
-| 2026-12-17 | News & periodicals | Прямий | [На фото могли бути українські військові на сході ДР Конго](https://news.google.com/rss/articles/CBMingFBVV95cUxPRjBiZldaS0JUTHJhZVZvZXNlZDc1WXZRR1pTeXoyeTl1X1Rma2JpMUp4cHZKczVzNlJLUW5fcWF3LUtfMDNhcjJjVEVtUHZiM1Q5UkhXT3JqVGxUZk5pZFltVDdOSWd3SDAwd3VQUWRfV0tYSm1teHppX3pxX2VudmlZdlF4U0NHV1RhWkxpOEhaYUY4TTJaZGd4bWpmQQ?oc=5) | uk |
-| 2026-12-17 | News & periodicals | Прямий | [Ukrainian military personnel could have been in the photo in the east of the DRC](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSU5pRkc2YUdzUXBLT2JQckc3WF9mUmphVlRMbzI0RHdMaTdDTUltZDF2OExMYmdfaWctQlRWdDFvTmdaTkVOTE1qMVhIbXJFTGhPVmFHbE1QT0kxRXg4R0RFckV4Y1Z4UXZ3ZldKOTkyczhyOGpQbTJEb3VTR2xULXY3aWlCdmdZWlN2LXB4b1BoQW8wdV9fZjJBYlRXalg4OVdIVGVHV0V3N28?oc=5) | en |
-| 2026-12-17 | News & periodicals | Прямий | [На фото могли быть украинские военные на востоке ДР Конго](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTF9PUFhSSHVDQUphMHZoekFQMTdhRE9jZkNuYi1nMmFUdmtkMUIwZ3hncVJmNXJDdUI4QVdNamV1Slk0dXJKZEdxYmh0S2U0QjdwdVBoWkJ5V3NSdEdWMzdOZ1JEM3I5eGk0SHhoWlh1dlMycE53UmRjWHpid0RGaGQtMkRaN1p3UHh2VWpGWEViOFd3Ql9ncldBYVJEQU9XczVYSzFTODdLZw?oc=5) | ru |
-| 2026-12-17 | News & periodicals | Дзеркало тижня | [Украинская разведка могла проводить операции в Демократической Республике Конго — Bellingcat](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQkkwNDZUWmxrR3VMWGpXYXJDWFlRNDI3MzZFbnppWXoyV3JFQ1JpVGFJcDdxb2ZON2ZPUTVfSzBNRmZsQkhHS0F3UHRaUjBnRDVkbVl4cWVPUktOOFNjZlR6alUzazhZSGE1QmRaUTE2dWtrcmpoaGJBQzhZZk5hSlB3cVZwM29yYjVtd0JYQXo1b01iQ0podFhLWG1MYWp6MUVSNFV6ODF2dFAtRHJyeG5IOXlGQ0Fx?oc=5) | ru |
-| 2026-12-17 | News & periodicals | Дзеркало тижня | [Українська розвідка могла проводити операції в Демократичній Республіці Конго — Bellingcat](https://news.google.com/rss/articles/CBMivgFBVV95cUxPQy12NTM4bk9fYUp3M3FBLTZBMEp5NnhQX19xVGd2Z0l3ZEFnNl9FSTFLWHJCZHQxOGhIVWRULXNSQi1Nck5CdmJCVXZOX0VQdzJBaEQ5U2dSak1tREZKeWxXaGx3cjhhNmp4UV9YbnRZSWtwUXJSX2pUbGRNcGE0NHJTcWszczFOXzdsV0xyQ1B5VXZFb2ppUHZvVWVOTkRYUHdEX0lrMWJCdGJuZUsxSmpEOHRQUUdPWkRaaUNB?oc=5) | uk |
-| 2026-12-17 | News & periodicals | Bored Panda on MSN | [Minneapolis nurse Alex Pretti's final words revealed as federal officer is charged over his passing at anti-IC](https://www.msn.com/en-us/news/news/minneapolis-nurse-alex-pretti-s-final-words-revealed-as-federal-officer-is-charged-over-his-passing-at-anti-ice-protest/ar-AA2jNnVM) | de |
 
 ## Source health
 
 | Source | Status | Checked | Found | Notes |
 |---|---|---|---|---|
-| Google News | ✅ working | 24 | 6 |  |
-| GDELT | ⚠️ problem | 0 | 0 | GDELT busy or rate-limited after 5 tries (HTTP 429); will try again next run |
-| Bing News | ✅ working | 104 | 19 |  |
-| Google Alerts | ✅ working | 20 | 20 |  |
+| Google News | ✅ working | 8 | 3 |  |
+| GDELT | ✅ working | 0 | 0 |  |
+| Bing News | ✅ working | 103 | 19 |  |
+| Google Alerts | ✅ working | 9 | 9 |  |
 | Guardian API | ⏸ off | 0 | 0 | No GUARDIAN_API_KEY secret added (optional) |
-| Outlet list | ✅ working | 7255 | 2 | 666 read by RSS feed, 191 by news sitemap, 383 by Google News site search only, of 1240 outlets; 7253 full articles read; 10113 left for next run |
+| Outlet list | ✅ working | 7215 | 4 | 664 read by RSS feed, 192 by news sitemap, 384 by Google News site search only, of 1240 outlets; 7211 full articles read; 10714 left for next run |
 | Bluesky | ⚠️ problem | 0 | 0 | Bluesky now requires a login for search. Add the BSKY_HANDLE and BSKY_APP_PASSWORD secrets (see setup guide). |
 | Mastodon | ✅ working | 85 | 0 |  |
-| Telegram | ✅ working | 719 | 0 |  |
+| Telegram | ✅ working | 768 | 0 |  |
 | Hacker News | ✅ working | 0 | 0 |  |
-| Podcasts (Apple) | ✅ working | 100 | 1 | Searches episode titles and descriptions (not the audio itself) |
+| Podcasts (Apple) | ✅ working | 100 | 2 | Searches episode titles and descriptions (not the audio itself) |
 | YouTube | ⏸ off | 0 | 0 | No YOUTUBE_API_KEY secret added (optional) |
