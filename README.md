@@ -1,19 +1,34 @@
 # Bellingcat media monitor
 
-_Last updated 2026-12-24 09:44:25 UTC. Runs automatically every two days._
+_Last updated 2026-12-25 14:09:45 UTC. Runs automatically every two days._
 
 **[Open the dashboard](https://eoghanbcat.github.io/bellingcat-monitor/)** · [Download all mentions (CSV)](docs/mentions.csv) · [RSS feed](https://eoghanbcat.github.io/bellingcat-monitor/feed.xml) · [How to change what is monitored](HOW-TO-EDIT.md)
 
-**Last 2 days:** 18 mentions · **Last 7 days:** 83 · **All time:** 459 · **New this run:** 9
+**Last 2 days:** 20 mentions · **Last 7 days:** 77 · **All time:** 474 · **New this run:** 15
 
-**Last 7 days by type:** News & periodicals 82, Podcasts 1
+**Last 7 days by type:** News & periodicals 76, Podcasts 1
 
-**Last 7 days by language:** ? 40, de 15, en 12, ru 5, ar 4, uk 3, fr 2, pl 1, nl 1
+**Last 7 days by language:** ? 42, de 14, en 9, ru 3, ar 3, uk 2, ja 1, fr 1, it 1, pl 1
 
 ## Latest mentions
 
 | Date | Type | Source | Mention | Lang |
 |---|---|---|---|---|
+| 2026-12-25 | News & periodicals | WNYC | [A Year of Ugly Lies: 2026 in Review](https://news.google.com/rss/articles/CBMijgFBVV95cUxPMXVIRFZGVXIwNkkzX0c2VTgxMGdLVlhlbEg4QV82MFRBdm5IRTVwUmVMVVRjaHF5VF9lZXhEdVg5YmhQYjhWOWdMRzdSNW04djR6LVBpR3dnWm5SRXZISk5RS2RsaFdSMF81VzlSMzgyUUZYajdDNmd2Z0lILXE1eC1jd25nSTVIYjNLeW5R?oc=5) | en |
+| 2026-12-25 | News & periodicals | ja.martincid | [ダニエル・ロアー、29歳でオスカーを得て何も撮れなくなった監督の再出発](https://ja.martincid.com/people/%e3%83%80%e3%83%8b%e3%82%a8%e3%83%ab%e3%83%bb%e3%83%ad%e3%82%a2%e3%83%bc%e3%80%8129%e6%ad%b3%e3%81%a7%e3%82%aa%e3%82%b9%e3%82%ab%e3%83%bc%e3%82%92%e5%be%97%e3%81%a6/) | ja |
+| 2026-12-25 | News & periodicals | bsky.app | [Reposted By - Post by @bellingcat.com — Bluesky](https://bsky.app/profile/bellingcat.com/post/3n2qin5xejc22/reposted-by) |  |
+| 2026-12-24 | News & periodicals | medium.com | [(GEOINT — OSINT) Bellingcat's December Challenge Day 24: Write-Up - Medium](https://medium.com/@0xmanikmaya/geoint-osint-bellingcats-december-challenge-day-24-write-up-33aed5d64dfc) |  |
+| 2026-12-24 | News & periodicals | https://theins.press/en | [Sberbank is forming a chipmaking group that includes suppliers of electronics for Russia’s Kh-101 and Iskander](https://theins.press/en/news/301038) | en |
+| 2026-12-24 | News & periodicals | Enderi | [Affaire « Validol » : une opération de désinformation des services russes ?](https://news.google.com/rss/articles/CBMijwFBVV95cUxPYWYxdG1nazRpZnM0X25JSUVaVmJqWmJncG45TW1pSUNTV2JpbV92TldialFudGpUR1N3OGI4YXBSX1BKbG4xVnpQS0NLeG02QjNKQ0dnQ29PZHdsUjY1VEZULVJuYXR3a2FxTU9SWUhLV0NuVDcxbnAxaXFMc1pOWnN2RU9vWjE1bWNqcEgyWQ?oc=5) | fr |
+| 2026-12-24 | News & periodicals | IARI | [Il corridoio balcanico nella guerra ibrida](https://news.google.com/rss/articles/CBMifEFVX3lxTE4yX1d0dHU3ajFsQTJ2aVB2dmdnQkk1RVF0ZlJLTGt1QXBJQW13TFJJbDlVc1ZfMEdEWFhyMXF6T21DVHAtQVRTMVFHOEhHOTZaR3h1b205bWhkb1VzYjZxLWFWa2tOYU55MlVHNzJOMnROSVB6dWt0dVdlNVk?oc=5) | it |
+| 2026-12-24 | News & periodicals | Mongabay News | [From shark meat to turtle eggs, stories that helped make a difference](https://news.mongabay.com/2026/12/from-shark-meat-to-turtle-eggs-stories-that-helped-make-a-difference/) | de |
+| 2026-12-24 | News & periodicals | instagram.com | [Bellingcat on Instagram: "Daily OSINT challenges all throughout December! What has been ...](https://www.instagram.com/p/DhU3bOnBC1u/) |  |
+| 2026-12-24 | News & periodicals | threads.com | [Daily OSINT challenges all throughout December! What has been the most difficult ... - Threads](https://www.threads.com/@bellingcatofficial/post/DhU0HvmiDSQ/daily-osint-challenges-all-throughout-december-what-has-been-the-most-difficult/) |  |
+| 2026-12-24 | News & periodicals | Modern Ghana | [Africa's tax book states: JNIM, Al-Shabaab, RSF, M23 and their cousins](https://www.modernghana.com/news/1556602/africas-tax-book-states-jnim-al-shabaab-rsf.html) | de |
+| 2026-12-24 | News & periodicals | Tribuna.com | [No sponsors, no nominations, no mercy: Tribuna.com’s iGaming Awards 2026](https://tribuna.com/en/casino/blogs/no-sponsors-no-nominations-no-mercy-tribunacoms-igaming-awar/) | de |
+| 2026-12-23 | News & periodicals | medium.com | [December Daily : Day 23 / Bellingcat Challenge / by Romaric M. / Dec, 2026 - Medium](https://medium.com/@salutcestromi/december-daily-day-23-bellingcat-challenge-54d3b0fe3071) |  |
+| 2026-12-23 | News & periodicals | youtube.com | [Bellingcat OSINT Challenge 78 - Royal Company - YouTube](https://www.youtube.com/watch?v=1E_t4LKe-G4) |  |
+| 2026-12-23 | News & periodicals | dickstuut.nl | [Bellingcat February Challenges - Dick Stuut](https://dickstuut.nl/dist/Bellingcat%20February%20Challenges.html) |  |
 | 2026-12-23 | News & periodicals | facebook.com | [Yandex, Russia's equivalent of Google Maps, is superimposing forests and fields over ... - Facebook](https://www.facebook.com/nytimes/videos/yandex-russias-equivalent-of-google-maps-is-superimposing-forests-and-fields-ove/1576292964553214/) |  |
 | 2026-12-23 | News & periodicals | detector.media | [Попередила про російські фейки — і стала їхньою мішенню: сім підроблених відео проти очільниці MI6 Блейз Метре](https://disinfo.detector.media/uk/post/poperedyla-pro-rosiiski-feiky-i-stala-ikhnoiu-mishenniu-sim-pidroblenykh-video-proty-ochilnytsi-mi6-bleiz-metreveli) | uk |
 | 2026-12-23 | News & periodicals | medium.com | [(GEOINT — OSINT) Bellingcat's December Challenge Day 22: Write-Up / by Manikmaya](https://medium.com/@0xmanikmaya/geoint-osint-bellingcats-december-challenge-day-22-write-up-789090ace2f7) |  |
@@ -59,35 +74,20 @@ _Last updated 2026-12-24 09:44:25 UTC. Runs automatically every two days._
 | 2026-12-19 | News & periodicals | Nacionale | [What is the GRU? The Russian spy agency US officials blame for the Serbia explosives plant blasts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaGJYSDQ0NEN2YkxWTUp3MjhnT3h2NTRVeDNLZUxzb2FJRXNlbWUzOERhZnFoaTktM2ZzYWg4MzRvSGZ1VXlGS29ScDF1X0Y4LVlwTC1jemdBQ0hJdHZCVDFUSEItS1VIRzJUeDdiT1VlNkxmZmZ2RF9DNGhqV3h3bTlyX0pIZy1fV2YtZnM3Ym9OUENiNzF2UjFUS1lGRGZkTTJjZnI0QWphZ082UFVXUlFYMXQ2Nmh5?oc=5) | en |
 | 2026-12-19 | News & periodicals | BB.LV | [Четверо за одного: Россия пытается вернуть из Бразилии предполагаемого агента ГРУ](https://news.google.com/rss/articles/CBMivAFBVV95cUxOdVFlTnpHN2premdubTZyZkd6Q3R0UFZFck8ybm5KNFZDY2tLUVRVUjh3MjJmSVhiNzdiWE5wSjZmaENvMnBoRGExVkhNMVgxT1dFLWlSLUxTYWVjUjlURDRRRF9RZEVyRGpyLVdzZ3p6bTNZeHVScTByOGhEaHNVeFRrY2hScDE4TXEyb1J2VHhIdDk2Ym9qR3d2MGJWRHNGd0lsZGxHamVjSW8ySlZlSVUyVFA4bUhjZURMaNIBwgFBVV95cUxNMVRYbFFxZ2pyRXNBZmhwQ0ZSc1QwWEF4OFpRcDFHSGpRRklHUENwbjNCRnlzaWRiZFUyZ1lFTlRYNXhybTlyM3NqYzZkTmtPb1lEVENqY05HeF9pUWFWVEl3UlRTcDNqcmlGTm5mbzVXOGRjWEhNVFVQUHgxa3gyeVBGaE9pRmJYUHo4U2Y0dEF2ZlkzUG9yeU5OQjhJZGJtUlM0ajhRTlgxWXB0akpqalMwSTEwMDd0alNnbmR0NEdzdw?oc=5) | ru |
 | 2026-12-19 | News & periodicals | npr.org | [A new kind of synthetic opioid – ten times as potent as fentanyl — is on the rise - NPR](https://www.npr.org/2026/12/18/nx-s1-6079886/a-new-kind-of-synthetic-opioid-ten-times-as-potent-as-fentanyl-is-on-the-rise) | de |
-| 2026-12-19 | News & periodicals | uawire.org | [Russia seeks return of alleged spy Sergei Cherkasov in exchange for four Brazilian prisoners](https://uawire.org/russia-seeks-return-of-alleged-spy-sergei-cherkasov-in-exchange-for-four-brazilian-prisoners) | de |
-| 2026-12-19 | News & periodicals | youtube.com | [One False Number Can Break a Container Ship - YouTube](https://www.youtube.com/watch?v=2rxOk0OzFAU) |  |
-| 2026-12-19 | News & periodicals | youtube.com | [December 19, 2026 - YouTube](https://www.youtube.com/watch?v=z1HvXQZZs4w) |  |
-| 2026-12-19 | News & periodicals | youtube.com | [Comments - YouTube](https://www.youtube.com/watch?v=jC9zd_-QDZQ) |  |
-| 2026-12-18 | News & periodicals | english.almayadeen.net | [Spies, lies, sexual harassment: Bellingcat's silent collapse / Al Mayadeen English](https://english.almayadeen.net/articles/opinion/spies-lies-sexual-harassment-bellingcat-s-silent-collapse) |  |
-| 2026-12-18 | News & periodicals | youtube.com | [America Accidentally Showed Iran Where to Strike / Photo Evidence - YouTube](https://www.youtube.com/watch?v=tG2Ayg0MS0Y) |  |
-| 2026-12-18 | News & periodicals | youtube.com | [After Iran, revelations on China-Houthis missile deal rock Saudi Arabia / Janta Ka Reporter](https://www.youtube.com/watch?v=YE2iEEYeSKE) |  |
-| 2026-12-18 | News & periodicals | youtube.com | [Yemeni Forces Target Houthi Vehicles in Marib - YouTube](https://www.youtube.com/watch?v=1O6jPEw6oEE) |  |
-| 2026-12-18 | News & periodicals | Aspen Public Radio | [A new kind of synthetic opioid – ten times as potent as fentanyl — is on the rise](https://www.aspenpublicradio.org/2026-12-18/a-new-kind-of-synthetic-opioid-ten-times-as-potent-as-fentanyl-is-on-the-rise) | en |
-| 2026-12-18 | News & periodicals | KGOU | [A new kind of synthetic opioid – ten times as potent as fentanyl — is on the rise](https://www.kgou.org/2026-12-18/a-new-kind-of-synthetic-opioid-ten-times-as-potent-as-fentanyl-is-on-the-rise) | en |
-| 2026-12-18 | News & periodicals | Valley Public Radio | [A new kind of synthetic opioid – ten times as potent as fentanyl — is on the rise](https://www.kvpr.org/2026-12-18/a-new-kind-of-synthetic-opioid-ten-times-as-potent-as-fentanyl-is-on-the-rise) | en |
-| 2026-12-18 | News & periodicals | NPR | [A new kind of synthetic opioid – ten times as potent as fentanyl — is on the rise](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BcmNLYlU2YWxlQmRLT2Z4Z0VwVU8ycFpvd1BOclc0VG04UG5BTHNzU3hUOGc5RS1SaEZ4UXJreUVva0pwRGtmdjI5cjJ1SFpoZFlBdkpqYk8?oc=5) | en |
-| 2026-12-18 | News & periodicals | youtube.com | [F-15 Eagle / Somewhere I Belong - YouTube](https://www.youtube.com/watch?v=h10iXiDICKk) |  |
-| 2026-12-18 | News & periodicals | youtube.com | [Yemen Forces Report 1,016 Operations Against Houthis - YouTube](https://www.youtube.com/watch?v=3w76SxN9cH0) |  |
-| 2026-12-18 | News & periodicals | reddit.com | [Bellingcat and Daily Mail Investigation: How America Accidentally Showed Iran Where to Strike](https://www.reddit.com/r/Military/comments/1yo1xoz/bellingcat_and_daily_mail_investigation_how/) |  |
 
 ## Source health
 
 | Source | Status | Checked | Found | Notes |
 |---|---|---|---|---|
-| Google News | ✅ working | 12 | 7 |  |
+| Google News | ✅ working | 29 | 9 |  |
 | GDELT | ✅ working | 0 | 0 |  |
-| Bing News | ✅ working | 102 | 23 |  |
-| Google Alerts | ✅ working | 5 | 5 |  |
+| Bing News | ✅ working | 102 | 20 |  |
+| Google Alerts | ✅ working | 9 | 9 |  |
 | Guardian API | ⏸ off | 0 | 0 | No GUARDIAN_API_KEY secret added (optional) |
-| Outlet list | ✅ working | 7226 | 3 | 664 read by RSS feed, 195 by news sitemap, 381 by Google News site search only, of 1240 outlets; 7223 full articles read; 6478 left for next run |
+| Outlet list | ✅ working | 7233 | 3 | 663 read by RSS feed, 194 by news sitemap, 383 by Google News site search only, of 1240 outlets; 7230 full articles read; 7065 left for next run |
 | Bluesky | ⚠️ problem | 0 | 0 | Bluesky now requires a login for search. Add the BSKY_HANDLE and BSKY_APP_PASSWORD secrets (see setup guide). |
 | Mastodon | ✅ working | 85 | 0 |  |
-| Telegram | ✅ working | 918 | 0 |  |
+| Telegram | ✅ working | 923 | 0 |  |
 | Hacker News | ✅ working | 0 | 0 |  |
 | Podcasts (Apple) | ✅ working | 100 | 1 | Searches episode titles and descriptions (not the audio itself) |
 | YouTube | ⏸ off | 0 | 0 | No YOUTUBE_API_KEY secret added (optional) |
